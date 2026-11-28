@@ -9,7 +9,7 @@
 <description>AME — AOM · Latest in: Articles in Press · Subfield: management</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/ame.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 28 Nov 2026 07:27:25 +0000</lastBuildDate>
+<lastBuildDate>Sat, 28 Nov 2026 19:53:30 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -373,15 +373,6 @@
 <description></description>
 </item>
 <item>
-<title>How Participative Management Builds the Foundation for Organizational Ambidexterity: Toyota’s 3 Pillar Activity</title>
-<link>https://doi.org/10.5465/amp.2024.0095</link>
-<guid isPermaLink="false">10.5465/amp.2024.0095</guid>
-<pubDate>Sat, 01 Nov 2025 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Katsuki Aoki]]></dc:creator>
-<dc:identifier>doi:10.5465/amp.2024.0095</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>“Please, Hurry Up!” Leveraging Narratives to Speed Up the Mobilization of Resources for Entrepreneurial Ventures</title>
 <link>https://doi.org/10.5465/amp.2023.0224</link>
 <guid isPermaLink="false">10.5465/amp.2023.0224</guid>
@@ -397,6 +388,15 @@
 <pubDate>Sat, 01 Nov 2025 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Thomas Hutzschenreuter; Tim Lämmermann]]></dc:creator>
 <dc:identifier>doi:10.5465/amp.2023.0243</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>How Participative Management Builds the Foundation for Organizational Ambidexterity: Toyota’s 3 Pillar Activity</title>
+<link>https://doi.org/10.5465/amp.2024.0095</link>
+<guid isPermaLink="false">10.5465/amp.2024.0095</guid>
+<pubDate>Sat, 01 Nov 2025 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Katsuki Aoki]]></dc:creator>
+<dc:identifier>doi:10.5465/amp.2024.0095</dc:identifier>
 <description></description>
 </item>
 <item>

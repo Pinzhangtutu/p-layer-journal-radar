@@ -9,7 +9,7 @@
 <description>GOM — SAGE · Latest in: OnlineFirst · Subfield: ob</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/gom.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 28 Nov 2026 07:27:25 +0000</lastBuildDate>
+<lastBuildDate>Sat, 28 Nov 2026 19:53:30 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -140,19 +140,19 @@
 <content:encoded><![CDATA[This commentary builds on Schertler et al.’s (2026) study of inclusion in remote work settings by developing a leader-employee training framework aimed at improving inclusivity in remote contexts. It proposes that leaders receive training that develops capabilities for creating and signaling inclusive virtual environments, while employees receive training that develops the complementary capabilities to interpret, respond to, and reinforce inclusionary cues. The commentary further outlines how training can target belongingness and authenticity at both the leader- and employee-level. Importantly, it positions the leader-employee training framework within an organizational training system that incorporates a training needs assessment, sound instructional design principles, assessments of learning and transfer, and evaluations of whether training actually leads to improvements in remote work inclusivity over time. Guidance is also offered for remedying issues with training transfer.]]></content:encoded>
 </item>
 <item>
-<title>Publisher’s Note</title>
-<link>https://doi.org/10.1177/10596011261467710</link>
-<guid isPermaLink="false">10.1177/10596011261467710</guid>
-<pubDate>Tue, 14 Jul 2026 00:00:00 +0000</pubDate>
-<dc:identifier>doi:10.1177/10596011261467710</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Retraction</title>
 <link>https://doi.org/10.1177/10596011261465651</link>
 <guid isPermaLink="false">10.1177/10596011261465651</guid>
 <pubDate>Tue, 14 Jul 2026 00:00:00 +0000</pubDate>
 <dc:identifier>doi:10.1177/10596011261465651</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Publisher’s Note</title>
+<link>https://doi.org/10.1177/10596011261467710</link>
+<guid isPermaLink="false">10.1177/10596011261467710</guid>
+<pubDate>Tue, 14 Jul 2026 00:00:00 +0000</pubDate>
+<dc:identifier>doi:10.1177/10596011261467710</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -395,15 +395,6 @@
 <description></description>
 </item>
 <item>
-<title>Getting Published in, and Reviewing for, &lt;i&gt;Group &amp; Organization Management&lt;/i&gt;</title>
-<link>https://doi.org/10.1177/10596011261415739</link>
-<guid isPermaLink="false">10.1177/10596011261415739</guid>
-<pubDate>Thu, 05 Feb 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Yannick Griep; William G. Obenauer; Kevin S. Cruz; Walter Davis; Paul Harvey; Jonathan Pinto; Tammy Rapp; Devaki Rau; Moran Anisman-Razin; Andrew Bennett; Neva Bojovic; Layla Branicki; Turanay Caner; Rich DeJordy; Emilija Djurdjevic; Achiel Fenneman; Jesse Fenneman; Amanda Ferguson; Roberta Fida; Kayla Follmer; Marion Fortin; Yvonne Garbers; Patrick Garcia; Mark Geiger; Peter Gianiodis; Ray Gibney; Dana Haggard; Anya Johnson; Dustin Jundt; Maria Kakarika; Deanna Kennedy; Christian Kiewitz; Kai Klasmeier; Wieke Knol; Gamze Koseoglu; Johannes Kraak; Lyonel Laulié; Nale Lehmann-Willenbrock; James Lemoine; Marcie LePine; Xander Lub; Zhu Luke; Joshua Marineau; Jeremy D. Meuser; Curt Moore; Amanda Peticca-Harris; Sebastian Raetze; Cort Rudolph; Ultan Sherman; Aditya Simha; Maria Simosi; Jarvis Smallfield; Amanuel Tekleab; Benjamin J. Thomas; Joost van de Brake; Christian Vandenberghe; Ivana Vranjes; Gang Wang]]></dc:creator>
-<dc:identifier>doi:10.1177/10596011261415739</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>More than (Complex) Words: Bridging the Vocabulary Gap Between Questionnaires in I-O and Management and “Workers”: A Comment on</title>
 <link>https://doi.org/10.1177/10596011261492443</link>
 <guid isPermaLink="false">10.1177/10596011261492443</guid>
@@ -430,6 +421,15 @@
 <dc:identifier>doi:10.1177/10596011261460656</dc:identifier>
 <description><![CDATA[Diversification strategies remain a focal point in strategic management, yet conflicting findings persist regarding the relationship between diversification and performance. This paper intends to disentangle these conflicting findings by examining the role of CEO’s human capital in shaping firm strategy and performance within the context of related and unrelated diversification. Drawing on matching theory and the upper echelons literature, performance implications of diversification types depend on the alignment between CEO’s human capital and chosen strategy. Empirical analysis, based on Fortune 500 CEO appointments between 2000-2020, uses OLS regressions with random effects and Two-Stage Least Squares (2SLS) regressions. The findings reveal that outsider CEOs are negatively associated with related diversification, career variety is negatively associated with related and positively with unrelated diversification, and the fit between outsider status and diversification strategy determines firm performance. The findings contribute to the ongoing discourse on diversification, CEO characteristics, and their intricate interplay in influencing organizational outcomes.]]></description>
 <content:encoded><![CDATA[Diversification strategies remain a focal point in strategic management, yet conflicting findings persist regarding the relationship between diversification and performance. This paper intends to disentangle these conflicting findings by examining the role of CEO’s human capital in shaping firm strategy and performance within the context of related and unrelated diversification. Drawing on matching theory and the upper echelons literature, performance implications of diversification types depend on the alignment between CEO’s human capital and chosen strategy. Empirical analysis, based on Fortune 500 CEO appointments between 2000-2020, uses OLS regressions with random effects and Two-Stage Least Squares (2SLS) regressions. The findings reveal that outsider CEOs are negatively associated with related diversification, career variety is negatively associated with related and positively with unrelated diversification, and the fit between outsider status and diversification strategy determines firm performance. The findings contribute to the ongoing discourse on diversification, CEO characteristics, and their intricate interplay in influencing organizational outcomes.]]></content:encoded>
+</item>
+<item>
+<title>A Commentary on Bergs et al. (2026): Career Shock Reactions Through the Lens of Intentional Change Theory</title>
+<link>https://doi.org/10.1177/10596011261507706</link>
+<guid isPermaLink="false">10.1177/10596011261507706</guid>
+<pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[S. R. Aurora (also known as Mai P. Trinh); Hong T. M. Bui]]></dc:creator>
+<dc:identifier>doi:10.1177/10596011261507706</dc:identifier>
+<description></description>
 </item>
 <item>
 <title>Recognizing the 2026 GOM Award Winners!</title>

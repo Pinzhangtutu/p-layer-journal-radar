@@ -9,7 +9,7 @@
 <description>IJRM — Elsevier / EMAC · Latest in: Articles in Press · Subfield: marketing</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/ijrm.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 28 Nov 2026 07:27:25 +0000</lastBuildDate>
+<lastBuildDate>Sat, 28 Nov 2026 19:53:30 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -418,6 +418,15 @@
 <description></description>
 </item>
 <item>
+<title>From plausible responses to valid evidence: a framework for synthetic panels in marketing research</title>
+<link>https://doi.org/10.1016/j.ijresmar.2026.11.005</link>
+<guid isPermaLink="false">10.1016/j.ijresmar.2026.11.005</guid>
+<pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Bert Weijters; Berre Deltomme]]></dc:creator>
+<dc:identifier>doi:10.1016/j.ijresmar.2026.11.005</dc:identifier>
+<description></description>
+</item>
+<item>
 <title>How discourse concentration and content valence drive engagement with conversational content</title>
 <link>https://doi.org/10.1016/j.ijresmar.2026.07.005</link>
 <guid isPermaLink="false">10.1016/j.ijresmar.2026.07.005</guid>
@@ -586,15 +595,6 @@
 <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Botao Yang; Lan Luo; Brian T. Ratchford]]></dc:creator>
 <dc:identifier>doi:10.1016/j.ijresmar.2026.06.001</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Breaking the mold: how visual atypicality shapes brand-generated image virality</title>
-<link>https://doi.org/10.1016/j.ijresmar.2025.07.005</link>
-<guid isPermaLink="false">10.1016/j.ijresmar.2025.07.005</guid>
-<pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Zitian Adam; Zhiyong Yang]]></dc:creator>
-<dc:identifier>doi:10.1016/j.ijresmar.2025.07.005</dc:identifier>
 <description></description>
 </item>
 </channel>
