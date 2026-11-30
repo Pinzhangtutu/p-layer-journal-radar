@@ -1,5 +1,5 @@
 {
-  "last_run_iso": "2026-11-29T20:20:46.024885+00:00",
+  "last_run_iso": "2026-11-30T07:47:36.735430+00:00",
   "feeds": [
     {
       "id": "jcr",
@@ -7,7 +7,7 @@
       "status": "ok",
       "article_count": 67,
       "error": null,
-      "last_success_iso": "2026-11-29T20:19:10.258409+00:00"
+      "last_success_iso": "2026-11-30T07:45:28.552450+00:00"
     },
     {
       "id": "jams",
@@ -15,7 +15,7 @@
       "status": "ok",
       "article_count": 69,
       "error": null,
-      "last_success_iso": "2026-11-29T20:19:13.228364+00:00"
+      "last_success_iso": "2026-11-30T07:45:30.269531+00:00"
     },
     {
       "id": "jm",
@@ -23,7 +23,7 @@
       "status": "ok",
       "article_count": 70,
       "error": null,
-      "last_success_iso": "2026-11-29T20:19:13.866085+00:00"
+      "last_success_iso": "2026-11-30T07:45:32.647676+00:00"
     },
     {
       "id": "jmr",
@@ -31,7 +31,7 @@
       "status": "ok",
       "article_count": 70,
       "error": null,
-      "last_success_iso": "2026-11-29T20:19:14.391179+00:00"
+      "last_success_iso": "2026-11-30T07:45:35.402613+00:00"
     },
     {
       "id": "jcp",
@@ -39,7 +39,7 @@
       "status": "ok",
       "article_count": 70,
       "error": null,
-      "last_success_iso": "2026-11-29T20:19:14.891079+00:00"
+      "last_success_iso": "2026-11-30T07:45:37.972289+00:00"
     },
     {
       "id": "ijrm",
@@ -47,7 +47,7 @@
       "status": "ok",
       "article_count": 65,
       "error": null,
-      "last_success_iso": "2026-11-29T20:19:16.966753+00:00"
+      "last_success_iso": "2026-11-30T07:45:39.767735+00:00"
     },
     {
       "id": "jr",
@@ -55,7 +55,7 @@
       "status": "ok",
       "article_count": 69,
       "error": null,
-      "last_success_iso": "2026-11-29T20:19:17.422570+00:00"
+      "last_success_iso": "2026-11-30T07:45:41.266419+00:00"
     },
     {
       "id": "jsr",
@@ -63,7 +63,7 @@
       "status": "ok",
       "article_count": 68,
       "error": null,
-      "last_success_iso": "2026-11-29T20:19:17.946724+00:00"
+      "last_success_iso": "2026-11-30T07:45:43.307350+00:00"
     },
     {
       "id": "ms",
@@ -71,7 +71,7 @@
       "status": "ok",
       "article_count": 67,
       "error": null,
-      "last_success_iso": "2026-11-29T20:19:18.472874+00:00"
+      "last_success_iso": "2026-11-30T07:45:45.143027+00:00"
     },
     {
       "id": "amr",
@@ -79,7 +79,7 @@
       "status": "ok",
       "article_count": 70,
       "error": null,
-      "last_success_iso": "2026-11-29T20:19:18.894828+00:00"
+      "last_success_iso": "2026-11-30T07:45:47.148961+00:00"
     },
     {
       "id": "amj",
@@ -87,7 +87,7 @@
       "status": "ok",
       "article_count": 70,
       "error": null,
-      "last_success_iso": "2026-11-29T20:19:21.583759+00:00"
+      "last_success_iso": "2026-11-30T07:45:49.040704+00:00"
     },
     {
       "id": "asq",
@@ -95,7 +95,7 @@
       "status": "ok",
       "article_count": 53,
       "error": null,
-      "last_success_iso": "2026-11-29T20:19:22.133855+00:00"
+      "last_success_iso": "2026-11-30T07:45:51.669164+00:00"
     },
     {
       "id": "os",
@@ -103,7 +103,7 @@
       "status": "ok",
       "article_count": 68,
       "error": null,
-      "last_success_iso": "2026-11-29T20:19:22.892749+00:00"
+      "last_success_iso": "2026-11-30T07:45:54.207721+00:00"
     },
     {
       "id": "smj",
@@ -111,7 +111,7 @@
       "status": "ok",
       "article_count": 69,
       "error": null,
-      "last_success_iso": "2026-11-29T20:19:25.721841+00:00"
+      "last_success_iso": "2026-11-30T07:45:56.253230+00:00"
     },
     {
       "id": "ame",
@@ -119,7 +119,7 @@
       "status": "ok",
       "article_count": 70,
       "error": null,
-      "last_success_iso": "2026-11-29T20:19:26.210366+00:00"
+      "last_success_iso": "2026-11-30T07:45:58.151561+00:00"
     },
     {
       "id": "jbe",
@@ -127,7 +127,7 @@
       "status": "ok",
       "article_count": 68,
       "error": null,
-      "last_success_iso": "2026-11-29T20:19:26.669632+00:00"
+      "last_success_iso": "2026-11-30T07:45:59.736075+00:00"
     },
     {
       "id": "jom",
@@ -135,7 +135,7 @@
       "status": "ok",
       "article_count": 69,
       "error": null,
-      "last_success_iso": "2026-11-29T20:19:27.259117+00:00"
+      "last_success_iso": "2026-11-30T07:46:02.013552+00:00"
     },
     {
       "id": "personnelpsych",
@@ -143,7 +143,7 @@
       "status": "ok",
       "article_count": 69,
       "error": null,
-      "last_success_iso": "2026-11-29T20:19:27.747896+00:00"
+      "last_success_iso": "2026-11-30T07:46:04.318618+00:00"
     },
     {
       "id": "job",
@@ -151,7 +151,7 @@
       "status": "ok",
       "article_count": 70,
       "error": null,
-      "last_success_iso": "2026-11-29T20:19:28.494595+00:00"
+      "last_success_iso": "2026-11-30T07:46:08.124697+00:00"
     },
     {
       "id": "jap",
@@ -159,7 +159,7 @@
       "status": "ok",
       "article_count": 70,
       "error": null,
-      "last_success_iso": "2026-11-29T20:19:29.149572+00:00"
+      "last_success_iso": "2026-11-30T07:46:09.491136+00:00"
     },
     {
       "id": "obhdp",
@@ -167,7 +167,7 @@
       "status": "ok",
       "article_count": 58,
       "error": null,
-      "last_success_iso": "2026-11-29T20:19:29.554885+00:00"
+      "last_success_iso": "2026-11-30T07:46:11.417205+00:00"
     },
     {
       "id": "osc",
@@ -175,7 +175,7 @@
       "status": "ok",
       "article_count": 70,
       "error": null,
-      "last_success_iso": "2026-11-29T20:19:32.344580+00:00"
+      "last_success_iso": "2026-11-30T07:46:12.900575+00:00"
     },
     {
       "id": "gom",
@@ -183,7 +183,7 @@
       "status": "ok",
       "article_count": 70,
       "error": null,
-      "last_success_iso": "2026-11-29T20:19:35.047755+00:00"
+      "last_success_iso": "2026-11-30T07:46:14.676926+00:00"
     },
     {
       "id": "arp",
@@ -191,7 +191,7 @@
       "status": "empty",
       "article_count": 0,
       "error": null,
-      "last_success_iso": "2026-11-29T20:19:35.293545+00:00"
+      "last_success_iso": "2026-11-30T07:46:15.388221+00:00"
     },
     {
       "id": "psychbulletin",
@@ -199,7 +199,7 @@
       "status": "ok",
       "article_count": 69,
       "error": null,
-      "last_success_iso": "2026-11-29T20:19:37.913103+00:00"
+      "last_success_iso": "2026-11-30T07:46:17.114285+00:00"
     },
     {
       "id": "pr",
@@ -207,7 +207,7 @@
       "status": "ok",
       "article_count": 70,
       "error": null,
-      "last_success_iso": "2026-11-29T20:19:38.358775+00:00"
+      "last_success_iso": "2026-11-30T07:46:19.669190+00:00"
     },
     {
       "id": "jpsp",
@@ -215,7 +215,7 @@
       "status": "ok",
       "article_count": 68,
       "error": null,
-      "last_success_iso": "2026-11-29T20:19:41.129367+00:00"
+      "last_success_iso": "2026-11-30T07:46:20.937557+00:00"
     },
     {
       "id": "jepg",
@@ -223,7 +223,7 @@
       "status": "ok",
       "article_count": 68,
       "error": null,
-      "last_success_iso": "2026-11-29T20:19:41.564834+00:00"
+      "last_success_iso": "2026-11-30T07:46:22.478538+00:00"
     },
     {
       "id": "psychsci",
@@ -231,7 +231,7 @@
       "status": "ok",
       "article_count": 68,
       "error": null,
-      "last_success_iso": "2026-11-29T20:19:44.389808+00:00"
+      "last_success_iso": "2026-11-30T07:46:24.108239+00:00"
     },
     {
       "id": "cognition",
@@ -239,7 +239,7 @@
       "status": "ok",
       "article_count": 68,
       "error": null,
-      "last_success_iso": "2026-11-29T20:19:47.007496+00:00"
+      "last_success_iso": "2026-11-30T07:46:25.177125+00:00"
     },
     {
       "id": "pspr",
@@ -247,7 +247,7 @@
       "status": "ok",
       "article_count": 69,
       "error": null,
-      "last_success_iso": "2026-11-29T20:19:47.591512+00:00"
+      "last_success_iso": "2026-11-30T07:46:26.691074+00:00"
     },
     {
       "id": "scan",
@@ -255,7 +255,7 @@
       "status": "ok",
       "article_count": 68,
       "error": null,
-      "last_success_iso": "2026-11-29T20:19:48.174259+00:00"
+      "last_success_iso": "2026-11-30T07:46:28.820297+00:00"
     },
     {
       "id": "jpers",
@@ -263,7 +263,7 @@
       "status": "ok",
       "article_count": 68,
       "error": null,
-      "last_success_iso": "2026-11-29T20:19:51.021856+00:00"
+      "last_success_iso": "2026-11-30T07:46:29.807999+00:00"
     },
     {
       "id": "ajs",
@@ -271,7 +271,7 @@
       "status": "ok",
       "article_count": 70,
       "error": null,
-      "last_success_iso": "2026-11-29T20:19:51.479401+00:00"
+      "last_success_iso": "2026-11-30T07:46:30.687003+00:00"
     },
     {
       "id": "asr",
@@ -279,7 +279,7 @@
       "status": "ok",
       "article_count": 69,
       "error": null,
-      "last_success_iso": "2026-11-29T20:19:52.027706+00:00"
+      "last_success_iso": "2026-11-30T07:46:31.588598+00:00"
     },
     {
       "id": "socialforces",
@@ -287,7 +287,7 @@
       "status": "ok",
       "article_count": 66,
       "error": null,
-      "last_success_iso": "2026-11-29T20:19:52.582688+00:00"
+      "last_success_iso": "2026-11-30T07:46:32.532345+00:00"
     },
     {
       "id": "socrev",
@@ -295,7 +295,7 @@
       "status": "ok",
       "article_count": 70,
       "error": null,
-      "last_success_iso": "2026-11-29T20:19:55.494335+00:00"
+      "last_success_iso": "2026-11-30T07:46:33.711091+00:00"
     },
     {
       "id": "jhsb",
@@ -303,7 +303,7 @@
       "status": "ok",
       "article_count": 69,
       "error": null,
-      "last_success_iso": "2026-11-29T20:19:58.251138+00:00"
+      "last_success_iso": "2026-11-30T07:46:37.282070+00:00"
     },
     {
       "id": "socmethods",
@@ -311,7 +311,7 @@
       "status": "ok",
       "article_count": 70,
       "error": null,
-      "last_success_iso": "2026-11-29T20:19:59.089911+00:00"
+      "last_success_iso": "2026-11-30T07:46:38.203610+00:00"
     },
     {
       "id": "spq",
@@ -319,7 +319,7 @@
       "status": "ok",
       "article_count": 70,
       "error": null,
-      "last_success_iso": "2026-11-29T20:19:59.672457+00:00"
+      "last_success_iso": "2026-11-30T07:46:39.008895+00:00"
     },
     {
       "id": "eursocrev",
@@ -327,7 +327,7 @@
       "status": "ok",
       "article_count": 68,
       "error": null,
-      "last_success_iso": "2026-11-29T20:20:04.197571+00:00"
+      "last_success_iso": "2026-11-30T07:46:40.039816+00:00"
     },
     {
       "id": "ca",
@@ -335,7 +335,7 @@
       "status": "ok",
       "article_count": 69,
       "error": null,
-      "last_success_iso": "2026-11-29T20:20:05.534564+00:00"
+      "last_success_iso": "2026-11-30T07:46:40.910602+00:00"
     },
     {
       "id": "aa",
@@ -343,7 +343,7 @@
       "status": "ok",
       "article_count": 69,
       "error": null,
-      "last_success_iso": "2026-11-29T20:20:06.578349+00:00"
+      "last_success_iso": "2026-11-30T07:46:42.091371+00:00"
     },
     {
       "id": "jrai",
@@ -351,7 +351,7 @@
       "status": "ok",
       "article_count": 70,
       "error": null,
-      "last_success_iso": "2026-11-29T20:20:07.319280+00:00"
+      "last_success_iso": "2026-11-30T07:46:44.953081+00:00"
     },
     {
       "id": "ethos",
@@ -359,7 +359,7 @@
       "status": "ok",
       "article_count": 64,
       "error": null,
-      "last_success_iso": "2026-11-29T20:20:10.039743+00:00"
+      "last_success_iso": "2026-11-30T07:46:46.438145+00:00"
     },
     {
       "id": "aeethno",
@@ -367,7 +367,7 @@
       "status": "ok",
       "article_count": 70,
       "error": null,
-      "last_success_iso": "2026-11-29T20:20:10.609753+00:00"
+      "last_success_iso": "2026-11-30T07:46:47.762249+00:00"
     },
     {
       "id": "cultanthro",
@@ -375,7 +375,7 @@
       "status": "ok",
       "article_count": 69,
       "error": null,
-      "last_success_iso": "2026-11-29T20:20:11.249257+00:00"
+      "last_success_iso": "2026-11-30T07:46:49.122202+00:00"
     },
     {
       "id": "aer",
@@ -383,7 +383,7 @@
       "status": "ok",
       "article_count": 69,
       "error": null,
-      "last_success_iso": "2026-11-29T20:20:11.759577+00:00"
+      "last_success_iso": "2026-11-30T07:46:50.544704+00:00"
     },
     {
       "id": "qje",
@@ -391,7 +391,7 @@
       "status": "ok",
       "article_count": 69,
       "error": null,
-      "last_success_iso": "2026-11-29T20:20:12.284301+00:00"
+      "last_success_iso": "2026-11-30T07:46:51.675271+00:00"
     },
     {
       "id": "jpe",
@@ -399,7 +399,7 @@
       "status": "ok",
       "article_count": 70,
       "error": null,
-      "last_success_iso": "2026-11-29T20:20:12.990241+00:00"
+      "last_success_iso": "2026-11-30T07:46:52.629245+00:00"
     },
     {
       "id": "econometrica",
@@ -407,7 +407,7 @@
       "status": "ok",
       "article_count": 59,
       "error": null,
-      "last_success_iso": "2026-11-29T20:20:13.711746+00:00"
+      "last_success_iso": "2026-11-30T07:46:53.954299+00:00"
     },
     {
       "id": "jeea",
@@ -415,7 +415,7 @@
       "status": "ok",
       "article_count": 69,
       "error": null,
-      "last_success_iso": "2026-11-29T20:20:14.234266+00:00"
+      "last_success_iso": "2026-11-30T07:46:55.032261+00:00"
     },
     {
       "id": "restud",
@@ -423,7 +423,7 @@
       "status": "ok",
       "article_count": 70,
       "error": null,
-      "last_success_iso": "2026-11-29T20:20:14.768105+00:00"
+      "last_success_iso": "2026-11-30T07:46:56.677396+00:00"
     },
     {
       "id": "jet",
@@ -431,7 +431,7 @@
       "status": "ok",
       "article_count": 66,
       "error": null,
-      "last_success_iso": "2026-11-29T20:20:15.177364+00:00"
+      "last_success_iso": "2026-11-30T07:46:57.986625+00:00"
     },
     {
       "id": "aejmicro",
@@ -439,7 +439,7 @@
       "status": "ok",
       "article_count": 70,
       "error": null,
-      "last_success_iso": "2026-11-29T20:20:15.691876+00:00"
+      "last_success_iso": "2026-11-30T07:46:59.019394+00:00"
     },
     {
       "id": "joc",
@@ -447,7 +447,7 @@
       "status": "ok",
       "article_count": 66,
       "error": null,
-      "last_success_iso": "2026-11-29T20:20:16.412870+00:00"
+      "last_success_iso": "2026-11-30T07:47:00.742624+00:00"
     },
     {
       "id": "cr",
@@ -455,7 +455,7 @@
       "status": "ok",
       "article_count": 70,
       "error": null,
-      "last_success_iso": "2026-11-29T20:20:16.915492+00:00"
+      "last_success_iso": "2026-11-30T07:47:02.004913+00:00"
     },
     {
       "id": "jcmc",
@@ -463,7 +463,7 @@
       "status": "ok",
       "article_count": 66,
       "error": null,
-      "last_success_iso": "2026-11-29T20:20:19.682854+00:00"
+      "last_success_iso": "2026-11-30T07:47:03.755009+00:00"
     },
     {
       "id": "nms",
@@ -471,7 +471,7 @@
       "status": "ok",
       "article_count": 70,
       "error": null,
-      "last_success_iso": "2026-11-29T20:20:20.178319+00:00"
+      "last_success_iso": "2026-11-30T07:47:05.338314+00:00"
     },
     {
       "id": "commtheory",
@@ -479,7 +479,7 @@
       "status": "ok",
       "article_count": 68,
       "error": null,
-      "last_success_iso": "2026-11-29T20:20:20.685200+00:00"
+      "last_success_iso": "2026-11-30T07:47:07.213763+00:00"
     },
     {
       "id": "mcs",
@@ -487,7 +487,7 @@
       "status": "ok",
       "article_count": 70,
       "error": null,
-      "last_success_iso": "2026-11-29T20:20:21.242995+00:00"
+      "last_success_iso": "2026-11-30T07:47:08.594526+00:00"
     },
     {
       "id": "jmcq",
@@ -495,7 +495,7 @@
       "status": "ok",
       "article_count": 57,
       "error": null,
-      "last_success_iso": "2026-11-29T20:20:21.867240+00:00"
+      "last_success_iso": "2026-11-30T07:47:09.724606+00:00"
     },
     {
       "id": "jasist",
@@ -503,7 +503,7 @@
       "status": "ok",
       "article_count": 70,
       "error": null,
-      "last_success_iso": "2026-11-29T20:20:24.604549+00:00"
+      "last_success_iso": "2026-11-30T07:47:11.219362+00:00"
     },
     {
       "id": "misq",
@@ -511,7 +511,7 @@
       "status": "ok",
       "article_count": 70,
       "error": null,
-      "last_success_iso": "2026-11-29T20:20:27.318045+00:00"
+      "last_success_iso": "2026-11-30T07:47:13.045130+00:00"
     },
     {
       "id": "isr",
@@ -519,7 +519,7 @@
       "status": "ok",
       "article_count": 69,
       "error": null,
-      "last_success_iso": "2026-11-29T20:20:27.868560+00:00"
+      "last_success_iso": "2026-11-30T07:47:14.835800+00:00"
     },
     {
       "id": "jmis",
@@ -527,7 +527,7 @@
       "status": "ok",
       "article_count": 64,
       "error": null,
-      "last_success_iso": "2026-11-29T20:20:28.306125+00:00"
+      "last_success_iso": "2026-11-30T07:47:16.440638+00:00"
     },
     {
       "id": "im",
@@ -535,7 +535,7 @@
       "status": "ok",
       "article_count": 66,
       "error": null,
-      "last_success_iso": "2026-11-29T20:20:30.965409+00:00"
+      "last_success_iso": "2026-11-30T07:47:18.215511+00:00"
     },
     {
       "id": "dss",
@@ -543,7 +543,7 @@
       "status": "ok",
       "article_count": 65,
       "error": null,
-      "last_success_iso": "2026-11-29T20:20:33.607161+00:00"
+      "last_success_iso": "2026-11-30T07:47:19.833338+00:00"
     },
     {
       "id": "ijim",
@@ -551,7 +551,7 @@
       "status": "ok",
       "article_count": 64,
       "error": null,
-      "last_success_iso": "2026-11-29T20:20:34.017607+00:00"
+      "last_success_iso": "2026-11-30T07:47:21.228053+00:00"
     },
     {
       "id": "aer-ed",
@@ -559,7 +559,7 @@
       "status": "ok",
       "article_count": 68,
       "error": null,
-      "last_success_iso": "2026-11-29T20:20:36.890816+00:00"
+      "last_success_iso": "2026-11-30T07:47:23.208758+00:00"
     },
     {
       "id": "rer",
@@ -567,7 +567,7 @@
       "status": "ok",
       "article_count": 69,
       "error": null,
-      "last_success_iso": "2026-11-29T20:20:39.597321+00:00"
+      "last_success_iso": "2026-11-30T07:47:24.509656+00:00"
     },
     {
       "id": "edresearcher",
@@ -575,7 +575,7 @@
       "status": "ok",
       "article_count": 69,
       "error": null,
-      "last_success_iso": "2026-11-29T20:20:40.092799+00:00"
+      "last_success_iso": "2026-11-30T07:47:26.379603+00:00"
     },
     {
       "id": "jedpsych",
@@ -583,7 +583,7 @@
       "status": "ok",
       "article_count": 70,
       "error": null,
-      "last_success_iso": "2026-11-29T20:20:40.500482+00:00"
+      "last_success_iso": "2026-11-30T07:47:30.013041+00:00"
     },
     {
       "id": "li",
@@ -591,7 +591,7 @@
       "status": "ok",
       "article_count": 65,
       "error": null,
-      "last_success_iso": "2026-11-29T20:20:43.249579+00:00"
+      "last_success_iso": "2026-11-30T07:47:32.827779+00:00"
     },
     {
       "id": "cse",
@@ -599,7 +599,7 @@
       "status": "ok",
       "article_count": 63,
       "error": null,
-      "last_success_iso": "2026-11-29T20:20:46.024848+00:00"
+      "last_success_iso": "2026-11-30T07:47:36.735321+00:00"
     }
   ]
 }

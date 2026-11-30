@@ -9,7 +9,7 @@
 <description>JCP — Wiley / SCP · Latest in: Early View · Subfield: marketing</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/jcp.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sun, 29 Nov 2026 20:20:46 +0000</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 07:47:36 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -154,14 +154,6 @@
 <guid isPermaLink="false">10.1002/jcpy.70035</guid>
 <pubDate>Wed, 01 Jul 2026 00:00:00 +0000</pubDate>
 <dc:identifier>doi:10.1002/jcpy.70035</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Issue Information</title>
-<link>https://doi.org/10.1002/jcpy.1422</link>
-<guid isPermaLink="false">10.1002/jcpy.1422</guid>
-<pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate>
-<dc:identifier>doi:10.1002/jcpy.1422</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -435,6 +427,16 @@
 <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
 <dc:identifier>doi:10.1002/jcpy.70019</dc:identifier>
 <description></description>
+</item>
+<item>
+<title>Uncertainty and trust dynamics in consumer– &lt;scp&gt;AI&lt;/scp&gt; agent interactions</title>
+<link>https://doi.org/10.1002/jcpy.70049</link>
+<guid isPermaLink="false">10.1002/jcpy.70049</guid>
+<pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Erik Hermann; Stefano Puntoni; David A. Schweidel]]></dc:creator>
+<dc:identifier>doi:10.1002/jcpy.70049</dc:identifier>
+<description><![CDATA[Abstract Artificial intelligence (AI) systems are increasingly developing into systems that can autonomously act on behalf of consumers—AI agents—and delegating tasks to AI agents induces different forms of uncertainty for consumers. Based on the AI alignment literature, we conceptualize uncertainty in consumer–AI agent interactions as arising from three forms of alignment uncertainty: (i) preference alignment uncertainty (Do AI agents understand what consumers really want?), (ii) decision‐process alignment uncertainty (Do AI agents' reasoning and actions reflect consumers' preferences?), and (iii) outcome alignment uncertainty (Will AI agents' actions ultimately serve consumers' long‐term goals and interests?). We then examine three overarching task and decision contexts (i.e., exploratory , deliberative (simple high‐stakes) , and complex high‐stakes task and decision contexts ), for which a particular form of uncertainty is most pronounced, and illustrate how uncertainty can be reduced and calibrated trust can be formed by enabling consumers to understand , control , and customize AI agents. This systematic overview is accompanied by a comprehensive future research agenda.]]></description>
+<content:encoded><![CDATA[Abstract Artificial intelligence (AI) systems are increasingly developing into systems that can autonomously act on behalf of consumers—AI agents—and delegating tasks to AI agents induces different forms of uncertainty for consumers. Based on the AI alignment literature, we conceptualize uncertainty in consumer–AI agent interactions as arising from three forms of alignment uncertainty: (i) preference alignment uncertainty (Do AI agents understand what consumers really want?), (ii) decision‐process alignment uncertainty (Do AI agents' reasoning and actions reflect consumers' preferences?), and (iii) outcome alignment uncertainty (Will AI agents' actions ultimately serve consumers' long‐term goals and interests?). We then examine three overarching task and decision contexts (i.e., exploratory , deliberative (simple high‐stakes) , and complex high‐stakes task and decision contexts ), for which a particular form of uncertainty is most pronounced, and illustrate how uncertainty can be reduced and calibrated trust can be formed by enabling consumers to understand , control , and customize AI agents. This systematic overview is accompanied by a comprehensive future research agenda.]]></content:encoded>
 </item>
 <item>
 <title>Anthropomorphizing personal goals as dependent persons empowers consumer goal pursuit</title>
