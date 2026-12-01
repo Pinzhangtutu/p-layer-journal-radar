@@ -9,7 +9,7 @@
 <description>IM — Elsevier · Latest in: Articles in Press · Subfield: is</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/im.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 30 Nov 2026 07:47:36 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 01:44:01 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -121,15 +121,6 @@
 <description></description>
 </item>
 <item>
-<title>Investigating the effect of notification deactivation on social media app usage: A longitudinal experiment</title>
-<link>https://doi.org/10.1016/j.im.2026.104432</link>
-<guid isPermaLink="false">10.1016/j.im.2026.104432</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Na Liu; Yi Wu; Yi Shen; Carol Hsu]]></dc:creator>
-<dc:identifier>doi:10.1016/j.im.2026.104432</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Enhancing market transparency with AI: A large language model approach to decoding risk signals from Chinese comment letters</title>
 <link>https://doi.org/10.1016/j.im.2026.104435</link>
 <guid isPermaLink="false">10.1016/j.im.2026.104435</guid>
@@ -148,6 +139,15 @@
 <description></description>
 </item>
 <item>
+<title>Investigating the effect of notification deactivation on social media app usage: A longitudinal experiment</title>
+<link>https://doi.org/10.1016/j.im.2026.104432</link>
+<guid isPermaLink="false">10.1016/j.im.2026.104432</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Na Liu; Yi Wu; Yi Shen; Carol Hsu]]></dc:creator>
+<dc:identifier>doi:10.1016/j.im.2026.104432</dc:identifier>
+<description></description>
+</item>
+<item>
 <title>The impact of generative AI on news believability: A mind perception perspective</title>
 <link>https://doi.org/10.1016/j.im.2026.104418</link>
 <guid isPermaLink="false">10.1016/j.im.2026.104418</guid>
@@ -163,15 +163,6 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Dongyu Chen; Jennifer Jie Xu; Fujun Lai; Qiuxian Hu]]></dc:creator>
 <dc:identifier>doi:10.1016/j.im.2026.104439</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>The Double-Edged Sword of Visual Realism: How Mental Health Chatbot Avatars Influence Users’ Self-Disclosure and Use Intentions</title>
-<link>https://doi.org/10.1016/j.im.2026.104469</link>
-<guid isPermaLink="false">10.1016/j.im.2026.104469</guid>
-<pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Shiqi Bai; Boying Li; Chee Wei Phang; Yu Guo; Jingjing Fan]]></dc:creator>
-<dc:identifier>doi:10.1016/j.im.2026.104469</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -382,6 +373,15 @@
 <description></description>
 </item>
 <item>
+<title>The double-edged sword of visual realism: how mental health chatbot avatars influence users’ self-disclosure and use intentions</title>
+<link>https://doi.org/10.1016/j.im.2026.104469</link>
+<guid isPermaLink="false">10.1016/j.im.2026.104469</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Shiqi Bai; Boying Li; Chee Wei Phang; Yu Guo; Jingjing Fan]]></dc:creator>
+<dc:identifier>doi:10.1016/j.im.2026.104469</dc:identifier>
+<description></description>
+</item>
+<item>
 <title>Ethics vs. exhaustion: Ethical AI design and job burnout in takeout platforms</title>
 <link>https://doi.org/10.1016/j.im.2026.104462</link>
 <guid isPermaLink="false">10.1016/j.im.2026.104462</guid>
@@ -535,15 +535,6 @@
 <description></description>
 </item>
 <item>
-<title>Human- vs. AI-labeled recommenders: Effectiveness across personalization, discount, and popularity message framing</title>
-<link>https://doi.org/10.1016/j.im.2026.104464</link>
-<guid isPermaLink="false">10.1016/j.im.2026.104464</guid>
-<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Xingyu Chen; Li Ji; Mengzhou Zhuang; Chuang Tang]]></dc:creator>
-<dc:identifier>doi:10.1016/j.im.2026.104464</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Crafting Persuasive Environmental Messages for Virtual Influencers: The Role of Anthropomorphic Conversational Style, Persuasion Appeal, and Behavioral Context</title>
 <link>https://doi.org/10.1016/j.im.2026.104461</link>
 <guid isPermaLink="false">10.1016/j.im.2026.104461</guid>
@@ -559,6 +550,15 @@
 <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[ChangHyun Lee; Kyung Jin Cha]]></dc:creator>
 <dc:identifier>doi:10.1016/j.im.2026.104454</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Human- vs. AI-labeled recommenders: Effectiveness across personalization, discount, and popularity message framing</title>
+<link>https://doi.org/10.1016/j.im.2026.104464</link>
+<guid isPermaLink="false">10.1016/j.im.2026.104464</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Xingyu Chen; Li Ji; Mengzhou Zhuang; Chuang Tang]]></dc:creator>
+<dc:identifier>doi:10.1016/j.im.2026.104464</dc:identifier>
 <description></description>
 </item>
 <item>

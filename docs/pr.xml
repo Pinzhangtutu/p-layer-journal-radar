@@ -9,7 +9,7 @@
 <description>PR — APA · Latest in: OnlineFirst · Subfield: psychology</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/pr.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 30 Nov 2026 07:47:36 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 01:44:01 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -91,42 +91,6 @@
 <pubDate>Wed, 01 Jul 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Jeffrey S. Bowers]]></dc:creator>
 <dc:identifier>doi:10.1037/rev0000595</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Simplicity and complexity of probabilistically defined concepts.</title>
-<link>https://doi.org/10.1037/rev0000563</link>
-<guid isPermaLink="false">10.1037/rev0000563</guid>
-<pubDate>Wed, 01 Apr 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Jacob Feldman]]></dc:creator>
-<dc:identifier>doi:10.1037/rev0000563</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Digital technologies and evolutionary mismatch: Harming, but also healing mental health.</title>
-<link>https://doi.org/10.1037/rev0000593</link>
-<guid isPermaLink="false">10.1037/rev0000593</guid>
-<pubDate>Wed, 01 Apr 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Tanay Katiyar; Adam Hunt; Amy Orben; Nikhil Chaudhary; Adrian V. Jaeggi]]></dc:creator>
-<dc:identifier>doi:10.1037/rev0000593</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Chance as a (non)explanation: A cross-cultural examination of folk understanding of chance and coincidence.</title>
-<link>https://doi.org/10.1037/rev0000568</link>
-<guid isPermaLink="false">10.1037/rev0000568</guid>
-<pubDate>Wed, 01 Apr 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Ze Hong]]></dc:creator>
-<dc:identifier>doi:10.1037/rev0000568</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Capacity not required: A long-term memory model that exhibits key signatures of working memory.</title>
-<link>https://doi.org/10.1037/rev0000588</link>
-<guid isPermaLink="false">10.1037/rev0000588</guid>
-<pubDate>Wed, 01 Apr 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Sean M. Polyn; Geoffrey F. Woodman]]></dc:creator>
-<dc:identifier>doi:10.1037/rev0000588</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -474,6 +438,47 @@
 <description></description>
 </item>
 <item>
+<title>Supplemental Material for Qualitative Constraints on Models of Eyewitness Identification</title>
+<link>https://doi.org/10.1037/rev0000662.supp</link>
+<guid isPermaLink="false">10.1037/rev0000662.supp</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+<dc:identifier>doi:10.1037/rev0000662.supp</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Supplemental Material for The Theory of COping via Differentiation and Integration for Adapting: Introducing the CODIA Model</title>
+<link>https://doi.org/10.1037/rev0000663.supp</link>
+<guid isPermaLink="false">10.1037/rev0000663.supp</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+<dc:identifier>doi:10.1037/rev0000663.supp</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Standard dyadic data contain only between-dyad effects.</title>
+<link>https://doi.org/10.1037/rev0000660</link>
+<guid isPermaLink="false">10.1037/rev0000660</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Richard E. Mattson]]></dc:creator>
+<dc:identifier>doi:10.1037/rev0000660</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Supplemental Material for Differences in Evidence Representations Give Rise to the Illusion of Collapsing Choice Boundaries</title>
+<link>https://doi.org/10.1037/rev0000657.supp</link>
+<guid isPermaLink="false">10.1037/rev0000657.supp</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+<dc:identifier>doi:10.1037/rev0000657.supp</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Supplemental Material for The Temporal Dynamics of Work: A Normative Account of Procrastination and Its Correlates, Consequences, and the Effects of Interventions</title>
+<link>https://doi.org/10.1037/rev0000658.supp</link>
+<guid isPermaLink="false">10.1037/rev0000658.supp</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+<dc:identifier>doi:10.1037/rev0000658.supp</dc:identifier>
+<description></description>
+</item>
+<item>
 <title>Supplemental Material for Inferring the Causes of Noise From Binary Outcomes: A Normative Theory of Learning Under Uncertainty</title>
 <link>https://doi.org/10.1037/rev0000638.supp</link>
 <guid isPermaLink="false">10.1037/rev0000638.supp</guid>
@@ -621,15 +626,6 @@
 <guid isPermaLink="false">10.1037/rev0000640.supp</guid>
 <pubDate>Mon, 06 Jul 2026 00:00:00 +0000</pubDate>
 <dc:identifier>doi:10.1037/rev0000640.supp</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Future-oriented mental time travel and self-reinforcement.</title>
-<link>https://doi.org/10.1037/rev0000624</link>
-<guid isPermaLink="false">10.1037/rev0000624</guid>
-<pubDate>Mon, 06 Apr 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Ekrem Dere]]></dc:creator>
-<dc:identifier>doi:10.1037/rev0000624</dc:identifier>
 <description></description>
 </item>
 </channel>

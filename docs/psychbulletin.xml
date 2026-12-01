@@ -9,7 +9,7 @@
 <description>PsychBulletin — APA · Latest in: OnlineFirst · Subfield: psychology</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/psychbulletin.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 30 Nov 2026 07:47:36 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 01:44:01 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -494,6 +494,14 @@
 <description></description>
 </item>
 <item>
+<title>Supplemental Material for Cattell–Horn–Carroll-Based Perspectives on the Flynn Effect: A Meta-Analysis on Generational IQ Test Score Changes (1909–2024)</title>
+<link>https://doi.org/10.1037/bul0000541.supp</link>
+<guid isPermaLink="false">10.1037/bul0000541.supp</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+<dc:identifier>doi:10.1037/bul0000541.supp</dc:identifier>
+<description></description>
+</item>
+<item>
 <title>Intergenerational stability in parenting across two generations: A multilevel meta-analytic review.</title>
 <link>https://doi.org/10.1037/bul0000494</link>
 <guid isPermaLink="false">10.1037/bul0000494</guid>
@@ -599,15 +607,6 @@
 <pubDate>Fri, 01 May 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Peter Haehner; Susanne Buecker; Marco J. Altorfer; Vera V. Bocklet; Wiebke Bleidorn]]></dc:creator>
 <dc:identifier>doi:10.1037/bul0000523</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>The global decline in sexism: A multilevel meta-analytic review of trends in countries’ hostile sexism, benevolent sexism, and gender inequality over time.</title>
-<link>https://doi.org/10.1037/bul0000485</link>
-<guid isPermaLink="false">10.1037/bul0000485</guid>
-<pubDate>Fri, 01 Aug 2025 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Matthew D. Hammond; Nishtha Singh; Johannes A. Karl]]></dc:creator>
-<dc:identifier>doi:10.1037/bul0000485</dc:identifier>
 <description></description>
 </item>
 </channel>

@@ -9,7 +9,7 @@
 <description>JET — Elsevier · Latest in: Articles in Press · Subfield: economics</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/jet.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 30 Nov 2026 07:47:36 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 01:44:01 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -40,21 +40,21 @@
 <description></description>
 </item>
 <item>
-<title>Recursive preferences and ambiguity attitudes</title>
-<link>https://doi.org/10.1016/j.jet.2026.106224</link>
-<guid isPermaLink="false">10.1016/j.jet.2026.106224</guid>
-<pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Massimo Marinacci; Giulio Principi; Lorenzo Stanca]]></dc:creator>
-<dc:identifier>doi:10.1016/j.jet.2026.106224</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>When Lasry-Lions meet Krugman: A mean-field game theory of spatial dynamics</title>
 <link>https://doi.org/10.1016/j.jet.2026.106217</link>
 <guid isPermaLink="false">10.1016/j.jet.2026.106217</guid>
 <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[M. Bahlali; R. Boucekkine; Q. Petit]]></dc:creator>
 <dc:identifier>doi:10.1016/j.jet.2026.106217</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Recursive preferences and ambiguity attitudes</title>
+<link>https://doi.org/10.1016/j.jet.2026.106224</link>
+<guid isPermaLink="false">10.1016/j.jet.2026.106224</guid>
+<pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Massimo Marinacci; Giulio Principi; Lorenzo Stanca]]></dc:creator>
+<dc:identifier>doi:10.1016/j.jet.2026.106224</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -418,12 +418,12 @@
 <description></description>
 </item>
 <item>
-<title>Anonymous and Strategy-Proof Social Choice under Uncertainty</title>
-<link>https://doi.org/10.1016/j.jet.2026.106286</link>
-<guid isPermaLink="false">10.1016/j.jet.2026.106286</guid>
+<title>Learning with Noise: Equilibrium Characterization and Price Informativeness</title>
+<link>https://doi.org/10.1016/j.jet.2026.106288</link>
+<guid isPermaLink="false">10.1016/j.jet.2026.106288</guid>
 <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Eric Bahel]]></dc:creator>
-<dc:identifier>doi:10.1016/j.jet.2026.106286</dc:identifier>
+<dc:creator><![CDATA[Yinxiao Chu; Xiaoyu Huang]]></dc:creator>
+<dc:identifier>doi:10.1016/j.jet.2026.106288</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -553,15 +553,6 @@
 <description></description>
 </item>
 <item>
-<title>Credit, money and (pseudo-)anonymity</title>
-<link>https://doi.org/10.1016/j.jet.2026.106202</link>
-<guid isPermaLink="false">10.1016/j.jet.2026.106202</guid>
-<pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Remo Isch-Taudien; Fabienne Schneider]]></dc:creator>
-<dc:identifier>doi:10.1016/j.jet.2026.106202</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Matching with generalized sequential choice rules</title>
 <link>https://doi.org/10.1016/j.jet.2026.106287</link>
 <guid isPermaLink="false">10.1016/j.jet.2026.106287</guid>
@@ -604,6 +595,15 @@
 <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Hiroki Shinozaki]]></dc:creator>
 <dc:identifier>doi:10.1016/j.jet.2026.106276</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Anonymous and strategy-proof social choice under uncertainty</title>
+<link>https://doi.org/10.1016/j.jet.2026.106286</link>
+<guid isPermaLink="false">10.1016/j.jet.2026.106286</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Eric Bahel]]></dc:creator>
+<dc:identifier>doi:10.1016/j.jet.2026.106286</dc:identifier>
 <description></description>
 </item>
 </channel>

@@ -9,7 +9,7 @@
 <description>GOM — SAGE · Latest in: OnlineFirst · Subfield: ob</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/gom.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 30 Nov 2026 07:47:36 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 01:44:01 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -140,19 +140,19 @@
 <content:encoded><![CDATA[This commentary builds on Schertler et al.’s (2026) study of inclusion in remote work settings by developing a leader-employee training framework aimed at improving inclusivity in remote contexts. It proposes that leaders receive training that develops capabilities for creating and signaling inclusive virtual environments, while employees receive training that develops the complementary capabilities to interpret, respond to, and reinforce inclusionary cues. The commentary further outlines how training can target belongingness and authenticity at both the leader- and employee-level. Importantly, it positions the leader-employee training framework within an organizational training system that incorporates a training needs assessment, sound instructional design principles, assessments of learning and transfer, and evaluations of whether training actually leads to improvements in remote work inclusivity over time. Guidance is also offered for remedying issues with training transfer.]]></content:encoded>
 </item>
 <item>
-<title>Retraction</title>
-<link>https://doi.org/10.1177/10596011261465651</link>
-<guid isPermaLink="false">10.1177/10596011261465651</guid>
-<pubDate>Tue, 14 Jul 2026 00:00:00 +0000</pubDate>
-<dc:identifier>doi:10.1177/10596011261465651</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Publisher’s Note</title>
 <link>https://doi.org/10.1177/10596011261467710</link>
 <guid isPermaLink="false">10.1177/10596011261467710</guid>
 <pubDate>Tue, 14 Jul 2026 00:00:00 +0000</pubDate>
 <dc:identifier>doi:10.1177/10596011261467710</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Retraction</title>
+<link>https://doi.org/10.1177/10596011261465651</link>
+<guid isPermaLink="false">10.1177/10596011261465651</guid>
+<pubDate>Tue, 14 Jul 2026 00:00:00 +0000</pubDate>
+<dc:identifier>doi:10.1177/10596011261465651</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -470,6 +470,16 @@
 <content:encoded><![CDATA[This article investigates how parties in workplace mediation transform their perceptions of self and other during conflict. Drawing on extensive qualitative data from workplace mediation cases and participant interviews, the study uncovers a process of internal reframing initiated by moments of narrative surprise and emotional dissonance. Central to this transformation is the evolution of what we term “virtue stance” — the shifting moral orientation individuals hold toward themselves and their counterparts. Rather than viewing conflict transformation as primarily driven by external facilitation, the findings show that sustainable change emerges from participants’ own internal negotiation of moral meaning and relational identity. By illuminating these subtle psychological and moral dynamics, the study offers a new perspective on how genuine reconciliation and renewed cooperation can unfold in organizational contexts.]]></content:encoded>
 </item>
 <item>
+<title>The AI Efficiency Trap: Multi-Level Temporal Recalibration as a Governance Capability</title>
+<link>https://doi.org/10.1177/10596011261511979</link>
+<guid isPermaLink="false">10.1177/10596011261511979</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Kuok Kei Law; Gyung Yeol Yang; Ricardo Lim]]></dc:creator>
+<dc:identifier>doi:10.1177/10596011261511979</dc:identifier>
+<description><![CDATA[Artificial intelligence increasingly sets the pace of work. When it does, it acts as a one-sided pacer that imposes a temporal shock on organizations. As control over timing shifts from accountable managers to continuously retrained algorithms, organizations become vulnerable to an AI efficiency trap, a self-reinforcing process in which each temporary gain in speed is locked in as a tighter performance standard. This ratcheting removes slack, so operations look more efficient while the capacity for judgment, coordination, and recovery when problems arise shrinks. We ask how organizations can keep gains in speed from hardening into standards that erode this capacity. Our answer is multi-level temporal recalibration (MLTR), a governance capability built from the top down through three linked practices. At the organizational layer, structural decoupling keeps fast algorithmic execution and slower human validation on separate schedules, and reconnects them only at checkpoints placed before a change takes effect, where reviewers can stop or approve it. At the team layer, a designated broker turns algorithmic cues into a schedule the team can coordinate around. At the individual layer, workers shield their attention by setting when the system may and may not interrupt them. We extend entrainment theory, which explains adjustment to stable pacers, to the governance of pacers that do not adjust back, shifting the remedy from individual coping to organizational design.]]></description>
+<content:encoded><![CDATA[Artificial intelligence increasingly sets the pace of work. When it does, it acts as a one-sided pacer that imposes a temporal shock on organizations. As control over timing shifts from accountable managers to continuously retrained algorithms, organizations become vulnerable to an AI efficiency trap, a self-reinforcing process in which each temporary gain in speed is locked in as a tighter performance standard. This ratcheting removes slack, so operations look more efficient while the capacity for judgment, coordination, and recovery when problems arise shrinks. We ask how organizations can keep gains in speed from hardening into standards that erode this capacity. Our answer is multi-level temporal recalibration (MLTR), a governance capability built from the top down through three linked practices. At the organizational layer, structural decoupling keeps fast algorithmic execution and slower human validation on separate schedules, and reconnects them only at checkpoints placed before a change takes effect, where reviewers can stop or approve it. At the team layer, a designated broker turns algorithmic cues into a schedule the team can coordinate around. At the individual layer, workers shield their attention by setting when the system may and may not interrupt them. We extend entrainment theory, which explains adjustment to stable pacers, to the governance of pacers that do not adjust back, shifting the remedy from individual coping to organizational design.]]></content:encoded>
+</item>
+<item>
 <title>Using Web-Scraped Microdata: Methodological Challenges Following a Change in Data Collection Procedures Using a Glassdoor Example</title>
 <link>https://doi.org/10.1177/10596011261492944</link>
 <guid isPermaLink="false">10.1177/10596011261492944</guid>
@@ -555,15 +565,6 @@
 <dc:identifier>doi:10.1177/10596011261433093</dc:identifier>
 <description><![CDATA[We develop and test a model of how older workers’ perceived age discrimination obstructs their job performance, focusing on employee job level (managerial versus line employee) as a critical contingency. Drawing upon resource theories, we propose that the effects of age discrimination on performance are more detrimental for older workers at lower levels (frontline) than at higher levels (managerial). We tested our model using three-wave data—controlling for lagged variables at every stage—and found evidence for a moderating role of job level. Older workers in lower job levels (frontline) experienced more negative consequences from perceived age discrimination compared to those in higher job levels (managerial), resulting in lower work engagement and ultimately in lower subsequent task performance relative to baseline. However, we did not observe conclusive effects extending to proactive performance. Our model and results show that the impact of perceived age discrimination is mitigated at higher managerial job levels, highlighting the need to protect frontline older workers who are impacted more strongly by age discrimination.]]></description>
 <content:encoded><![CDATA[We develop and test a model of how older workers’ perceived age discrimination obstructs their job performance, focusing on employee job level (managerial versus line employee) as a critical contingency. Drawing upon resource theories, we propose that the effects of age discrimination on performance are more detrimental for older workers at lower levels (frontline) than at higher levels (managerial). We tested our model using three-wave data—controlling for lagged variables at every stage—and found evidence for a moderating role of job level. Older workers in lower job levels (frontline) experienced more negative consequences from perceived age discrimination compared to those in higher job levels (managerial), resulting in lower work engagement and ultimately in lower subsequent task performance relative to baseline. However, we did not observe conclusive effects extending to proactive performance. Our model and results show that the impact of perceived age discrimination is mitigated at higher managerial job levels, highlighting the need to protect frontline older workers who are impacted more strongly by age discrimination.]]></content:encoded>
-</item>
-<item>
-<title>Mirror, Mirror in the Field: Reflexivity in Qualitative Research… It’s Not all About You!</title>
-<link>https://doi.org/10.1177/10596011261424093</link>
-<guid isPermaLink="false">10.1177/10596011261424093</guid>
-<pubDate>Mon, 09 Feb 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Neveen Saied]]></dc:creator>
-<dc:identifier>doi:10.1177/10596011261424093</dc:identifier>
-<description></description>
 </item>
 <item>
 <title>Bridging Leadership and HRM: An Integrative Framework of Transformational Leadership and the Ability-Motivation-Opportunity (AMO) Model</title>
