@@ -9,7 +9,7 @@
 <description>IM — Elsevier · Latest in: Articles in Press · Subfield: is</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/im.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 01 Dec 2026 01:44:01 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 01:58:19 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -28,15 +28,6 @@
 <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Jingwen Li; Lixiao Geng; Yaping Chang]]></dc:creator>
 <dc:identifier>doi:10.1016/j.im.2026.104388</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Can only managers enact formal control? The role of team-managed formal control in agile project success</title>
-<link>https://doi.org/10.1016/j.im.2026.104386</link>
-<guid isPermaLink="false">10.1016/j.im.2026.104386</guid>
-<pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[John Tripp; Vallabh Sambamurthy]]></dc:creator>
-<dc:identifier>doi:10.1016/j.im.2026.104386</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -121,6 +112,15 @@
 <description></description>
 </item>
 <item>
+<title>Investigating the effect of notification deactivation on social media app usage: A longitudinal experiment</title>
+<link>https://doi.org/10.1016/j.im.2026.104432</link>
+<guid isPermaLink="false">10.1016/j.im.2026.104432</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Na Liu; Yi Wu; Yi Shen; Carol Hsu]]></dc:creator>
+<dc:identifier>doi:10.1016/j.im.2026.104432</dc:identifier>
+<description></description>
+</item>
+<item>
 <title>Enhancing market transparency with AI: A large language model approach to decoding risk signals from Chinese comment letters</title>
 <link>https://doi.org/10.1016/j.im.2026.104435</link>
 <guid isPermaLink="false">10.1016/j.im.2026.104435</guid>
@@ -139,21 +139,21 @@
 <description></description>
 </item>
 <item>
-<title>Investigating the effect of notification deactivation on social media app usage: A longitudinal experiment</title>
-<link>https://doi.org/10.1016/j.im.2026.104432</link>
-<guid isPermaLink="false">10.1016/j.im.2026.104432</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Na Liu; Yi Wu; Yi Shen; Carol Hsu]]></dc:creator>
-<dc:identifier>doi:10.1016/j.im.2026.104432</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>The impact of generative AI on news believability: A mind perception perspective</title>
 <link>https://doi.org/10.1016/j.im.2026.104418</link>
 <guid isPermaLink="false">10.1016/j.im.2026.104418</guid>
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Yang Liu; Junming Zeng; Shan Liu; Lu Han]]></dc:creator>
 <dc:identifier>doi:10.1016/j.im.2026.104418</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Rapid Prediction of Online Customer Profiles Using Eye-Tracking Data: An Interpretable Machine Learning Approach</title>
+<link>https://doi.org/10.1016/j.im.2026.104484</link>
+<guid isPermaLink="false">10.1016/j.im.2026.104484</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Mei Yang; Zike Cao; Xuecong Lu; Milena Head; Du Ni]]></dc:creator>
+<dc:identifier>doi:10.1016/j.im.2026.104484</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -175,21 +175,21 @@
 <description></description>
 </item>
 <item>
-<title>The effects of AI identity disclosure on user responses: A meta-analysis</title>
-<link>https://doi.org/10.1016/j.im.2026.104411</link>
-<guid isPermaLink="false">10.1016/j.im.2026.104411</guid>
-<pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Hao Chen; Mengqi Sun; Haitao Chen; Bailing Liu]]></dc:creator>
-<dc:identifier>doi:10.1016/j.im.2026.104411</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Effectiveness of empathetic AI in health management on consumers’ advice adherence: The moderating roles of digital devices and health conditions</title>
 <link>https://doi.org/10.1016/j.im.2026.104412</link>
 <guid isPermaLink="false">10.1016/j.im.2026.104412</guid>
 <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Shuqin Liu; Chundong Zheng; Nianfeng Zeng]]></dc:creator>
 <dc:identifier>doi:10.1016/j.im.2026.104412</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>The effects of AI identity disclosure on user responses: A meta-analysis</title>
+<link>https://doi.org/10.1016/j.im.2026.104411</link>
+<guid isPermaLink="false">10.1016/j.im.2026.104411</guid>
+<pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Hao Chen; Mengqi Sun; Haitao Chen; Bailing Liu]]></dc:creator>
+<dc:identifier>doi:10.1016/j.im.2026.104411</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -382,21 +382,21 @@
 <description></description>
 </item>
 <item>
-<title>Ethics vs. exhaustion: Ethical AI design and job burnout in takeout platforms</title>
-<link>https://doi.org/10.1016/j.im.2026.104462</link>
-<guid isPermaLink="false">10.1016/j.im.2026.104462</guid>
-<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Nan Feng; Xueqing Wang; Aihui Chen; Yu Zhang]]></dc:creator>
-<dc:identifier>doi:10.1016/j.im.2026.104462</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>When product display video meets social commerce: an elaboration likelihood model perspective</title>
 <link>https://doi.org/10.1016/j.im.2026.104471</link>
 <guid isPermaLink="false">10.1016/j.im.2026.104471</guid>
 <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Xiang Gong; Xinjuan Li; Jinming Dang; Xiaoxiao Liu; Zhenxin Xiao]]></dc:creator>
 <dc:identifier>doi:10.1016/j.im.2026.104471</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Ethics vs. exhaustion: Ethical AI design and job burnout in takeout platforms</title>
+<link>https://doi.org/10.1016/j.im.2026.104462</link>
+<guid isPermaLink="false">10.1016/j.im.2026.104462</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Nan Feng; Xueqing Wang; Aihui Chen; Yu Zhang]]></dc:creator>
+<dc:identifier>doi:10.1016/j.im.2026.104462</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -535,6 +535,15 @@
 <description></description>
 </item>
 <item>
+<title>Human- vs. AI-labeled recommenders: Effectiveness across personalization, discount, and popularity message framing</title>
+<link>https://doi.org/10.1016/j.im.2026.104464</link>
+<guid isPermaLink="false">10.1016/j.im.2026.104464</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Xingyu Chen; Li Ji; Mengzhou Zhuang; Chuang Tang]]></dc:creator>
+<dc:identifier>doi:10.1016/j.im.2026.104464</dc:identifier>
+<description></description>
+</item>
+<item>
 <title>Crafting Persuasive Environmental Messages for Virtual Influencers: The Role of Anthropomorphic Conversational Style, Persuasion Appeal, and Behavioral Context</title>
 <link>https://doi.org/10.1016/j.im.2026.104461</link>
 <guid isPermaLink="false">10.1016/j.im.2026.104461</guid>
@@ -550,15 +559,6 @@
 <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[ChangHyun Lee; Kyung Jin Cha]]></dc:creator>
 <dc:identifier>doi:10.1016/j.im.2026.104454</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Human- vs. AI-labeled recommenders: Effectiveness across personalization, discount, and popularity message framing</title>
-<link>https://doi.org/10.1016/j.im.2026.104464</link>
-<guid isPermaLink="false">10.1016/j.im.2026.104464</guid>
-<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Xingyu Chen; Li Ji; Mengzhou Zhuang; Chuang Tang]]></dc:creator>
-<dc:identifier>doi:10.1016/j.im.2026.104464</dc:identifier>
 <description></description>
 </item>
 <item>

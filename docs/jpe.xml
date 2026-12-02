@@ -9,7 +9,7 @@
 <description>JPE — University of Chicago Press · Latest in: Online First · Subfield: economics</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/jpe.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 01 Dec 2026 01:44:01 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 01:58:19 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -241,6 +241,24 @@
 <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Boaz Abramson; Stijn Van Nieuwerburgh]]></dc:creator>
 <dc:identifier>doi:10.1086/742422</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>The Impact of Female Teachers on Female Students’ Lifetime Well-Being</title>
+<link>https://doi.org/10.1086/744712</link>
+<guid isPermaLink="false">10.1086/744712</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[David Card; Ciprian Domnisoru; Seth Sanders; Lowell Taylor; Victoria Udalova]]></dc:creator>
+<dc:identifier>doi:10.1086/744712</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Expectation and Wealth Heterogeneity in the Macroeconomy</title>
+<link>https://doi.org/10.1086/745133</link>
+<guid isPermaLink="false">10.1086/745133</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Tobias Broer; Alexandre N Kohlhas; Kurt Mitman; Kathrin Schlafmann]]></dc:creator>
+<dc:identifier>doi:10.1086/745133</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -479,23 +497,6 @@
 <pubDate>Sat, 01 Aug 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Evan Sadler]]></dc:creator>
 <dc:identifier>doi:10.1086/741274</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Sleep: Educational Impact and Habit Formation</title>
-<link>https://doi.org/10.1086/740221</link>
-<guid isPermaLink="false">10.1086/740221</guid>
-<pubDate>Sat, 01 Aug 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Osea Giuntella; Silvia Saccardo; Sally Sadoff]]></dc:creator>
-<dc:identifier>doi:10.1086/740221</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Recent Referees</title>
-<link>https://doi.org/10.1086/743796</link>
-<guid isPermaLink="false">10.1086/743796</guid>
-<pubDate>Sat, 01 Aug 2026 00:00:00 +0000</pubDate>
-<dc:identifier>doi:10.1086/743796</dc:identifier>
 <description></description>
 </item>
 <item>

@@ -9,7 +9,7 @@
 <description>JBE — Springer · Latest in: Online First · Subfield: management</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/jbe.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 01 Dec 2026 01:44:01 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 01:58:19 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -143,6 +143,15 @@
 <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Marc Pilkington]]></dc:creator>
 <dc:identifier>doi:10.1007/s10551-026-06509-z</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Fairtrade and the Limits of Voluntary Sustainability Standards: Empirical Insights from Artisanal and Small-Scale Gold Miners</title>
+<link>https://doi.org/10.1007/s10551-026-06544-w</link>
+<guid isPermaLink="false">10.1007/s10551-026-06544-w</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Frank Hubers]]></dc:creator>
+<dc:identifier>doi:10.1007/s10551-026-06544-w</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -379,15 +388,6 @@
 <pubDate>Sat, 14 Nov 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Ana Junça-Silva; Rita Rueff Lopes]]></dc:creator>
 <dc:identifier>doi:10.1007/s10551-026-06510-6</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Social Trust and Stock Market Rumors: Evidence from China</title>
-<link>https://doi.org/10.1007/s10551-026-06455-w</link>
-<guid isPermaLink="false">10.1007/s10551-026-06455-w</guid>
-<pubDate>Sat, 12 Sep 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Jing Wang; Baoyin Qiu; Jinsen Zhang; Kuo Zhang]]></dc:creator>
-<dc:identifier>doi:10.1007/s10551-026-06455-w</dc:identifier>
 <description></description>
 </item>
 <item>
