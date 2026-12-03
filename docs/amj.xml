@@ -9,7 +9,7 @@
 <description>AMJ — AOM · Latest in: Articles in Press · Subfield: management</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/amj.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 02 Dec 2026 01:58:19 +0000</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 06:54:47 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -40,15 +40,6 @@
 <description></description>
 </item>
 <item>
-<title>Short-Term Demands and Long-Term Commitments: A Temporal Model of Stakeholder Governance</title>
-<link>https://doi.org/10.5465/amj.2023.1164</link>
-<guid isPermaLink="false">10.5465/amj.2023.1164</guid>
-<pubDate>Wed, 18 Mar 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Romain Boulongne; Trevor Young-Hyman; Pascual Berrone]]></dc:creator>
-<dc:identifier>doi:10.5465/amj.2023.1164</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Time the Surge: Theorizing and Examining Team Pacing in Multiple-Membership Contexts</title>
 <link>https://doi.org/10.5465/amj.2024.0522</link>
 <guid isPermaLink="false">10.5465/amj.2024.0522</guid>
@@ -64,6 +55,15 @@
 <pubDate>Wed, 02 Sep 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Toby X. Li]]></dc:creator>
 <dc:identifier>doi:10.5465/amj.2024.0689</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>When Practices of Care Come to Signify Harm: Meaning Inversion and the Entanglement between Means and Ends in Child Welfare Organizations</title>
+<link>https://doi.org/10.5465/amj.2024.1521</link>
+<guid isPermaLink="false">10.5465/amj.2024.1521</guid>
+<pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Trevor Israelsen; Richard Gettys; J. Robert Mitchell; Ronald K. Mitchell]]></dc:creator>
+<dc:identifier>doi:10.5465/amj.2024.1521</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -139,21 +139,21 @@
 <description></description>
 </item>
 <item>
-<title>Who Avoids Punishment? How Discretion and Psychopathy Shape Leaders’ Responses to Misconduct</title>
-<link>https://doi.org/10.5465/amj.2024.0229</link>
-<guid isPermaLink="false">10.5465/amj.2024.0229</guid>
-<pubDate>Wed, 01 Apr 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Wei Jee Ong; Grace J. H. Lim]]></dc:creator>
-<dc:identifier>doi:10.5465/amj.2024.0229</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Siloed Sustainability: How Paradox Management Unravels in Integrative Practice Implementation</title>
 <link>https://doi.org/10.5465/amj.2023.0548</link>
 <guid isPermaLink="false">10.5465/amj.2023.0548</guid>
 <pubDate>Wed, 01 Apr 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Lucas Amaral; Juliane Reinecke; Michael Etter]]></dc:creator>
 <dc:identifier>doi:10.5465/amj.2023.0548</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Who Avoids Punishment? How Discretion and Psychopathy Shape Leaders’ Responses to Misconduct</title>
+<link>https://doi.org/10.5465/amj.2024.0229</link>
+<guid isPermaLink="false">10.5465/amj.2024.0229</guid>
+<pubDate>Wed, 01 Apr 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Wei Jee Ong; Grace J. H. Lim]]></dc:creator>
+<dc:identifier>doi:10.5465/amj.2024.0229</dc:identifier>
 <description></description>
 </item>
 <item>

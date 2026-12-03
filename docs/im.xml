@@ -9,27 +9,9 @@
 <description>IM — Elsevier · Latest in: Articles in Press · Subfield: is</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/im.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 02 Dec 2026 01:58:19 +0000</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 06:54:47 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
-<item>
-<title>Human–machine collaboration and algorithmic decision-making: The role of organizational incentives and AI capabilities</title>
-<link>https://doi.org/10.1016/j.im.2026.104384</link>
-<guid isPermaLink="false">10.1016/j.im.2026.104384</guid>
-<pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Anh Luong; Nanda Kumar; Karl Reiner Lang]]></dc:creator>
-<dc:identifier>doi:10.1016/j.im.2026.104384</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Disclosing AI-generated image or copy? Understanding consumer responses to the AI-generated green advertisements</title>
-<link>https://doi.org/10.1016/j.im.2026.104388</link>
-<guid isPermaLink="false">10.1016/j.im.2026.104388</guid>
-<pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Jingwen Li; Lixiao Geng; Yaping Chang]]></dc:creator>
-<dc:identifier>doi:10.1016/j.im.2026.104388</dc:identifier>
-<description></description>
-</item>
 <item>
 <title>Breaking the spiral of silence in social media: The interplay between opinion climates and hardcore user identity</title>
 <link>https://doi.org/10.1016/j.im.2026.104430</link>
@@ -58,6 +40,15 @@
 <description></description>
 </item>
 <item>
+<title>Exploring the roles of privacy concern in digital marketing: A three-staged meta-model comparison based on privacy calculus theory</title>
+<link>https://doi.org/10.1016/j.im.2026.104476</link>
+<guid isPermaLink="false">10.1016/j.im.2026.104476</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Xiao-Yu Xu; Qing-Dan Jia; Fang-Kai (Larry) Chang]]></dc:creator>
+<dc:identifier>doi:10.1016/j.im.2026.104476</dc:identifier>
+<description></description>
+</item>
+<item>
 <title>Impacts of CSR disclosure on corporate financial performance: A text mining approach</title>
 <link>https://doi.org/10.1016/j.im.2026.104438</link>
 <guid isPermaLink="false">10.1016/j.im.2026.104438</guid>
@@ -76,6 +67,15 @@
 <description></description>
 </item>
 <item>
+<title>Toward Responsible Conversational Commerce: Understanding Communication Inefficiency in Human–Chatbot Interactions</title>
+<link>https://doi.org/10.1016/j.im.2026.104485</link>
+<guid isPermaLink="false">10.1016/j.im.2026.104485</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Wen Xie; Yue (Katherine) Feng; Xin Xu]]></dc:creator>
+<dc:identifier>doi:10.1016/j.im.2026.104485</dc:identifier>
+<description></description>
+</item>
+<item>
 <title>Designing away technostress: Digital interface nudges, cognitive effort, and digital mindset in complex decision environments</title>
 <link>https://doi.org/10.1016/j.im.2026.104421</link>
 <guid isPermaLink="false">10.1016/j.im.2026.104421</guid>
@@ -91,6 +91,15 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Dongyang Li; Jianshan Sun; Kun Yuan; Yezheng Liu; Jennifer Shang]]></dc:creator>
 <dc:identifier>doi:10.1016/j.im.2026.104431</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Ambiguous Green Lights: How the EU AI Act Spurs Parallel Innovation and Security Investment in E-Commerce</title>
+<link>https://doi.org/10.1016/j.im.2026.104486</link>
+<guid isPermaLink="false">10.1016/j.im.2026.104486</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Chaofan Yang; Wilson Li; Bingqing Xiong]]></dc:creator>
+<dc:identifier>doi:10.1016/j.im.2026.104486</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -175,21 +184,21 @@
 <description></description>
 </item>
 <item>
-<title>Effectiveness of empathetic AI in health management on consumers’ advice adherence: The moderating roles of digital devices and health conditions</title>
-<link>https://doi.org/10.1016/j.im.2026.104412</link>
-<guid isPermaLink="false">10.1016/j.im.2026.104412</guid>
-<pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Shuqin Liu; Chundong Zheng; Nianfeng Zeng]]></dc:creator>
-<dc:identifier>doi:10.1016/j.im.2026.104412</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>The effects of AI identity disclosure on user responses: A meta-analysis</title>
 <link>https://doi.org/10.1016/j.im.2026.104411</link>
 <guid isPermaLink="false">10.1016/j.im.2026.104411</guid>
 <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Hao Chen; Mengqi Sun; Haitao Chen; Bailing Liu]]></dc:creator>
 <dc:identifier>doi:10.1016/j.im.2026.104411</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Effectiveness of empathetic AI in health management on consumers’ advice adherence: The moderating roles of digital devices and health conditions</title>
+<link>https://doi.org/10.1016/j.im.2026.104412</link>
+<guid isPermaLink="false">10.1016/j.im.2026.104412</guid>
+<pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Shuqin Liu; Chundong Zheng; Nianfeng Zeng]]></dc:creator>
+<dc:identifier>doi:10.1016/j.im.2026.104412</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -253,15 +262,6 @@
 <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Muneer Ahmad; Anfei Xia; Jian-Jun Wang; Xiaocong Cui]]></dc:creator>
 <dc:identifier>doi:10.1016/j.im.2026.104406</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>A Double-Edged Sword? Creators’ Responses to AIGC Tagging on Digital Art-Sharing Platforms</title>
-<link>https://doi.org/10.1016/j.im.2026.104475</link>
-<guid isPermaLink="false">10.1016/j.im.2026.104475</guid>
-<pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Xuan Liu; Peijian Song; Ling Xue]]></dc:creator>
-<dc:identifier>doi:10.1016/j.im.2026.104475</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -364,12 +364,12 @@
 <description></description>
 </item>
 <item>
-<title>Was I scammed? Understanding consumer scam reporting behavior through cognitive appraisal</title>
-<link>https://doi.org/10.1016/j.im.2026.104442</link>
-<guid isPermaLink="false">10.1016/j.im.2026.104442</guid>
-<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Ruochen Liao; H. Raghav Rao]]></dc:creator>
-<dc:identifier>doi:10.1016/j.im.2026.104442</dc:identifier>
+<title>A double-edged sword? Creators’ responses to AIGC tagging on digital art-sharing platforms</title>
+<link>https://doi.org/10.1016/j.im.2026.104475</link>
+<guid isPermaLink="false">10.1016/j.im.2026.104475</guid>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Xuan Liu; Peijian Song; Ling Xue]]></dc:creator>
+<dc:identifier>doi:10.1016/j.im.2026.104475</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -382,12 +382,12 @@
 <description></description>
 </item>
 <item>
-<title>When product display video meets social commerce: an elaboration likelihood model perspective</title>
-<link>https://doi.org/10.1016/j.im.2026.104471</link>
-<guid isPermaLink="false">10.1016/j.im.2026.104471</guid>
+<title>Was I scammed? Understanding consumer scam reporting behavior through cognitive appraisal</title>
+<link>https://doi.org/10.1016/j.im.2026.104442</link>
+<guid isPermaLink="false">10.1016/j.im.2026.104442</guid>
 <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Xiang Gong; Xinjuan Li; Jinming Dang; Xiaoxiao Liu; Zhenxin Xiao]]></dc:creator>
-<dc:identifier>doi:10.1016/j.im.2026.104471</dc:identifier>
+<dc:creator><![CDATA[Ruochen Liao; H. Raghav Rao]]></dc:creator>
+<dc:identifier>doi:10.1016/j.im.2026.104442</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -397,6 +397,15 @@
 <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Nan Feng; Xueqing Wang; Aihui Chen; Yu Zhang]]></dc:creator>
 <dc:identifier>doi:10.1016/j.im.2026.104462</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>When product display video meets social commerce: an elaboration likelihood model perspective</title>
+<link>https://doi.org/10.1016/j.im.2026.104471</link>
+<guid isPermaLink="false">10.1016/j.im.2026.104471</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Xiang Gong; Xinjuan Li; Jinming Dang; Xiaoxiao Liu; Zhenxin Xiao]]></dc:creator>
+<dc:identifier>doi:10.1016/j.im.2026.104471</dc:identifier>
 <description></description>
 </item>
 <item>
