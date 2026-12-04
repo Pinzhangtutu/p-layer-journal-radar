@@ -9,7 +9,7 @@
 <description>SocialForces — Oxford · Latest in: Advance · Subfield: sociology</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/socialforces.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 03 Dec 2026 06:54:47 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 07:44:50 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -247,15 +247,6 @@
 <description></description>
 </item>
 <item>
-<title>Review of “Unequal Worlds of Care: The Politics of Global Health in Malawi”</title>
-<link>https://doi.org/10.1093/sf/soag094</link>
-<guid isPermaLink="false">10.1093/sf/soag094</guid>
-<pubDate>Thu, 23 Jul 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Elizabeth Heger Boyle]]></dc:creator>
-<dc:identifier>doi:10.1093/sf/soag094</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Review of “Family Legal Vulnerability: How Immigration Policy Shapes the Lives of Latino College Students”</title>
 <link>https://doi.org/10.1093/sf/soag155</link>
 <guid isPermaLink="false">10.1093/sf/soag155</guid>
@@ -329,6 +320,15 @@
 <dc:identifier>doi:10.1093/sf/soag100</dc:identifier>
 <description><![CDATA[Abstract Prior research documents marked social disparities in births through medically assisted reproduction (MAR), which are often attributed to unequal access to treatment. However, social inequalities may also arise from processes operating after MAR treatments begin. We examine this possibility using population-level administrative register data from Finland, a context where MAR treatments are generously subsidized and access barriers are relatively low. Focusing on all childless women who initiated MAR treatments between 1995 and 2019, we analyze whether and why women with tertiary education are more likely than less-educated women to have a child through MAR. The results show that, among childless women who start MAR treatments, those with tertiary education are more likely to have a child after MAR than women with below tertiary education. This educational gradient is partly explained by differences in early treatment discontinuation, uptake of more invasive and more successful MAR treatments, and per-cycle treatment success rates. The results support the hypothesis that social stratification processes in MAR outcomes continues after the start of MAR treatments.]]></description>
 <content:encoded><![CDATA[Abstract Prior research documents marked social disparities in births through medically assisted reproduction (MAR), which are often attributed to unequal access to treatment. However, social inequalities may also arise from processes operating after MAR treatments begin. We examine this possibility using population-level administrative register data from Finland, a context where MAR treatments are generously subsidized and access barriers are relatively low. Focusing on all childless women who initiated MAR treatments between 1995 and 2019, we analyze whether and why women with tertiary education are more likely than less-educated women to have a child through MAR. The results show that, among childless women who start MAR treatments, those with tertiary education are more likely to have a child after MAR than women with below tertiary education. This educational gradient is partly explained by differences in early treatment discontinuation, uptake of more invasive and more successful MAR treatments, and per-cycle treatment success rates. The results support the hypothesis that social stratification processes in MAR outcomes continues after the start of MAR treatments.]]></content:encoded>
+</item>
+<item>
+<title>Review of “Fear of Queer Taiwan: Anti-LGBTQ Movements Between Taiwan and the US Religious Right”</title>
+<link>https://doi.org/10.1093/sf/soag167</link>
+<guid isPermaLink="false">10.1093/sf/soag167</guid>
+<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Amy Adamczyk]]></dc:creator>
+<dc:identifier>doi:10.1093/sf/soag167</dc:identifier>
+<description></description>
 </item>
 <item>
 <title>Review of “Privileged Brotherhoods: Becoming Men at Elite All-Boys Schools”</title>

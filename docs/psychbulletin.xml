@@ -9,45 +9,9 @@
 <description>PsychBulletin — APA · Latest in: OnlineFirst · Subfield: psychology</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/psychbulletin.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 03 Dec 2026 06:54:47 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 07:44:50 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
-<item>
-<title>The approach-inhibition theory of power: A meta-analytic test and synthesis.</title>
-<link>https://doi.org/10.1037/bul0000500</link>
-<guid isPermaLink="false">10.1037/bul0000500</guid>
-<pubDate>Wed, 01 Oct 2025 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Tyler B. Sabey; Braydon C. Shanklin; Jason A. Colquitt; Michael D. Baer]]></dc:creator>
-<dc:identifier>doi:10.1037/bul0000500</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Content knowledge and comprehension: A meta-analytic review of correlational and causal associations.</title>
-<link>https://doi.org/10.1037/bul0000502</link>
-<guid isPermaLink="false">10.1037/bul0000502</guid>
-<pubDate>Wed, 01 Oct 2025 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Young-Suk Grace Kim; Yucheng Cao]]></dc:creator>
-<dc:identifier>doi:10.1037/bul0000502</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Attention bias for facial expressions of emotion: A meta-analytic review.</title>
-<link>https://doi.org/10.1037/bul0000496</link>
-<guid isPermaLink="false">10.1037/bul0000496</guid>
-<pubDate>Wed, 01 Oct 2025 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Joshua W. Maxwell; Robert D. Torrence; Eric Ruthruff]]></dc:creator>
-<dc:identifier>doi:10.1037/bul0000496</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Data extraction by generative artificial intelligence: Assessing determinants of accuracy using human-extracted data from systematic review databases.</title>
-<link>https://doi.org/10.1037/bul0000501</link>
-<guid isPermaLink="false">10.1037/bul0000501</guid>
-<pubDate>Wed, 01 Oct 2025 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Thorben Jansen; Lucas W. Liebenow; Ute Mertens; Fabian T. C. Schmidt; Julian F. Lohmann; Johanna Fleckenstein; Jennifer Meyer]]></dc:creator>
-<dc:identifier>doi:10.1037/bul0000501</dc:identifier>
-<description></description>
-</item>
 <item>
 <title>A systematic review and meta-analysis of partial correlations between caregiver cognitive stimulation in early childhood and child development.</title>
 <link>https://doi.org/10.1037/bul0000532</link>
@@ -189,6 +153,14 @@
 <description></description>
 </item>
 <item>
+<title>Supplemental Material for Decoding Speech Modulation Across Registers: A Bayesian Network Meta-Analysis of Acoustic Patterns in Infant-, Foreigner-, and Pet-Directed Speech</title>
+<link>https://doi.org/10.1037/bul0000543.supp</link>
+<guid isPermaLink="false">10.1037/bul0000543.supp</guid>
+<pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
+<dc:identifier>doi:10.1037/bul0000543.supp</dc:identifier>
+<description></description>
+</item>
+<item>
 <title>Interstimulus interval effects on habituation: A systematic review with theoretical implications.</title>
 <link>https://doi.org/10.1037/bul0000511</link>
 <guid isPermaLink="false">10.1037/bul0000511</guid>
@@ -206,19 +178,19 @@
 <description></description>
 </item>
 <item>
-<title>Supplemental Material for A Systematic Review and Meta-Analysis of Partial Correlations Between Caregiver Cognitive Stimulation in Early Childhood and Child Development</title>
-<link>https://doi.org/10.1037/bul0000532.supp</link>
-<guid isPermaLink="false">10.1037/bul0000532.supp</guid>
-<pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
-<dc:identifier>doi:10.1037/bul0000532.supp</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Supplemental Material for Relationships Between Cognition and Daily Functioning in Adults With Bipolar Disorder: A Systematic Review and Multilevel Meta-Analysis</title>
 <link>https://doi.org/10.1037/bul0000509.supp</link>
 <guid isPermaLink="false">10.1037/bul0000509.supp</guid>
 <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
 <dc:identifier>doi:10.1037/bul0000509.supp</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Supplemental Material for A Systematic Review and Meta-Analysis of Partial Correlations Between Caregiver Cognitive Stimulation in Early Childhood and Child Development</title>
+<link>https://doi.org/10.1037/bul0000532.supp</link>
+<guid isPermaLink="false">10.1037/bul0000532.supp</guid>
+<pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
+<dc:identifier>doi:10.1037/bul0000532.supp</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -287,15 +259,6 @@
 <description></description>
 </item>
 <item>
-<title>On the mechanisms of intervention effect fade-out: A meta-analytic review of interventions targeting at-risk students’ achievement.</title>
-<link>https://doi.org/10.1037/bul0000516</link>
-<guid isPermaLink="false">10.1037/bul0000516</guid>
-<pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Jens Dietrichson; Roopali Bhatnagar; Trine Filges; Mikkel Helding Vembye]]></dc:creator>
-<dc:identifier>doi:10.1037/bul0000516</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Supplemental Material for Misogynous Messages in the Media Increase Hostility to Women: Evidence From a Meta-Analysis of 257 Experimental and Nonexperimental Studies</title>
 <link>https://doi.org/10.1037/bul0000513.supp</link>
 <guid isPermaLink="false">10.1037/bul0000513.supp</guid>
@@ -328,11 +291,44 @@
 <description></description>
 </item>
 <item>
+<title>On the mechanisms of intervention effect fade-out: A meta-analytic review of interventions targeting at-risk students’ achievement.</title>
+<link>https://doi.org/10.1037/bul0000516</link>
+<guid isPermaLink="false">10.1037/bul0000516</guid>
+<pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Jens Dietrichson; Roopali Bhatnagar; Trine Filges; Mikkel Helding Vembye]]></dc:creator>
+<dc:identifier>doi:10.1037/bul0000516</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Acknowledgment</title>
+<link>https://doi.org/10.1037/bul0000535</link>
+<guid isPermaLink="false">10.1037/bul0000535</guid>
+<pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
+<dc:identifier>doi:10.1037/bul0000535</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Supplemental Material for Examination of the Benefits of Inhibitory Retrieval Strategies Across Human Fear Extinction and Exposure-Based Interventions: A Qualitative and Meta-Analytic Review</title>
+<link>https://doi.org/10.1037/bul0000539.supp</link>
+<guid isPermaLink="false">10.1037/bul0000539.supp</guid>
+<pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
+<dc:identifier>doi:10.1037/bul0000539.supp</dc:identifier>
+<description></description>
+</item>
+<item>
 <title>Supplemental Material for How Spatial Skills Relate to Science Achievement: A Meta-Analytic Review</title>
 <link>https://doi.org/10.1037/bul0000524.supp</link>
 <guid isPermaLink="false">10.1037/bul0000524.supp</guid>
 <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
 <dc:identifier>doi:10.1037/bul0000524.supp</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Supplemental Material for When Power Tempers Risk-Taking: A Meta-Analytic Review on the Moderating Role of Diverse Pathways to Other-Orientation</title>
+<link>https://doi.org/10.1037/bul0000538.supp</link>
+<guid isPermaLink="false">10.1037/bul0000538.supp</guid>
+<pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
+<dc:identifier>doi:10.1037/bul0000538.supp</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -374,6 +370,42 @@
 <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Christa Nater; Lilly Felber; Ronja Lüke; Alice H. Eagly; Tobias Greitemeyer; David I. Miller; Angela R. Dorrough]]></dc:creator>
 <dc:identifier>doi:10.1037/bul0000513</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>When power tempers risk-taking: A meta-analytic review on the moderating role of diverse pathways to other-orientation.</title>
+<link>https://doi.org/10.1037/bul0000538</link>
+<guid isPermaLink="false">10.1037/bul0000538</guid>
+<pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Eftychia Stamkou; František Bartoš; Andrew Choi; Cameron Anderson]]></dc:creator>
+<dc:identifier>doi:10.1037/bul0000538</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Decoding speech modulation across registers: A Bayesian network meta-analysis of acoustic patterns in infant-, foreigner-, and pet-directed speech.</title>
+<link>https://doi.org/10.1037/bul0000543</link>
+<guid isPermaLink="false">10.1037/bul0000543</guid>
+<pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Yu Zhang; Jin Wang; Min Zhu; Zhongzheng Zhang; Fei Chen]]></dc:creator>
+<dc:identifier>doi:10.1037/bul0000543</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Examination of the benefits of inhibitory retrieval strategies across human fear extinction and exposure-based interventions: A qualitative and meta-analytic review.</title>
+<link>https://doi.org/10.1037/bul0000539</link>
+<guid isPermaLink="false">10.1037/bul0000539</guid>
+<pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Sarah C. Jessup; Bunmi O. Olatunji]]></dc:creator>
+<dc:identifier>doi:10.1037/bul0000539</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>On the crucial role of community support for transparent research syntheses.</title>
+<link>https://doi.org/10.1037/bul0000536</link>
+<guid isPermaLink="false">10.1037/bul0000536</guid>
+<pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Blair T. Johnson]]></dc:creator>
+<dc:identifier>doi:10.1037/bul0000536</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -499,42 +531,6 @@
 <guid isPermaLink="false">10.1037/bul0000541.supp</guid>
 <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
 <dc:identifier>doi:10.1037/bul0000541.supp</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Intergenerational stability in parenting across two generations: A multilevel meta-analytic review.</title>
-<link>https://doi.org/10.1037/bul0000494</link>
-<guid isPermaLink="false">10.1037/bul0000494</guid>
-<pubDate>Mon, 01 Sep 2025 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Sanne B. Geeraerts; Jenna Spitzer; Susanne Schulz; Deborah M. Capaldi; David C. R. Kerr; Susan Branje]]></dc:creator>
-<dc:identifier>doi:10.1037/bul0000494</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Acute effects of fasting on cognitive performance: A systematic review and meta-analysis.</title>
-<link>https://doi.org/10.1037/bul0000492</link>
-<guid isPermaLink="false">10.1037/bul0000492</guid>
-<pubDate>Mon, 01 Sep 2025 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Christoph Bamberg; David Moreau]]></dc:creator>
-<dc:identifier>doi:10.1037/bul0000492</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Feeds, feelings, and focus: A systematic review and meta-analysis examining the cognitive and mental health correlates of short-form video use.</title>
-<link>https://doi.org/10.1037/bul0000498</link>
-<guid isPermaLink="false">10.1037/bul0000498</guid>
-<pubDate>Mon, 01 Sep 2025 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Lan Nguyen; Jared Walters; Siddharth Paul; Shay Monreal Ijurco; Georgia E. Rainey; Nupur Parekh; Gabriel Blair; Miranda Darrah]]></dc:creator>
-<dc:identifier>doi:10.1037/bul0000498</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>How does perceived social support relate to human thriving? A systematic review with meta-analyses.</title>
-<link>https://doi.org/10.1037/bul0000491</link>
-<guid isPermaLink="false">10.1037/bul0000491</guid>
-<pubDate>Mon, 01 Sep 2025 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[GeckHong Yeo; Jennifer E. Lansford; Karen D. Rudolph]]></dc:creator>
-<dc:identifier>doi:10.1037/bul0000491</dc:identifier>
 <description></description>
 </item>
 <item>

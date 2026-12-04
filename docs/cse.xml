@@ -9,7 +9,7 @@
 <description>CSE — Elsevier · Latest in: Articles in Press · Subfield: education</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/cse.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 03 Dec 2026 06:54:47 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 07:44:50 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -37,6 +37,15 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Miguel Nussbaum]]></dc:creator>
 <dc:identifier>doi:10.1016/j.compedu.2026.105770</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Augmented Reality for Education: Ten-Month Comparison of 20 AR and Matched Video Experiences</title>
+<link>https://doi.org/10.1016/j.compedu.2026.105816</link>
+<guid isPermaLink="false">10.1016/j.compedu.2026.105816</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Andy T. Woods; Maruša Levstek; Polly Dalton]]></dc:creator>
+<dc:identifier>doi:10.1016/j.compedu.2026.105816</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -139,21 +148,21 @@
 <description></description>
 </item>
 <item>
-<title>Measuring task-level behavioral learning engagement during text revision</title>
-<link>https://doi.org/10.1016/j.compedu.2026.105656</link>
-<guid isPermaLink="false">10.1016/j.compedu.2026.105656</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Ronja Schiller; Johanna Fleckenstein; Ute Mertens; Jennifer Meyer]]></dc:creator>
-<dc:identifier>doi:10.1016/j.compedu.2026.105656</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>From computer-supported collaborative learning to human–AI collaboration: CSCL research in fifty years of Computers &amp; Education</title>
 <link>https://doi.org/10.1016/j.compedu.2026.105753</link>
 <guid isPermaLink="false">10.1016/j.compedu.2026.105753</guid>
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Ramazan Yilmaz; Fatma Gizem Karaoglan Yilmaz]]></dc:creator>
 <dc:identifier>doi:10.1016/j.compedu.2026.105753</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Measuring task-level behavioral learning engagement during text revision</title>
+<link>https://doi.org/10.1016/j.compedu.2026.105656</link>
+<guid isPermaLink="false">10.1016/j.compedu.2026.105656</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Ronja Schiller; Johanna Fleckenstein; Ute Mertens; Jennifer Meyer]]></dc:creator>
+<dc:identifier>doi:10.1016/j.compedu.2026.105656</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -265,12 +274,12 @@
 <description></description>
 </item>
 <item>
-<title>Cheating or not cheating? Rethinking AI-giarism and academic integrity through secondary students’ ethical reasoning</title>
-<link>https://doi.org/10.1016/j.compedu.2026.105698</link>
-<guid isPermaLink="false">10.1016/j.compedu.2026.105698</guid>
-<pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Cecilia Ka Yuk Chan]]></dc:creator>
-<dc:identifier>doi:10.1016/j.compedu.2026.105698</dc:identifier>
+<title>Comparing three instructional arrangements for immersive and desktop science learning: A multischool cluster-randomized trial of conceptual understanding and delayed transfer</title>
+<link>https://doi.org/10.1016/j.compedu.2026.105805</link>
+<guid isPermaLink="false">10.1016/j.compedu.2026.105805</guid>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Hüseyin Ateş]]></dc:creator>
+<dc:identifier>doi:10.1016/j.compedu.2026.105805</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -280,15 +289,6 @@
 <pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Miao Yue; Morris Siu-Yung Jong; Wenjiao Wang]]></dc:creator>
 <dc:identifier>doi:10.1016/j.compedu.2026.105792</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Comparing three instructional arrangements for immersive and desktop science learning: A multischool cluster-randomized trial of conceptual understanding and delayed transfer</title>
-<link>https://doi.org/10.1016/j.compedu.2026.105805</link>
-<guid isPermaLink="false">10.1016/j.compedu.2026.105805</guid>
-<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Hüseyin Ateş]]></dc:creator>
-<dc:identifier>doi:10.1016/j.compedu.2026.105805</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -454,21 +454,21 @@
 <description></description>
 </item>
 <item>
-<title>Engagement with GenAI-Assisted L2 writing: Conceptualization, measurement, and associations with personality traits</title>
-<link>https://doi.org/10.1016/j.compedu.2026.105751</link>
-<guid isPermaLink="false">10.1016/j.compedu.2026.105751</guid>
-<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Chengchen Li; Ye Han; Enhao Feng]]></dc:creator>
-<dc:identifier>doi:10.1016/j.compedu.2026.105751</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Social knowledge construction across metaverse and chat collaboration: An epistemic network analysis of sequential hybrid learning</title>
 <link>https://doi.org/10.1016/j.compedu.2026.105750</link>
 <guid isPermaLink="false">10.1016/j.compedu.2026.105750</guid>
 <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Shu Ching Yang; Suwandi]]></dc:creator>
 <dc:identifier>doi:10.1016/j.compedu.2026.105750</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Engagement with GenAI-Assisted L2 writing: Conceptualization, measurement, and associations with personality traits</title>
+<link>https://doi.org/10.1016/j.compedu.2026.105751</link>
+<guid isPermaLink="false">10.1016/j.compedu.2026.105751</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Chengchen Li; Ye Han; Enhao Feng]]></dc:creator>
+<dc:identifier>doi:10.1016/j.compedu.2026.105751</dc:identifier>
 <description></description>
 </item>
 <item>

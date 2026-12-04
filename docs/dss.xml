@@ -9,7 +9,7 @@
 <description>DSS — Elsevier · Latest in: Articles in Press · Subfield: is</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/dss.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 03 Dec 2026 06:54:47 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 07:44:50 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -58,15 +58,6 @@
 <description></description>
 </item>
 <item>
-<title>Beyond interlocks: Board networks and corporate social responsibility performance similarity</title>
-<link>https://doi.org/10.1016/j.dss.2026.114716</link>
-<guid isPermaLink="false">10.1016/j.dss.2026.114716</guid>
-<pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Qin Su; Yue Fang; Zhe Zhang; Xin Bao; Raymond Y.K. Lau]]></dc:creator>
-<dc:identifier>doi:10.1016/j.dss.2026.114716</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Too alike to thrive? Personality and functionality similarity in virtual teams</title>
 <link>https://doi.org/10.1016/j.dss.2026.114775</link>
 <guid isPermaLink="false">10.1016/j.dss.2026.114775</guid>
@@ -94,21 +85,21 @@
 <description></description>
 </item>
 <item>
-<title>The rise of AI-enabled new product ideation: End of innovation crowdsourcing?</title>
-<link>https://doi.org/10.1016/j.dss.2026.114774</link>
-<guid isPermaLink="false">10.1016/j.dss.2026.114774</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Heeseung Lee; Likoebe Maruping]]></dc:creator>
-<dc:identifier>doi:10.1016/j.dss.2026.114774</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Human-led or AI-led? How AI role configuration influences human engagement on knowledge-intensive gig platforms</title>
 <link>https://doi.org/10.1016/j.dss.2026.114781</link>
 <guid isPermaLink="false">10.1016/j.dss.2026.114781</guid>
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Xicheng Yin; Jiachen Wang; Guoyin Jiang]]></dc:creator>
 <dc:identifier>doi:10.1016/j.dss.2026.114781</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>The rise of AI-enabled new product ideation: End of innovation crowdsourcing?</title>
+<link>https://doi.org/10.1016/j.dss.2026.114774</link>
+<guid isPermaLink="false">10.1016/j.dss.2026.114774</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Heeseung Lee; Likoebe Maruping]]></dc:creator>
+<dc:identifier>doi:10.1016/j.dss.2026.114774</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -217,6 +208,15 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Jiantong Zhang; Yuting Zhang; Binhua Ye; Yushan Guo]]></dc:creator>
 <dc:identifier>doi:10.1016/j.dss.2026.114759</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Cognition-experience gap-guided sustained engagement prediction: A novel deep learning method</title>
+<link>https://doi.org/10.1016/j.dss.2026.114806</link>
+<guid isPermaLink="false">10.1016/j.dss.2026.114806</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Zicong Wang; Gang Chen; Jie Lin; Shuaiyong Xiao]]></dc:creator>
+<dc:identifier>doi:10.1016/j.dss.2026.114806</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -475,7 +475,7 @@
 <title>The ease effect: Examining the role of generative AI and conventional search in shaping the perceived difficulty of creative problems</title>
 <link>https://doi.org/10.1016/j.dss.2026.114805</link>
 <guid isPermaLink="false">10.1016/j.dss.2026.114805</guid>
-<pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+<pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Divya Dwivedi; Shankhadeep Banerjee; Rahul De’; Indranil Bose]]></dc:creator>
 <dc:identifier>doi:10.1016/j.dss.2026.114805</dc:identifier>
 <description></description>
@@ -544,21 +544,21 @@
 <description></description>
 </item>
 <item>
-<title>Proving a negative is difficult: positive and unlabeled financial statement fraud detection via multi-modal graph auto-encoders</title>
-<link>https://doi.org/10.1016/j.dss.2026.114798</link>
-<guid isPermaLink="false">10.1016/j.dss.2026.114798</guid>
-<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Xusheng Sun; Li Zhou; Gang Wang; Chee-Wee Tan; Shanlin Yang]]></dc:creator>
-<dc:identifier>doi:10.1016/j.dss.2026.114798</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Designing diagnostic decision support: A locally adaptable graph-based few-shot framework for skin lesion recognition</title>
 <link>https://doi.org/10.1016/j.dss.2026.114803</link>
 <guid isPermaLink="false">10.1016/j.dss.2026.114803</guid>
 <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Kongxuan Xing; Gang Qu; Haiqiong Yang; Jinwen She; Linlin Peng; Mingxin Li; Xing Zhang; Shancheng Jiang]]></dc:creator>
 <dc:identifier>doi:10.1016/j.dss.2026.114803</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Proving a negative is difficult: positive and unlabeled financial statement fraud detection via multi-modal graph auto-encoders</title>
+<link>https://doi.org/10.1016/j.dss.2026.114798</link>
+<guid isPermaLink="false">10.1016/j.dss.2026.114798</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Xusheng Sun; Li Zhou; Gang Wang; Chee-Wee Tan; Shanlin Yang]]></dc:creator>
+<dc:identifier>doi:10.1016/j.dss.2026.114798</dc:identifier>
 <description></description>
 </item>
 <item>

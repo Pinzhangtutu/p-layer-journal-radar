@@ -9,7 +9,7 @@
 <description>JET — Elsevier · Latest in: Articles in Press · Subfield: economics</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/jet.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 03 Dec 2026 06:54:47 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 07:44:50 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -427,15 +427,6 @@
 <description></description>
 </item>
 <item>
-<title>Efficiency with Political Power Dynamics and Costly Policy Change</title>
-<link>https://doi.org/10.1016/j.jet.2026.106277</link>
-<guid isPermaLink="false">10.1016/j.jet.2026.106277</guid>
-<pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Hülya Eraslan; Adriana Piazza]]></dc:creator>
-<dc:identifier>doi:10.1016/j.jet.2026.106277</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Asymmetric optimal auction design with loss-averse bidders</title>
 <link>https://doi.org/10.1016/j.jet.2026.106186</link>
 <guid isPermaLink="false">10.1016/j.jet.2026.106186</guid>
@@ -472,15 +463,6 @@
 <description></description>
 </item>
 <item>
-<title>Credit rationing in unsecured debt markets</title>
-<link>https://doi.org/10.1016/j.jet.2026.106188</link>
-<guid isPermaLink="false">10.1016/j.jet.2026.106188</guid>
-<pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[V. Filipe Martins-da-Rocha; Toàn Phan; Yiannis Vailakis]]></dc:creator>
-<dc:identifier>doi:10.1016/j.jet.2026.106188</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Positive and negative selection in bargaining</title>
 <link>https://doi.org/10.1016/j.jet.2026.106190</link>
 <guid isPermaLink="false">10.1016/j.jet.2026.106190</guid>
@@ -496,6 +478,15 @@
 <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Marina Agranov; Gabriel Lopez-Moctezuma; Philipp Strack; Omer Tamuz]]></dc:creator>
 <dc:identifier>doi:10.1016/j.jet.2026.106203</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Credit rationing in unsecured debt markets</title>
+<link>https://doi.org/10.1016/j.jet.2026.106188</link>
+<guid isPermaLink="false">10.1016/j.jet.2026.106188</guid>
+<pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[V. Filipe Martins-da-Rocha; Toàn Phan; Yiannis Vailakis]]></dc:creator>
+<dc:identifier>doi:10.1016/j.jet.2026.106188</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -604,6 +595,15 @@
 <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Hiroki Shinozaki]]></dc:creator>
 <dc:identifier>doi:10.1016/j.jet.2026.106276</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Efficiency with political power dynamics and costly policy change</title>
+<link>https://doi.org/10.1016/j.jet.2026.106277</link>
+<guid isPermaLink="false">10.1016/j.jet.2026.106277</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Hülya Eraslan; Adriana Piazza]]></dc:creator>
+<dc:identifier>doi:10.1016/j.jet.2026.106277</dc:identifier>
 <description></description>
 </item>
 </channel>

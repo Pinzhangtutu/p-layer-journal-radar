@@ -9,18 +9,9 @@
 <description>JEPG — APA · Latest in: OnlineFirst · Subfield: psychology</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/jepg.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 03 Dec 2026 06:54:47 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 07:44:50 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
-<item>
-<title>Visual and auditory object recognition in relation to spatial ability.</title>
-<link>https://doi.org/10.1037/xge0001931</link>
-<guid isPermaLink="false">10.1037/xge0001931</guid>
-<pubDate>Wed, 01 Jul 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Conor J. R. Smithson; Jason K. Chow; Andrew J. Tomarken; Isabel Gauthier]]></dc:creator>
-<dc:identifier>doi:10.1037/xge0001931</dc:identifier>
-<description></description>
-</item>
 <item>
 <title>A two-dimensional framework for prior knowledge in goal-directed navigation.</title>
 <link>https://doi.org/10.1037/xge0001950</link>
@@ -160,6 +151,15 @@
 <guid isPermaLink="false">10.1037/xge0001998.supp</guid>
 <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
 <dc:identifier>doi:10.1037/xge0001998.supp</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>How do adults react to varying degrees of gender atypicality in adolescents? The roles of target gender and how atypicality is defined.</title>
+<link>https://doi.org/10.1037/xge0002030</link>
+<guid isPermaLink="false">10.1037/xge0002030</guid>
+<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Ethan Meimoun; Virginie Bonnot; Andrei Cimpian; Cristina Aelenei]]></dc:creator>
+<dc:identifier>doi:10.1037/xge0002030</dc:identifier>
 <description></description>
 </item>
 <item>
