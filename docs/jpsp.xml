@@ -9,7 +9,7 @@
 <description>JPSP — APA · Latest in: OnlineFirst · Subfield: psychology</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/jpsp.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 04 Dec 2026 20:40:07 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 07:18:06 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -67,21 +67,21 @@
 <description></description>
 </item>
 <item>
-<title>From people to prompts: Understanding susceptibility to persuasion in conversations with artificial intelligence.</title>
-<link>https://doi.org/10.1037/pspi0000531</link>
-<guid isPermaLink="false">10.1037/pspi0000531</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Geoff Tomaino; SungJin Jung]]></dc:creator>
-<dc:identifier>doi:10.1037/pspi0000531</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>“But what about my free speech?” Free speech appeals reduce accountability for bias.</title>
 <link>https://doi.org/10.1037/pspa0000498</link>
 <guid isPermaLink="false">10.1037/pspa0000498</guid>
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Ivuoma Ngozi Onyeador; Felix Danbold; Kylie Michelle Davis]]></dc:creator>
 <dc:identifier>doi:10.1037/pspa0000498</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>From people to prompts: Understanding susceptibility to persuasion in conversations with artificial intelligence.</title>
+<link>https://doi.org/10.1037/pspi0000531</link>
+<guid isPermaLink="false">10.1037/pspi0000531</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Geoff Tomaino; SungJin Jung]]></dc:creator>
+<dc:identifier>doi:10.1037/pspi0000531</dc:identifier>
 <description></description>
 </item>
 <item>

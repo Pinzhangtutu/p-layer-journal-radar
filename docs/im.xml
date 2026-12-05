@@ -9,7 +9,7 @@
 <description>IM — Elsevier · Latest in: Articles in Press · Subfield: is</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/im.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 04 Dec 2026 20:40:07 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 07:18:06 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -94,15 +94,6 @@
 <description></description>
 </item>
 <item>
-<title>Ambiguous Green Lights: How the EU AI Act Spurs Parallel Innovation and Security Investment in E-Commerce</title>
-<link>https://doi.org/10.1016/j.im.2026.104486</link>
-<guid isPermaLink="false">10.1016/j.im.2026.104486</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Chaofan Yang; Wilson Li; Bingqing Xiong]]></dc:creator>
-<dc:identifier>doi:10.1016/j.im.2026.104486</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>When does generative AI adoption pay off? ethical governance as a dynamic capability in SMEs</title>
 <link>https://doi.org/10.1016/j.im.2026.104436</link>
 <guid isPermaLink="false">10.1016/j.im.2026.104436</guid>
@@ -157,15 +148,6 @@
 <description></description>
 </item>
 <item>
-<title>Rapid Prediction of Online Customer Profiles Using Eye-Tracking Data: An Interpretable Machine Learning Approach</title>
-<link>https://doi.org/10.1016/j.im.2026.104484</link>
-<guid isPermaLink="false">10.1016/j.im.2026.104484</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Mei Yang; Zike Cao; Xuecong Lu; Milena Head; Du Ni]]></dc:creator>
-<dc:identifier>doi:10.1016/j.im.2026.104484</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Embedding text in crowdfunding campaign cover images: The impact on funding outcomes</title>
 <link>https://doi.org/10.1016/j.im.2026.104439</link>
 <guid isPermaLink="false">10.1016/j.im.2026.104439</guid>
@@ -184,21 +166,21 @@
 <description></description>
 </item>
 <item>
-<title>The effects of AI identity disclosure on user responses: A meta-analysis</title>
-<link>https://doi.org/10.1016/j.im.2026.104411</link>
-<guid isPermaLink="false">10.1016/j.im.2026.104411</guid>
-<pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Hao Chen; Mengqi Sun; Haitao Chen; Bailing Liu]]></dc:creator>
-<dc:identifier>doi:10.1016/j.im.2026.104411</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Effectiveness of empathetic AI in health management on consumers’ advice adherence: The moderating roles of digital devices and health conditions</title>
 <link>https://doi.org/10.1016/j.im.2026.104412</link>
 <guid isPermaLink="false">10.1016/j.im.2026.104412</guid>
 <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Shuqin Liu; Chundong Zheng; Nianfeng Zeng]]></dc:creator>
 <dc:identifier>doi:10.1016/j.im.2026.104412</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>The effects of AI identity disclosure on user responses: A meta-analysis</title>
+<link>https://doi.org/10.1016/j.im.2026.104411</link>
+<guid isPermaLink="false">10.1016/j.im.2026.104411</guid>
+<pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Hao Chen; Mengqi Sun; Haitao Chen; Bailing Liu]]></dc:creator>
+<dc:identifier>doi:10.1016/j.im.2026.104411</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -328,30 +310,21 @@
 <description></description>
 </item>
 <item>
-<title>Beyond speculation: Explaining the intention to use cryptocurrency</title>
-<link>https://doi.org/10.1016/j.im.2026.104410</link>
-<guid isPermaLink="false">10.1016/j.im.2026.104410</guid>
-<pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Pouyan Esmaeilzadeh; Karlene Cousins; Hemang Subramanian; Arun Rai]]></dc:creator>
-<dc:identifier>doi:10.1016/j.im.2026.104410</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>The impact of corporate artificial intelligence adoption on labor employment in competitive strategic contexts</title>
-<link>https://doi.org/10.1016/j.im.2026.104400</link>
-<guid isPermaLink="false">10.1016/j.im.2026.104400</guid>
-<pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Canjun Chen; Lelin Lv; Changxin Xu]]></dc:creator>
-<dc:identifier>doi:10.1016/j.im.2026.104400</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>A stakeholder perspective-based ranking system for assessing the sustainable performance of decentralized applications (DApps)</title>
 <link>https://doi.org/10.1016/j.im.2026.104414</link>
 <guid isPermaLink="false">10.1016/j.im.2026.104414</guid>
 <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Yifei Shuang; Xi Zhao; Hsing K. Cheng; Jian Li; Hong Mei]]></dc:creator>
 <dc:identifier>doi:10.1016/j.im.2026.104414</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Beyond speculation: Explaining the intention to use cryptocurrency</title>
+<link>https://doi.org/10.1016/j.im.2026.104410</link>
+<guid isPermaLink="false">10.1016/j.im.2026.104410</guid>
+<pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Pouyan Esmaeilzadeh; Karlene Cousins; Hemang Subramanian; Arun Rai]]></dc:creator>
+<dc:identifier>doi:10.1016/j.im.2026.104410</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -364,6 +337,15 @@
 <description></description>
 </item>
 <item>
+<title>Ambiguous green lights: How the EU AI Act Spurs parallel innovation and security investment in e-commerce</title>
+<link>https://doi.org/10.1016/j.im.2026.104486</link>
+<guid isPermaLink="false">10.1016/j.im.2026.104486</guid>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Chaofan Yang; Wilson Li; Bingqing Xiong]]></dc:creator>
+<dc:identifier>doi:10.1016/j.im.2026.104486</dc:identifier>
+<description></description>
+</item>
+<item>
 <title>AI-generated images in E-commerce: mitigating perceived uncertainty with two compensatory control strategies</title>
 <link>https://doi.org/10.1016/j.im.2026.104474</link>
 <guid isPermaLink="false">10.1016/j.im.2026.104474</guid>
@@ -373,12 +355,12 @@
 <description></description>
 </item>
 <item>
-<title>The double-edged sword of visual realism: how mental health chatbot avatars influence users’ self-disclosure and use intentions</title>
-<link>https://doi.org/10.1016/j.im.2026.104469</link>
-<guid isPermaLink="false">10.1016/j.im.2026.104469</guid>
-<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Shiqi Bai; Boying Li; Chee Wei Phang; Yu Guo; Jingjing Fan]]></dc:creator>
-<dc:identifier>doi:10.1016/j.im.2026.104469</dc:identifier>
+<title>Rapid prediction of online customer profiles using eye-tracking data: an interpretable machine learning approach</title>
+<link>https://doi.org/10.1016/j.im.2026.104484</link>
+<guid isPermaLink="false">10.1016/j.im.2026.104484</guid>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Mei Yang; Zike Cao; Xuecong Lu; Milena Head; Du Ni]]></dc:creator>
+<dc:identifier>doi:10.1016/j.im.2026.104484</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -391,12 +373,12 @@
 <description></description>
 </item>
 <item>
-<title>Ethics vs. exhaustion: Ethical AI design and job burnout in takeout platforms</title>
-<link>https://doi.org/10.1016/j.im.2026.104462</link>
-<guid isPermaLink="false">10.1016/j.im.2026.104462</guid>
+<title>The double-edged sword of visual realism: how mental health chatbot avatars influence users’ self-disclosure and use intentions</title>
+<link>https://doi.org/10.1016/j.im.2026.104469</link>
+<guid isPermaLink="false">10.1016/j.im.2026.104469</guid>
 <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Nan Feng; Xueqing Wang; Aihui Chen; Yu Zhang]]></dc:creator>
-<dc:identifier>doi:10.1016/j.im.2026.104462</dc:identifier>
+<dc:creator><![CDATA[Shiqi Bai; Boying Li; Chee Wei Phang; Yu Guo; Jingjing Fan]]></dc:creator>
+<dc:identifier>doi:10.1016/j.im.2026.104469</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -406,6 +388,15 @@
 <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Xiang Gong; Xinjuan Li; Jinming Dang; Xiaoxiao Liu; Zhenxin Xiao]]></dc:creator>
 <dc:identifier>doi:10.1016/j.im.2026.104471</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Ethics vs. exhaustion: Ethical AI design and job burnout in takeout platforms</title>
+<link>https://doi.org/10.1016/j.im.2026.104462</link>
+<guid isPermaLink="false">10.1016/j.im.2026.104462</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Nan Feng; Xueqing Wang; Aihui Chen; Yu Zhang]]></dc:creator>
+<dc:identifier>doi:10.1016/j.im.2026.104462</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -490,21 +481,21 @@
 <description></description>
 </item>
 <item>
-<title>What works when: calibrating temporal focus for crowdfunding success</title>
-<link>https://doi.org/10.1016/j.im.2026.104456</link>
-<guid isPermaLink="false">10.1016/j.im.2026.104456</guid>
-<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Yu-Wei Lin; Shiyu Yang; Aravinda Garimella]]></dc:creator>
-<dc:identifier>doi:10.1016/j.im.2026.104456</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Beyond integration to validation: the differential impact of physicians’ knowledge collaboration behaviors on online medical team performance</title>
 <link>https://doi.org/10.1016/j.im.2026.104452</link>
 <guid isPermaLink="false">10.1016/j.im.2026.104452</guid>
 <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Han Long; Hong Wu]]></dc:creator>
 <dc:identifier>doi:10.1016/j.im.2026.104452</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>What works when: calibrating temporal focus for crowdfunding success</title>
+<link>https://doi.org/10.1016/j.im.2026.104456</link>
+<guid isPermaLink="false">10.1016/j.im.2026.104456</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Yu-Wei Lin; Shiyu Yang; Aravinda Garimella]]></dc:creator>
+<dc:identifier>doi:10.1016/j.im.2026.104456</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -553,21 +544,21 @@
 <description></description>
 </item>
 <item>
-<title>Crafting Persuasive Environmental Messages for Virtual Influencers: The Role of Anthropomorphic Conversational Style, Persuasion Appeal, and Behavioral Context</title>
-<link>https://doi.org/10.1016/j.im.2026.104461</link>
-<guid isPermaLink="false">10.1016/j.im.2026.104461</guid>
-<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Calvin Wan; Daisy Lee; Peggy M.L. Ng; Raffaele Filieri]]></dc:creator>
-<dc:identifier>doi:10.1016/j.im.2026.104461</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Asymmetric trust production in human–AI augmentation: the structural vulnerability of affected groups</title>
 <link>https://doi.org/10.1016/j.im.2026.104454</link>
 <guid isPermaLink="false">10.1016/j.im.2026.104454</guid>
 <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[ChangHyun Lee; Kyung Jin Cha]]></dc:creator>
 <dc:identifier>doi:10.1016/j.im.2026.104454</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Crafting Persuasive Environmental Messages for Virtual Influencers: The Role of Anthropomorphic Conversational Style, Persuasion Appeal, and Behavioral Context</title>
+<link>https://doi.org/10.1016/j.im.2026.104461</link>
+<guid isPermaLink="false">10.1016/j.im.2026.104461</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Calvin Wan; Daisy Lee; Peggy M.L. Ng; Raffaele Filieri]]></dc:creator>
+<dc:identifier>doi:10.1016/j.im.2026.104461</dc:identifier>
 <description></description>
 </item>
 <item>
