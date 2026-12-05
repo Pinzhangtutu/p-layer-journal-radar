@@ -9,7 +9,7 @@
 <description>DSS — Elsevier · Latest in: Articles in Press · Subfield: is</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/dss.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 05 Dec 2026 07:18:06 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 20:17:52 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -46,15 +46,6 @@
 <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Nadine Schröder; Andreas Falke; Herbert Endres]]></dc:creator>
 <dc:identifier>doi:10.1016/j.dss.2026.114700</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Analyzing voluntary employee turnover: A data-driven explanatory modeling approach</title>
-<link>https://doi.org/10.1016/j.dss.2026.114713</link>
-<guid isPermaLink="false">10.1016/j.dss.2026.114713</guid>
-<pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Elisa Pöppel; Alexander Schiller; Lucas Weinfurtner]]></dc:creator>
-<dc:identifier>doi:10.1016/j.dss.2026.114713</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -127,6 +118,15 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Sonika Singhal; Yeongin Kim; Seonjun Kang; Victoria Yoon]]></dc:creator>
 <dc:identifier>doi:10.1016/j.dss.2026.114773</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Please help (Only if you want to): Politeness strategies and crowdfunding success</title>
+<link>https://doi.org/10.1016/j.dss.2026.114807</link>
+<guid isPermaLink="false">10.1016/j.dss.2026.114807</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Yasamin Hadavi; Xunyi Wang; Robin L. Wakefield; Stacie Petter]]></dc:creator>
+<dc:identifier>doi:10.1016/j.dss.2026.114807</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -445,15 +445,6 @@
 <description></description>
 </item>
 <item>
-<title>More than meets the eye: a multimodal analysis of sentiment misalignment in sponsored content for social media user engagement</title>
-<link>https://doi.org/10.1016/j.dss.2026.114804</link>
-<guid isPermaLink="false">10.1016/j.dss.2026.114804</guid>
-<pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Zilong Liu; Yiru Guo; Xuequn Wang; Haomin Yang; Xin (Robert) Luo]]></dc:creator>
-<dc:identifier>doi:10.1016/j.dss.2026.114804</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Toward explainable clinical decision support for irregular and incomplete ICU EHRs: An observation-aware multi-level attention model</title>
 <link>https://doi.org/10.1016/j.dss.2026.114756</link>
 <guid isPermaLink="false">10.1016/j.dss.2026.114756</guid>
@@ -469,6 +460,15 @@
 <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Zhongyi Wang; Eric W.T. Ngai; Zhang Wen; Yuhang Tian; Sihan Li]]></dc:creator>
 <dc:identifier>doi:10.1016/j.dss.2026.114754</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>More than meets the eye: A multimodal analysis of sentiment misalignment in sponsored content for social media user engagement</title>
+<link>https://doi.org/10.1016/j.dss.2026.114804</link>
+<guid isPermaLink="false">10.1016/j.dss.2026.114804</guid>
+<pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Zilong Liu; Yiru Guo; Xuequn Wang; Haomin Yang; Xin (Robert) Luo]]></dc:creator>
+<dc:identifier>doi:10.1016/j.dss.2026.114804</dc:identifier>
 <description></description>
 </item>
 <item>

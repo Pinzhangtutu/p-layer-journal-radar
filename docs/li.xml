@@ -9,7 +9,7 @@
 <description>LI — Elsevier · Latest in: Articles in Press · Subfield: education</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/li.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 05 Dec 2026 07:18:06 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 20:17:52 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -256,15 +256,6 @@
 <description></description>
 </item>
 <item>
-<title>Enhancing belief change with refutation podcast conversations</title>
-<link>https://doi.org/10.1016/j.learninstruc.2026.102420</link>
-<guid isPermaLink="false">10.1016/j.learninstruc.2026.102420</guid>
-<pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Jana Asberger; Eva Thomm; Madeleine Müller; Marcus Berger; Johannes Bauer]]></dc:creator>
-<dc:identifier>doi:10.1016/j.learninstruc.2026.102420</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Interrelations among metacognitive control, working memory, and learning</title>
 <link>https://doi.org/10.1016/j.learninstruc.2026.102507</link>
 <guid isPermaLink="false">10.1016/j.learninstruc.2026.102507</guid>
@@ -280,6 +271,15 @@
 <pubDate>Thu, 01 Apr 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Tony C.A. Tan; Tim Fütterer; Trude Nilsen; Steffen Zitzmann]]></dc:creator>
 <dc:identifier>doi:10.1016/j.learninstruc.2026.102504</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Peer Tutoring in Preschool Problem-Solving: Process Insights</title>
+<link>https://doi.org/10.1016/j.learninstruc.2026.102519</link>
+<guid isPermaLink="false">10.1016/j.learninstruc.2026.102519</guid>
+<pubDate>Thu, 01 Apr 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Zuzana Jančík Petrová; Marek Urban; Kamila Urban]]></dc:creator>
+<dc:identifier>doi:10.1016/j.learninstruc.2026.102519</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -301,15 +301,6 @@
 <description></description>
 </item>
 <item>
-<title>Can elementary schools compensate for disparities across Europe?</title>
-<link>https://doi.org/10.1016/j.learninstruc.2026.102458</link>
-<guid isPermaLink="false">10.1016/j.learninstruc.2026.102458</guid>
-<pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Thomas Brüggemann; Ulrich Ludewig; Jakob Schwerter; Nele McElvany; Philipp Doebler]]></dc:creator>
-<dc:identifier>doi:10.1016/j.learninstruc.2026.102458</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Happy or redundant? Retrieval practice enhances lasting learning in non-interactive teaching for low-quality explanations</title>
 <link>https://doi.org/10.1016/j.learninstruc.2026.102462</link>
 <guid isPermaLink="false">10.1016/j.learninstruc.2026.102462</guid>
@@ -325,6 +316,15 @@
 <pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Yayun Gong; Junyu Huang; Lei Bao; Haidong Li; Junmin Liu; Peng Jing; Jianwen Xiong; Xiaoyu Tang]]></dc:creator>
 <dc:identifier>doi:10.1016/j.learninstruc.2026.102475</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Can elementary schools compensate for disparities across Europe?</title>
+<link>https://doi.org/10.1016/j.learninstruc.2026.102458</link>
+<guid isPermaLink="false">10.1016/j.learninstruc.2026.102458</guid>
+<pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Thomas Brüggemann; Ulrich Ludewig; Jakob Schwerter; Nele McElvany; Philipp Doebler]]></dc:creator>
+<dc:identifier>doi:10.1016/j.learninstruc.2026.102458</dc:identifier>
 <description></description>
 </item>
 <item>
