@@ -9,18 +9,9 @@
 <description>IM — Elsevier · Latest in: Articles in Press · Subfield: is</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/im.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 08 Dec 2026 01:46:34 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 18:02:54 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
-<item>
-<title>Breaking the spiral of silence in social media: The interplay between opinion climates and hardcore user identity</title>
-<link>https://doi.org/10.1016/j.im.2026.104430</link>
-<guid isPermaLink="false">10.1016/j.im.2026.104430</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Wanghao Dong; Weijun Wang; Wenjing Zhong; Yu Tong; Wei Wang; Chunmei Gan]]></dc:creator>
-<dc:identifier>doi:10.1016/j.im.2026.104430</dc:identifier>
-<description></description>
-</item>
 <item>
 <title>The sooner the better? Timing effects on managerial responses to negative online reviews</title>
 <link>https://doi.org/10.1016/j.im.2026.104433</link>
@@ -28,6 +19,15 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Morgan X. Yang; Irina Y. Yu; Kevin J. Zeng; Wenting Feng]]></dc:creator>
 <dc:identifier>doi:10.1016/j.im.2026.104433</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Breaking the spiral of silence in social media: The interplay between opinion climates and hardcore user identity</title>
+<link>https://doi.org/10.1016/j.im.2026.104430</link>
+<guid isPermaLink="false">10.1016/j.im.2026.104430</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Wanghao Dong; Weijun Wang; Wenjing Zhong; Yu Tong; Wei Wang; Chunmei Gan]]></dc:creator>
+<dc:identifier>doi:10.1016/j.im.2026.104430</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -145,6 +145,15 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Yang Liu; Junming Zeng; Shan Liu; Lu Han]]></dc:creator>
 <dc:identifier>doi:10.1016/j.im.2026.104418</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Catalyzing Privacy: How Loss of Information Control and Situation Awareness Instigate Information Privacy Concerns</title>
+<link>https://doi.org/10.1016/j.im.2026.104487</link>
+<guid isPermaLink="false">10.1016/j.im.2026.104487</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Kevin Kim; Eric Bachura; Philip Menard; Merrill Warkentin]]></dc:creator>
+<dc:identifier>doi:10.1016/j.im.2026.104487</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -310,21 +319,12 @@
 <description></description>
 </item>
 <item>
-<title>Beyond speculation: Explaining the intention to use cryptocurrency</title>
-<link>https://doi.org/10.1016/j.im.2026.104410</link>
-<guid isPermaLink="false">10.1016/j.im.2026.104410</guid>
+<title>A stakeholder perspective-based ranking system for assessing the sustainable performance of decentralized applications (DApps)</title>
+<link>https://doi.org/10.1016/j.im.2026.104414</link>
+<guid isPermaLink="false">10.1016/j.im.2026.104414</guid>
 <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Pouyan Esmaeilzadeh; Karlene Cousins; Hemang Subramanian; Arun Rai]]></dc:creator>
-<dc:identifier>doi:10.1016/j.im.2026.104410</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>The impact of corporate artificial intelligence adoption on labor employment in competitive strategic contexts</title>
-<link>https://doi.org/10.1016/j.im.2026.104400</link>
-<guid isPermaLink="false">10.1016/j.im.2026.104400</guid>
-<pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Canjun Chen; Lelin Lv; Changxin Xu]]></dc:creator>
-<dc:identifier>doi:10.1016/j.im.2026.104400</dc:identifier>
+<dc:creator><![CDATA[Yifei Shuang; Xi Zhao; Hsing K. Cheng; Jian Li; Hong Mei]]></dc:creator>
+<dc:identifier>doi:10.1016/j.im.2026.104414</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -382,21 +382,21 @@
 <description></description>
 </item>
 <item>
-<title>Ethics vs. exhaustion: Ethical AI design and job burnout in takeout platforms</title>
-<link>https://doi.org/10.1016/j.im.2026.104462</link>
-<guid isPermaLink="false">10.1016/j.im.2026.104462</guid>
-<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Nan Feng; Xueqing Wang; Aihui Chen; Yu Zhang]]></dc:creator>
-<dc:identifier>doi:10.1016/j.im.2026.104462</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>When product display video meets social commerce: an elaboration likelihood model perspective</title>
 <link>https://doi.org/10.1016/j.im.2026.104471</link>
 <guid isPermaLink="false">10.1016/j.im.2026.104471</guid>
 <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Xiang Gong; Xinjuan Li; Jinming Dang; Xiaoxiao Liu; Zhenxin Xiao]]></dc:creator>
 <dc:identifier>doi:10.1016/j.im.2026.104471</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Ethics vs. exhaustion: Ethical AI design and job burnout in takeout platforms</title>
+<link>https://doi.org/10.1016/j.im.2026.104462</link>
+<guid isPermaLink="false">10.1016/j.im.2026.104462</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Nan Feng; Xueqing Wang; Aihui Chen; Yu Zhang]]></dc:creator>
+<dc:identifier>doi:10.1016/j.im.2026.104462</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -535,15 +535,6 @@
 <description></description>
 </item>
 <item>
-<title>Human- vs. AI-labeled recommenders: Effectiveness across personalization, discount, and popularity message framing</title>
-<link>https://doi.org/10.1016/j.im.2026.104464</link>
-<guid isPermaLink="false">10.1016/j.im.2026.104464</guid>
-<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Xingyu Chen; Li Ji; Mengzhou Zhuang; Chuang Tang]]></dc:creator>
-<dc:identifier>doi:10.1016/j.im.2026.104464</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Asymmetric trust production in human–AI augmentation: the structural vulnerability of affected groups</title>
 <link>https://doi.org/10.1016/j.im.2026.104454</link>
 <guid isPermaLink="false">10.1016/j.im.2026.104454</guid>
@@ -559,6 +550,15 @@
 <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Calvin Wan; Daisy Lee; Peggy M.L. Ng; Raffaele Filieri]]></dc:creator>
 <dc:identifier>doi:10.1016/j.im.2026.104461</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Human- vs. AI-labeled recommenders: Effectiveness across personalization, discount, and popularity message framing</title>
+<link>https://doi.org/10.1016/j.im.2026.104464</link>
+<guid isPermaLink="false">10.1016/j.im.2026.104464</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Xingyu Chen; Li Ji; Mengzhou Zhuang; Chuang Tang]]></dc:creator>
+<dc:identifier>doi:10.1016/j.im.2026.104464</dc:identifier>
 <description></description>
 </item>
 <item>

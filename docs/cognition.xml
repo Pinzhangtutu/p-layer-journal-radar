@@ -9,7 +9,7 @@
 <description>Cognition — Elsevier · Latest in: Articles in Press · Subfield: psychology</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/cognition.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 08 Dec 2026 01:46:34 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 18:02:54 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -76,21 +76,21 @@
 <description></description>
 </item>
 <item>
-<title>Regressive judgments: how people fail to account for regression in other people's judgments</title>
-<link>https://doi.org/10.1016/j.cognition.2026.106796</link>
-<guid isPermaLink="false">10.1016/j.cognition.2026.106796</guid>
-<pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Chris Harris; Anna Schulte; Hans Alves]]></dc:creator>
-<dc:identifier>doi:10.1016/j.cognition.2026.106796</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Working- and long-term memory target templates converge to produce coactive guidance of attention during visual search</title>
 <link>https://doi.org/10.1016/j.cognition.2026.106747</link>
 <guid isPermaLink="false">10.1016/j.cognition.2026.106747</guid>
 <pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Brett Bahle; Zexuan Niu; Jeremy Strueder; Andrew Hollingworth]]></dc:creator>
 <dc:identifier>doi:10.1016/j.cognition.2026.106747</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Regressive judgments: how people fail to account for regression in other people's judgments</title>
+<link>https://doi.org/10.1016/j.cognition.2026.106796</link>
+<guid isPermaLink="false">10.1016/j.cognition.2026.106796</guid>
+<pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Chris Harris; Anna Schulte; Hans Alves]]></dc:creator>
+<dc:identifier>doi:10.1016/j.cognition.2026.106796</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -121,6 +121,15 @@
 <description></description>
 </item>
 <item>
+<title>Mind the cueing design: Order effects mask benefits of congruency pre-cues</title>
+<link>https://doi.org/10.1016/j.cognition.2026.106777</link>
+<guid isPermaLink="false">10.1016/j.cognition.2026.106777</guid>
+<pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Christopher O. Nuño; Máté Gyurkovics; Julie M. Bugg]]></dc:creator>
+<dc:identifier>doi:10.1016/j.cognition.2026.106777</dc:identifier>
+<description></description>
+</item>
+<item>
 <title>The role of bilingualism and executive functions in the comprehension of which-questions by typically developing and autistic children</title>
 <link>https://doi.org/10.1016/j.cognition.2026.106756</link>
 <guid isPermaLink="false">10.1016/j.cognition.2026.106756</guid>
@@ -136,15 +145,6 @@
 <pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Julien Eychenne]]></dc:creator>
 <dc:identifier>doi:10.1016/j.cognition.2026.106795</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Mind the cueing design: Order effects mask benefits of congruency pre-cues</title>
-<link>https://doi.org/10.1016/j.cognition.2026.106777</link>
-<guid isPermaLink="false">10.1016/j.cognition.2026.106777</guid>
-<pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Christopher O. Nuño; Máté Gyurkovics; Julie M. Bugg]]></dc:creator>
-<dc:identifier>doi:10.1016/j.cognition.2026.106777</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -229,15 +229,6 @@
 <description></description>
 </item>
 <item>
-<title>A free energy principle account of musical valence, arousal, and emotionality</title>
-<link>https://doi.org/10.1016/j.cognition.2026.106786</link>
-<guid isPermaLink="false">10.1016/j.cognition.2026.106786</guid>
-<pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Kai Ishida; Hiroshi Nittono]]></dc:creator>
-<dc:identifier>doi:10.1016/j.cognition.2026.106786</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Repetition increases belief in implausible statements more than for plausible statements</title>
 <link>https://doi.org/10.1016/j.cognition.2026.106780</link>
 <guid isPermaLink="false">10.1016/j.cognition.2026.106780</guid>
@@ -256,6 +247,15 @@
 <description></description>
 </item>
 <item>
+<title>A free energy principle account of musical valence, arousal, and emotionality</title>
+<link>https://doi.org/10.1016/j.cognition.2026.106786</link>
+<guid isPermaLink="false">10.1016/j.cognition.2026.106786</guid>
+<pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Kai Ishida; Hiroshi Nittono]]></dc:creator>
+<dc:identifier>doi:10.1016/j.cognition.2026.106786</dc:identifier>
+<description></description>
+</item>
+<item>
 <title>Social relevance reshapes memory encoding and promotes false memories across sensory modalities</title>
 <link>https://doi.org/10.1016/j.cognition.2026.106791</link>
 <guid isPermaLink="false">10.1016/j.cognition.2026.106791</guid>
@@ -265,21 +265,21 @@
 <description></description>
 </item>
 <item>
-<title>Computational complexity improves recognition memory for reward-relevant attributes</title>
-<link>https://doi.org/10.1016/j.cognition.2026.106772</link>
-<guid isPermaLink="false">10.1016/j.cognition.2026.106772</guid>
-<pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Andreas Kapounek; Lee de-Wit; Peter Bossaerts]]></dc:creator>
-<dc:identifier>doi:10.1016/j.cognition.2026.106772</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Repetition bias in self-directed learning</title>
 <link>https://doi.org/10.1016/j.cognition.2026.106764</link>
 <guid isPermaLink="false">10.1016/j.cognition.2026.106764</guid>
 <pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Alexandr Ten; Michiko Sakaki; Kou Murayama]]></dc:creator>
 <dc:identifier>doi:10.1016/j.cognition.2026.106764</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Computational complexity improves recognition memory for reward-relevant attributes</title>
+<link>https://doi.org/10.1016/j.cognition.2026.106772</link>
+<guid isPermaLink="false">10.1016/j.cognition.2026.106772</guid>
+<pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Andreas Kapounek; Lee de-Wit; Peter Bossaerts]]></dc:creator>
+<dc:identifier>doi:10.1016/j.cognition.2026.106772</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -328,6 +328,15 @@
 <description></description>
 </item>
 <item>
+<title>When looking away means looking inward: contextual interpretation of gaze aversions determines their attentional value</title>
+<link>https://doi.org/10.1016/j.cognition.2026.106771</link>
+<guid isPermaLink="false">10.1016/j.cognition.2026.106771</guid>
+<pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Amit Zehngut; Shlomit Yuval-Greenberg]]></dc:creator>
+<dc:identifier>doi:10.1016/j.cognition.2026.106771</dc:identifier>
+<description></description>
+</item>
+<item>
 <title>Cognitive forecasting: How intuitive theories of attention shape anticipated risk preferences</title>
 <link>https://doi.org/10.1016/j.cognition.2026.106741</link>
 <guid isPermaLink="false">10.1016/j.cognition.2026.106741</guid>
@@ -343,15 +352,6 @@
 <pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Evan Westra; Gavin Robert Foster]]></dc:creator>
 <dc:identifier>doi:10.1016/j.cognition.2026.106781</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>When looking away means looking inward: contextual interpretation of gaze aversions determines their attentional value</title>
-<link>https://doi.org/10.1016/j.cognition.2026.106771</link>
-<guid isPermaLink="false">10.1016/j.cognition.2026.106771</guid>
-<pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Amit Zehngut; Shlomit Yuval-Greenberg]]></dc:creator>
-<dc:identifier>doi:10.1016/j.cognition.2026.106771</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -472,21 +472,21 @@
 <description></description>
 </item>
 <item>
-<title>The cost of “what might have been”: false memories for counterfactual actions</title>
-<link>https://doi.org/10.1016/j.cognition.2026.106701</link>
-<guid isPermaLink="false">10.1016/j.cognition.2026.106701</guid>
-<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Silvia Seghezzi; Maia Juliet Armstrong; Patrick Haggard]]></dc:creator>
-<dc:identifier>doi:10.1016/j.cognition.2026.106701</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>The objecthood of visual working memory representations influences their interaction with attention</title>
 <link>https://doi.org/10.1016/j.cognition.2026.106727</link>
 <guid isPermaLink="false">10.1016/j.cognition.2026.106727</guid>
 <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Litian Chen; Jiewei Zheng; Mengjiao Xu; Ping Zhu; Yingtao Fu; Mowei Shen; Hui Chen]]></dc:creator>
 <dc:identifier>doi:10.1016/j.cognition.2026.106727</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>The cost of “what might have been”: false memories for counterfactual actions</title>
+<link>https://doi.org/10.1016/j.cognition.2026.106701</link>
+<guid isPermaLink="false">10.1016/j.cognition.2026.106701</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Silvia Seghezzi; Maia Juliet Armstrong; Patrick Haggard]]></dc:creator>
+<dc:identifier>doi:10.1016/j.cognition.2026.106701</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -526,21 +526,21 @@
 <description></description>
 </item>
 <item>
-<title>The impact of visual imagery absence on fine-grained memory for object colour and size: an aphantasia study</title>
-<link>https://doi.org/10.1016/j.cognition.2026.106695</link>
-<guid isPermaLink="false">10.1016/j.cognition.2026.106695</guid>
-<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Xiangqi Luo; Minhong Zhu; Zhenjiang Cui; J.S.H. Taylor; Huafeng Tang; Zhiyun Dai; Xuliang Zhang; Yuxin Liu; Dorothy Z. Gao; Serena Yu-Xi Shi; Zaizhu Han]]></dc:creator>
-<dc:identifier>doi:10.1016/j.cognition.2026.106695</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>AI is not as conscious as humans: Essentialism in mental state attributions to artificial systems</title>
 <link>https://doi.org/10.1016/j.cognition.2026.106733</link>
 <guid isPermaLink="false">10.1016/j.cognition.2026.106733</guid>
 <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Louis Longin; Jurgis Karpus; Nadine Meertens; Bahador Bahrami; Ophelia Deroy]]></dc:creator>
 <dc:identifier>doi:10.1016/j.cognition.2026.106733</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>The impact of visual imagery absence on fine-grained memory for object colour and size: an aphantasia study</title>
+<link>https://doi.org/10.1016/j.cognition.2026.106695</link>
+<guid isPermaLink="false">10.1016/j.cognition.2026.106695</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Xiangqi Luo; Minhong Zhu; Zhenjiang Cui; J.S.H. Taylor; Huafeng Tang; Zhiyun Dai; Xuliang Zhang; Yuxin Liu; Dorothy Z. Gao; Serena Yu-Xi Shi; Zaizhu Han]]></dc:creator>
+<dc:identifier>doi:10.1016/j.cognition.2026.106695</dc:identifier>
 <description></description>
 </item>
 <item>
