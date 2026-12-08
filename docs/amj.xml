@@ -9,7 +9,7 @@
 <description>AMJ — AOM · Latest in: Articles in Press · Subfield: management</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/amj.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 07 Dec 2026 07:44:49 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 01:46:34 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -274,15 +274,6 @@
 <description></description>
 </item>
 <item>
-<title>Relationship Splintering and Repair: The Dynamics of Marginalization in Organizations</title>
-<link>https://doi.org/10.5465/amj.2022.1042</link>
-<guid isPermaLink="false">10.5465/amj.2022.1042</guid>
-<pubDate>Thu, 19 Mar 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Deniz Öztürk; John M. Amis]]></dc:creator>
-<dc:identifier>doi:10.5465/amj.2022.1042</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Trauma at Work: Reframing Experiences to Sustain Engagement</title>
 <link>https://doi.org/10.5465/amj.2023.1101</link>
 <guid isPermaLink="false">10.5465/amj.2023.1101</guid>
@@ -496,6 +487,15 @@
 <pubDate>Mon, 27 Apr 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Shiko M. Ben-Menahem; Vivianna F. He; Georg Von Krogh; Christian Wedl]]></dc:creator>
 <dc:identifier>doi:10.5465/amj.2024.0722</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Anchored in Stigma: The Endurance of Harmful Stigmatized Practices in Longshore Work</title>
+<link>https://doi.org/10.5465/amj.2024.0499</link>
+<guid isPermaLink="false">10.5465/amj.2024.0499</guid>
+<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Lucas Dufour; Meena Andiappan]]></dc:creator>
+<dc:identifier>doi:10.5465/amj.2024.0499</dc:identifier>
 <description></description>
 </item>
 <item>

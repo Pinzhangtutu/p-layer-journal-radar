@@ -9,7 +9,7 @@
 <description>OBHDP — Elsevier · Latest in: Articles in Press · Subfield: ob</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/obhdp.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 07 Dec 2026 07:44:49 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 01:46:34 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -91,15 +91,6 @@
 <pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Michael D. Baer; Maryam Kouchaki]]></dc:creator>
 <dc:identifier>doi:10.1016/j.obhdp.2025.104389</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>“You knew what you were getting into”: Perspective differences in gauging informed consent</title>
-<link>https://doi.org/10.1016/j.obhdp.2024.104386</link>
-<guid isPermaLink="false">10.1016/j.obhdp.2024.104386</guid>
-<pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Rachel Schlund; Vanessa K. Bohns]]></dc:creator>
-<dc:identifier>doi:10.1016/j.obhdp.2024.104386</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -319,21 +310,21 @@
 <description></description>
 </item>
 <item>
-<title>Microbreak bias: How and when supervisors penalize employees who regularly take short breaks from work</title>
-<link>https://doi.org/10.1016/j.obhdp.2026.104526</link>
-<guid isPermaLink="false">10.1016/j.obhdp.2026.104526</guid>
-<pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Trevor Watkins; Katelynn M. Sell; Lieke L. ten Brummelhuis]]></dc:creator>
-<dc:identifier>doi:10.1016/j.obhdp.2026.104526</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>A paradox of brokerage: alter distrust, network self-promotion, and the willingness to accept referrals from brokers</title>
 <link>https://doi.org/10.1016/j.obhdp.2026.104523</link>
 <guid isPermaLink="false">10.1016/j.obhdp.2026.104523</guid>
 <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Raina A. Brands; Garrett L. Brady; Ajay Mehra]]></dc:creator>
 <dc:identifier>doi:10.1016/j.obhdp.2026.104523</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Microbreak bias: How and when supervisors penalize employees who regularly take short breaks from work</title>
+<link>https://doi.org/10.1016/j.obhdp.2026.104526</link>
+<guid isPermaLink="false">10.1016/j.obhdp.2026.104526</guid>
+<pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Trevor Watkins; Katelynn M. Sell; Lieke L. ten Brummelhuis]]></dc:creator>
+<dc:identifier>doi:10.1016/j.obhdp.2026.104526</dc:identifier>
 <description></description>
 </item>
 <item>

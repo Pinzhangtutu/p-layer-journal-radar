@@ -9,7 +9,7 @@
 <description>LI — Elsevier · Latest in: Articles in Press · Subfield: education</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/li.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 07 Dec 2026 07:44:49 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 01:46:34 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -148,21 +148,21 @@
 <description></description>
 </item>
 <item>
-<title>How to communicate evidence to teachers: Comparing the effects of verbal and visual effect size representation [Registered Report – stage II]</title>
-<link>https://doi.org/10.1016/j.learninstruc.2026.102427</link>
-<guid isPermaLink="false">10.1016/j.learninstruc.2026.102427</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Florian Kühlwein; Samuel Merk; Jürgen Schneider; Kirstin Schmidt]]></dc:creator>
-<dc:identifier>doi:10.1016/j.learninstruc.2026.102427</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Mathematics at the core: Longitudinal network analysis of executive functions and academic performance in Chinese children</title>
 <link>https://doi.org/10.1016/j.learninstruc.2026.102457</link>
 <guid isPermaLink="false">10.1016/j.learninstruc.2026.102457</guid>
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Minyuan Song; Chao Ma; Xin Zhao; Xiujie Yang]]></dc:creator>
 <dc:identifier>doi:10.1016/j.learninstruc.2026.102457</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>How to communicate evidence to teachers: Comparing the effects of verbal and visual effect size representation [Registered Report – stage II]</title>
+<link>https://doi.org/10.1016/j.learninstruc.2026.102427</link>
+<guid isPermaLink="false">10.1016/j.learninstruc.2026.102427</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Florian Kühlwein; Samuel Merk; Jürgen Schneider; Kirstin Schmidt]]></dc:creator>
+<dc:identifier>doi:10.1016/j.learninstruc.2026.102427</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -247,15 +247,6 @@
 <description></description>
 </item>
 <item>
-<title>Exploring cognitive processes of professional vision: The role of student-oriented goals and visual attention in preservice teachers’ reasoning about classroom interactions</title>
-<link>https://doi.org/10.1016/j.learninstruc.2026.102404</link>
-<guid isPermaLink="false">10.1016/j.learninstruc.2026.102404</guid>
-<pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Ricardo Böheim; Martin Daumiller; Aldin Alijagic; Doris Lewalter; Andreas Gegenfurtner; Markus Dresel; Tina Seidel]]></dc:creator>
-<dc:identifier>doi:10.1016/j.learninstruc.2026.102404</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Interrelations among metacognitive control, working memory, and learning</title>
 <link>https://doi.org/10.1016/j.learninstruc.2026.102507</link>
 <guid isPermaLink="false">10.1016/j.learninstruc.2026.102507</guid>
@@ -283,6 +274,15 @@
 <description></description>
 </item>
 <item>
+<title>Learners’ Emotion Regulation Strategies and Perceptions of Their Effectiveness to Influence Emotions and Perceived Performance During Team-Based Medical Simulations</title>
+<link>https://doi.org/10.1016/j.learninstruc.2026.102516</link>
+<guid isPermaLink="false">10.1016/j.learninstruc.2026.102516</guid>
+<pubDate>Thu, 01 Apr 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Keerat Grewal; Sayed Azher; Matthew Moreno; Reinhard Pekrun; Jeffrey Wiseman; Susanne Lajoie; Ning-Zi Sun; Ryan Brydges; Allyson Hadwin; Gerald M. Fried; Elene Khalil; Tianying Sun; Jason M. Harley]]></dc:creator>
+<dc:identifier>doi:10.1016/j.learninstruc.2026.102516</dc:identifier>
+<description></description>
+</item>
+<item>
 <title>Teachers' attitudes toward students' mistakes and students’ mathematical creativity: The mediating role of diagnostic skills in a multi-level model based on organizational creative theory</title>
 <link>https://doi.org/10.1016/j.learninstruc.2026.102488</link>
 <guid isPermaLink="false">10.1016/j.learninstruc.2026.102488</guid>
@@ -301,15 +301,6 @@
 <description></description>
 </item>
 <item>
-<title>Can elementary schools compensate for disparities across Europe?</title>
-<link>https://doi.org/10.1016/j.learninstruc.2026.102458</link>
-<guid isPermaLink="false">10.1016/j.learninstruc.2026.102458</guid>
-<pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Thomas Brüggemann; Ulrich Ludewig; Jakob Schwerter; Nele McElvany; Philipp Doebler]]></dc:creator>
-<dc:identifier>doi:10.1016/j.learninstruc.2026.102458</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Happy or redundant? Retrieval practice enhances lasting learning in non-interactive teaching for low-quality explanations</title>
 <link>https://doi.org/10.1016/j.learninstruc.2026.102462</link>
 <guid isPermaLink="false">10.1016/j.learninstruc.2026.102462</guid>
@@ -325,6 +316,15 @@
 <pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Yayun Gong; Junyu Huang; Lei Bao; Haidong Li; Junmin Liu; Peng Jing; Jianwen Xiong; Xiaoyu Tang]]></dc:creator>
 <dc:identifier>doi:10.1016/j.learninstruc.2026.102475</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Can elementary schools compensate for disparities across Europe?</title>
+<link>https://doi.org/10.1016/j.learninstruc.2026.102458</link>
+<guid isPermaLink="false">10.1016/j.learninstruc.2026.102458</guid>
+<pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Thomas Brüggemann; Ulrich Ludewig; Jakob Schwerter; Nele McElvany; Philipp Doebler]]></dc:creator>
+<dc:identifier>doi:10.1016/j.learninstruc.2026.102458</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -364,15 +364,6 @@
 <description></description>
 </item>
 <item>
-<title>Benefits and challenges of an urban foraging program: A situated learning theory lens</title>
-<link>https://doi.org/10.1016/j.learninstruc.2026.102499</link>
-<guid isPermaLink="false">10.1016/j.learninstruc.2026.102499</guid>
-<pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Dafna Gan]]></dc:creator>
-<dc:identifier>doi:10.1016/j.learninstruc.2026.102499</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>From revision to learning transfer: Self- and socially shared-regulated pathways in AI-assisted feedback</title>
 <link>https://doi.org/10.1016/j.learninstruc.2026.102489</link>
 <guid isPermaLink="false">10.1016/j.learninstruc.2026.102489</guid>
@@ -388,6 +379,15 @@
 <pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Anthony J. Onwuegbuzie]]></dc:creator>
 <dc:identifier>doi:10.1016/j.learninstruc.2026.102486</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Benefits and challenges of an urban foraging program: A situated learning theory lens</title>
+<link>https://doi.org/10.1016/j.learninstruc.2026.102499</link>
+<guid isPermaLink="false">10.1016/j.learninstruc.2026.102499</guid>
+<pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Dafna Gan]]></dc:creator>
+<dc:identifier>doi:10.1016/j.learninstruc.2026.102499</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -490,12 +490,12 @@
 <description></description>
 </item>
 <item>
-<title>Key arithmetic word problems to assess children's understanding</title>
-<link>https://doi.org/10.1016/j.learninstruc.2026.102502</link>
-<guid isPermaLink="false">10.1016/j.learninstruc.2026.102502</guid>
+<title>Do you need to add (con)text to the equation? Subject-related, linguistic, and contextual factors in competence-oriented assessment</title>
+<link>https://doi.org/10.1016/j.learninstruc.2026.102464</link>
+<guid isPermaLink="false">10.1016/j.learninstruc.2026.102464</guid>
 <pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Jeanne Bagnoud; Emmanuel Sander]]></dc:creator>
-<dc:identifier>doi:10.1016/j.learninstruc.2026.102502</dc:identifier>
+<dc:creator><![CDATA[Dominik Leiss; Timo Ehmke; Lena Heine]]></dc:creator>
+<dc:identifier>doi:10.1016/j.learninstruc.2026.102464</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -508,12 +508,12 @@
 <description></description>
 </item>
 <item>
-<title>From growth mindset to social-emotional skills in early and mid-adolescence: A educational-cultural examination of an integrated mind-body-behavior framework</title>
-<link>https://doi.org/10.1016/j.learninstruc.2026.102498</link>
-<guid isPermaLink="false">10.1016/j.learninstruc.2026.102498</guid>
+<title>Key arithmetic word problems to assess children's understanding</title>
+<link>https://doi.org/10.1016/j.learninstruc.2026.102502</link>
+<guid isPermaLink="false">10.1016/j.learninstruc.2026.102502</guid>
 <pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Tong Zhou; Yi Liao; Xiaoyu Cheng; Liwei Liu; Wei Chen]]></dc:creator>
-<dc:identifier>doi:10.1016/j.learninstruc.2026.102498</dc:identifier>
+<dc:creator><![CDATA[Jeanne Bagnoud; Emmanuel Sander]]></dc:creator>
+<dc:identifier>doi:10.1016/j.learninstruc.2026.102502</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -526,12 +526,12 @@
 <description></description>
 </item>
 <item>
-<title>Do you need to add (con)text to the equation? Subject-related, linguistic, and contextual factors in competence-oriented assessment</title>
-<link>https://doi.org/10.1016/j.learninstruc.2026.102464</link>
-<guid isPermaLink="false">10.1016/j.learninstruc.2026.102464</guid>
+<title>From growth mindset to social-emotional skills in early and mid-adolescence: A educational-cultural examination of an integrated mind-body-behavior framework</title>
+<link>https://doi.org/10.1016/j.learninstruc.2026.102498</link>
+<guid isPermaLink="false">10.1016/j.learninstruc.2026.102498</guid>
 <pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Dominik Leiss; Timo Ehmke; Lena Heine]]></dc:creator>
-<dc:identifier>doi:10.1016/j.learninstruc.2026.102464</dc:identifier>
+<dc:creator><![CDATA[Tong Zhou; Yi Liao; Xiaoyu Cheng; Liwei Liu; Wei Chen]]></dc:creator>
+<dc:identifier>doi:10.1016/j.learninstruc.2026.102498</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -544,21 +544,21 @@
 <description></description>
 </item>
 <item>
-<title>Pretest measures – To include or not to include?</title>
-<link>https://doi.org/10.1016/j.learninstruc.2026.102495</link>
-<guid isPermaLink="false">10.1016/j.learninstruc.2026.102495</guid>
-<pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Carmen Köhler; Johannes Hartig]]></dc:creator>
-<dc:identifier>doi:10.1016/j.learninstruc.2026.102495</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>ICT use and student outcomes: Evidence from TIMSS 2019-2023</title>
 <link>https://doi.org/10.1016/j.learninstruc.2026.102485</link>
 <guid isPermaLink="false">10.1016/j.learninstruc.2026.102485</guid>
 <pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Nerea Gómez-Fernández; Mauro Mediavilla; Rubén Baeza-Cabrera]]></dc:creator>
 <dc:identifier>doi:10.1016/j.learninstruc.2026.102485</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Pretest measures – To include or not to include?</title>
+<link>https://doi.org/10.1016/j.learninstruc.2026.102495</link>
+<guid isPermaLink="false">10.1016/j.learninstruc.2026.102495</guid>
+<pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Carmen Köhler; Johannes Hartig]]></dc:creator>
+<dc:identifier>doi:10.1016/j.learninstruc.2026.102495</dc:identifier>
 <description></description>
 </item>
 <item>

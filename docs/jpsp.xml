@@ -9,27 +9,9 @@
 <description>JPSP — APA · Latest in: OnlineFirst · Subfield: psychology</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/jpsp.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 07 Dec 2026 07:44:49 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 01:46:34 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
-<item>
-<title>Fleeting generalization: How unstable belief updating keeps people overly pessimistic about talking to strangers.</title>
-<link>https://doi.org/10.1037/pspa0000483</link>
-<guid isPermaLink="false">10.1037/pspa0000483</guid>
-<pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Stav Atir; Nicholas Epley]]></dc:creator>
-<dc:identifier>doi:10.1037/pspa0000483</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Outgroup friendships and social influence in the development of adolescent attitudes toward secondary outgroups.</title>
-<link>https://doi.org/10.1037/pspi0000530</link>
-<guid isPermaLink="false">10.1037/pspi0000530</guid>
-<pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Tibor Zingora; Chloe Bracegirdle; Tobias H. Stark; Olivia Spiegler]]></dc:creator>
-<dc:identifier>doi:10.1037/pspi0000530</dc:identifier>
-<description></description>
-</item>
 <item>
 <title>Evaluating the predictive model for national life satisfaction from the world happiness report, between and within nations.</title>
 <link>https://doi.org/10.1037/pspp0000621</link>
@@ -67,21 +49,21 @@
 <description></description>
 </item>
 <item>
-<title>“But what about my free speech?” Free speech appeals reduce accountability for bias.</title>
-<link>https://doi.org/10.1037/pspa0000498</link>
-<guid isPermaLink="false">10.1037/pspa0000498</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Ivuoma Ngozi Onyeador; Felix Danbold; Kylie Michelle Davis]]></dc:creator>
-<dc:identifier>doi:10.1037/pspa0000498</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>From people to prompts: Understanding susceptibility to persuasion in conversations with artificial intelligence.</title>
 <link>https://doi.org/10.1037/pspi0000531</link>
 <guid isPermaLink="false">10.1037/pspi0000531</guid>
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Geoff Tomaino; SungJin Jung]]></dc:creator>
 <dc:identifier>doi:10.1037/pspi0000531</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>“But what about my free speech?” Free speech appeals reduce accountability for bias.</title>
+<link>https://doi.org/10.1037/pspa0000498</link>
+<guid isPermaLink="false">10.1037/pspa0000498</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Ivuoma Ngozi Onyeador; Felix Danbold; Kylie Michelle Davis]]></dc:creator>
+<dc:identifier>doi:10.1037/pspa0000498</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -578,6 +560,22 @@
 <guid isPermaLink="false">10.1037/pspi0000538.supp</guid>
 <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
 <dc:identifier>doi:10.1037/pspi0000538.supp</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Supplemental Material for Reciprocal Effects Between Loneliness and Self-Esteem Across Time</title>
+<link>https://doi.org/10.1037/pspp0000628.supp</link>
+<guid isPermaLink="false">10.1037/pspp0000628.supp</guid>
+<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+<dc:identifier>doi:10.1037/pspp0000628.supp</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Supplemental Material for Selfish Sharing: The Effect of Social Comparison on Sharing Behavior</title>
+<link>https://doi.org/10.1037/pspi0000542.supp</link>
+<guid isPermaLink="false">10.1037/pspi0000542.supp</guid>
+<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+<dc:identifier>doi:10.1037/pspi0000542.supp</dc:identifier>
 <description></description>
 </item>
 <item>
