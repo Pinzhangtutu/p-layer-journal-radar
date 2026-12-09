@@ -9,7 +9,7 @@
 <description>CSE — Elsevier · Latest in: Articles in Press · Subfield: education</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/cse.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 08 Dec 2026 18:02:54 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 10:59:32 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -55,6 +55,15 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Yuan-Hsuan Lee; Candace Walkington; Jiun-Yu Wu]]></dc:creator>
 <dc:identifier>doi:10.1016/j.compedu.2026.105757</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Integrating a generative AI-powered tutor agent with adaptive and fixed heuristic scaffolding: Effects on primary school students’ learning outcomes, AI literacy, dialogue depth, and human-AI dialogue transition patterns</title>
+<link>https://doi.org/10.1016/j.compedu.2026.105817</link>
+<guid isPermaLink="false">10.1016/j.compedu.2026.105817</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Yuru Lin; Yi Zhang; Yun-Fang Tu; Yijie Lu; Qing Li; Liyong Wan]]></dc:creator>
+<dc:identifier>doi:10.1016/j.compedu.2026.105817</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -130,15 +139,6 @@
 <description></description>
 </item>
 <item>
-<title>Preparing undergraduate education majors to make and use accessible digital instructional materials</title>
-<link>https://doi.org/10.1016/j.compedu.2026.105708</link>
-<guid isPermaLink="false">10.1016/j.compedu.2026.105708</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Mary Rice]]></dc:creator>
-<dc:identifier>doi:10.1016/j.compedu.2026.105708</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Artificial intelligence in educational leadership: A PRISMA-Guided bibliometric review and agenda for future research</title>
 <link>https://doi.org/10.1016/j.compedu.2026.105724</link>
 <guid isPermaLink="false">10.1016/j.compedu.2026.105724</guid>
@@ -148,21 +148,21 @@
 <description></description>
 </item>
 <item>
-<title>From computer-supported collaborative learning to human–AI collaboration: CSCL research in fifty years of Computers &amp; Education</title>
-<link>https://doi.org/10.1016/j.compedu.2026.105753</link>
-<guid isPermaLink="false">10.1016/j.compedu.2026.105753</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Ramazan Yilmaz; Fatma Gizem Karaoglan Yilmaz]]></dc:creator>
-<dc:identifier>doi:10.1016/j.compedu.2026.105753</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Measuring task-level behavioral learning engagement during text revision</title>
 <link>https://doi.org/10.1016/j.compedu.2026.105656</link>
 <guid isPermaLink="false">10.1016/j.compedu.2026.105656</guid>
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Ronja Schiller; Johanna Fleckenstein; Ute Mertens; Jennifer Meyer]]></dc:creator>
 <dc:identifier>doi:10.1016/j.compedu.2026.105656</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>From computer-supported collaborative learning to human–AI collaboration: CSCL research in fifty years of Computers &amp; Education</title>
+<link>https://doi.org/10.1016/j.compedu.2026.105753</link>
+<guid isPermaLink="false">10.1016/j.compedu.2026.105753</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Ramazan Yilmaz; Fatma Gizem Karaoglan Yilmaz]]></dc:creator>
+<dc:identifier>doi:10.1016/j.compedu.2026.105753</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -235,15 +235,6 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Nehama Zaklas; Tali Gazit]]></dc:creator>
 <dc:identifier>doi:10.1016/j.compedu.2026.105723</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>LLM-derived metrics in second language writing assessment: an explainable AI approach</title>
-<link>https://doi.org/10.1016/j.compedu.2026.105721</link>
-<guid isPermaLink="false">10.1016/j.compedu.2026.105721</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Jingying Hu; Yan Cong]]></dc:creator>
-<dc:identifier>doi:10.1016/j.compedu.2026.105721</dc:identifier>
 <description></description>
 </item>
 <item>
