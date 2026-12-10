@@ -9,7 +9,7 @@
 <description>DSS — Elsevier · Latest in: Articles in Press · Subfield: is</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/dss.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 09 Dec 2026 10:59:32 +0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 02:49:07 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -208,15 +208,6 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Jiantong Zhang; Yuting Zhang; Binhua Ye; Yushan Guo]]></dc:creator>
 <dc:identifier>doi:10.1016/j.dss.2026.114759</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Cognition-experience gap-guided sustained engagement prediction: A novel deep learning method</title>
-<link>https://doi.org/10.1016/j.dss.2026.114806</link>
-<guid isPermaLink="false">10.1016/j.dss.2026.114806</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Zicong Wang; Gang Chen; Jie Lin; Shuaiyong Xiao]]></dc:creator>
-<dc:identifier>doi:10.1016/j.dss.2026.114806</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -472,6 +463,15 @@
 <description></description>
 </item>
 <item>
+<title>Cognition-experience gap-guided sustained engagement prediction: A novel deep learning method</title>
+<link>https://doi.org/10.1016/j.dss.2026.114806</link>
+<guid isPermaLink="false">10.1016/j.dss.2026.114806</guid>
+<pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Zicong Wang; Gang Chen; Jie Lin; Shuaiyong Xiao]]></dc:creator>
+<dc:identifier>doi:10.1016/j.dss.2026.114806</dc:identifier>
+<description></description>
+</item>
+<item>
 <title>The ease effect: Examining the role of generative AI and conventional search in shaping the perceived difficulty of creative problems</title>
 <link>https://doi.org/10.1016/j.dss.2026.114805</link>
 <guid isPermaLink="false">10.1016/j.dss.2026.114805</guid>
@@ -580,21 +580,21 @@
 <description></description>
 </item>
 <item>
-<title>Realizing the value of people analytics: How and when it improves performance</title>
-<link>https://doi.org/10.1016/j.dss.2026.114801</link>
-<guid isPermaLink="false">10.1016/j.dss.2026.114801</guid>
-<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[A.Mohammed Abubakar; Ofir Turel]]></dc:creator>
-<dc:identifier>doi:10.1016/j.dss.2026.114801</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Coping with envy on social network sites: Cognitive dissonance and personality differences</title>
 <link>https://doi.org/10.1016/j.dss.2026.114785</link>
 <guid isPermaLink="false">10.1016/j.dss.2026.114785</guid>
 <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Qian Wang; Xixi Li; Jose Benitez]]></dc:creator>
 <dc:identifier>doi:10.1016/j.dss.2026.114785</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Realizing the value of people analytics: How and when it improves performance</title>
+<link>https://doi.org/10.1016/j.dss.2026.114801</link>
+<guid isPermaLink="false">10.1016/j.dss.2026.114801</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[A.Mohammed Abubakar; Ofir Turel]]></dc:creator>
+<dc:identifier>doi:10.1016/j.dss.2026.114801</dc:identifier>
 <description></description>
 </item>
 </channel>

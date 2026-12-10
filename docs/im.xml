@@ -9,18 +9,9 @@
 <description>IM — Elsevier · Latest in: Articles in Press · Subfield: is</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/im.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 09 Dec 2026 10:59:32 +0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 02:49:07 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
-<item>
-<title>The sooner the better? Timing effects on managerial responses to negative online reviews</title>
-<link>https://doi.org/10.1016/j.im.2026.104433</link>
-<guid isPermaLink="false">10.1016/j.im.2026.104433</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Morgan X. Yang; Irina Y. Yu; Kevin J. Zeng; Wenting Feng]]></dc:creator>
-<dc:identifier>doi:10.1016/j.im.2026.104433</dc:identifier>
-<description></description>
-</item>
 <item>
 <title>Breaking the spiral of silence in social media: The interplay between opinion climates and hardcore user identity</title>
 <link>https://doi.org/10.1016/j.im.2026.104430</link>
@@ -28,6 +19,15 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Wanghao Dong; Weijun Wang; Wenjing Zhong; Yu Tong; Wei Wang; Chunmei Gan]]></dc:creator>
 <dc:identifier>doi:10.1016/j.im.2026.104430</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>The sooner the better? Timing effects on managerial responses to negative online reviews</title>
+<link>https://doi.org/10.1016/j.im.2026.104433</link>
+<guid isPermaLink="false">10.1016/j.im.2026.104433</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Morgan X. Yang; Irina Y. Yu; Kevin J. Zeng; Wenting Feng]]></dc:creator>
+<dc:identifier>doi:10.1016/j.im.2026.104433</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -94,21 +94,21 @@
 <description></description>
 </item>
 <item>
-<title>When does generative AI adoption pay off? ethical governance as a dynamic capability in SMEs</title>
-<link>https://doi.org/10.1016/j.im.2026.104436</link>
-<guid isPermaLink="false">10.1016/j.im.2026.104436</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Tahereh Hasani]]></dc:creator>
-<dc:identifier>doi:10.1016/j.im.2026.104436</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Seeking love or fearing loss: divergent motivations in content creations of mega and micro creators on social media platforms</title>
 <link>https://doi.org/10.1016/j.im.2026.104434</link>
 <guid isPermaLink="false">10.1016/j.im.2026.104434</guid>
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Mengyuan Wang; Yaobin Lu; Qian Chen; Lv Yang]]></dc:creator>
 <dc:identifier>doi:10.1016/j.im.2026.104434</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>When does generative AI adoption pay off? ethical governance as a dynamic capability in SMEs</title>
+<link>https://doi.org/10.1016/j.im.2026.104436</link>
+<guid isPermaLink="false">10.1016/j.im.2026.104436</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Tahereh Hasani]]></dc:creator>
+<dc:identifier>doi:10.1016/j.im.2026.104436</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -328,21 +328,21 @@
 <description></description>
 </item>
 <item>
-<title>A double-edged sword? Creators’ responses to AIGC tagging on digital art-sharing platforms</title>
-<link>https://doi.org/10.1016/j.im.2026.104475</link>
-<guid isPermaLink="false">10.1016/j.im.2026.104475</guid>
-<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Xuan Liu; Peijian Song; Ling Xue]]></dc:creator>
-<dc:identifier>doi:10.1016/j.im.2026.104475</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Ambiguous green lights: How the EU AI Act Spurs parallel innovation and security investment in e-commerce</title>
 <link>https://doi.org/10.1016/j.im.2026.104486</link>
 <guid isPermaLink="false">10.1016/j.im.2026.104486</guid>
 <pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Chaofan Yang; Wilson Li; Bingqing Xiong]]></dc:creator>
 <dc:identifier>doi:10.1016/j.im.2026.104486</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>A double-edged sword? Creators’ responses to AIGC tagging on digital art-sharing platforms</title>
+<link>https://doi.org/10.1016/j.im.2026.104475</link>
+<guid isPermaLink="false">10.1016/j.im.2026.104475</guid>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Xuan Liu; Peijian Song; Ling Xue]]></dc:creator>
+<dc:identifier>doi:10.1016/j.im.2026.104475</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -382,21 +382,21 @@
 <description></description>
 </item>
 <item>
-<title>When product display video meets social commerce: an elaboration likelihood model perspective</title>
-<link>https://doi.org/10.1016/j.im.2026.104471</link>
-<guid isPermaLink="false">10.1016/j.im.2026.104471</guid>
-<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Xiang Gong; Xinjuan Li; Jinming Dang; Xiaoxiao Liu; Zhenxin Xiao]]></dc:creator>
-<dc:identifier>doi:10.1016/j.im.2026.104471</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Ethics vs. exhaustion: Ethical AI design and job burnout in takeout platforms</title>
 <link>https://doi.org/10.1016/j.im.2026.104462</link>
 <guid isPermaLink="false">10.1016/j.im.2026.104462</guid>
 <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Nan Feng; Xueqing Wang; Aihui Chen; Yu Zhang]]></dc:creator>
 <dc:identifier>doi:10.1016/j.im.2026.104462</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>When product display video meets social commerce: an elaboration likelihood model perspective</title>
+<link>https://doi.org/10.1016/j.im.2026.104471</link>
+<guid isPermaLink="false">10.1016/j.im.2026.104471</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Xiang Gong; Xinjuan Li; Jinming Dang; Xiaoxiao Liu; Zhenxin Xiao]]></dc:creator>
+<dc:identifier>doi:10.1016/j.im.2026.104471</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -535,21 +535,21 @@
 <description></description>
 </item>
 <item>
-<title>Crafting Persuasive Environmental Messages for Virtual Influencers: The Role of Anthropomorphic Conversational Style, Persuasion Appeal, and Behavioral Context</title>
-<link>https://doi.org/10.1016/j.im.2026.104461</link>
-<guid isPermaLink="false">10.1016/j.im.2026.104461</guid>
-<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Calvin Wan; Daisy Lee; Peggy M.L. Ng; Raffaele Filieri]]></dc:creator>
-<dc:identifier>doi:10.1016/j.im.2026.104461</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Human- vs. AI-labeled recommenders: Effectiveness across personalization, discount, and popularity message framing</title>
 <link>https://doi.org/10.1016/j.im.2026.104464</link>
 <guid isPermaLink="false">10.1016/j.im.2026.104464</guid>
 <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Xingyu Chen; Li Ji; Mengzhou Zhuang; Chuang Tang]]></dc:creator>
 <dc:identifier>doi:10.1016/j.im.2026.104464</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Crafting Persuasive Environmental Messages for Virtual Influencers: The Role of Anthropomorphic Conversational Style, Persuasion Appeal, and Behavioral Context</title>
+<link>https://doi.org/10.1016/j.im.2026.104461</link>
+<guid isPermaLink="false">10.1016/j.im.2026.104461</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Calvin Wan; Daisy Lee; Peggy M.L. Ng; Raffaele Filieri]]></dc:creator>
+<dc:identifier>doi:10.1016/j.im.2026.104461</dc:identifier>
 <description></description>
 </item>
 <item>
