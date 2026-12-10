@@ -9,7 +9,7 @@
 <description>GOM — SAGE · Latest in: OnlineFirst · Subfield: ob</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/gom.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 10 Dec 2026 02:49:07 +0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 22:21:31 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -52,15 +52,6 @@
 <content:encoded><![CDATA[Despite holding power and authority, leaders are not immune to loneliness. However, existing research has overlooked the impact of contextual factors and individual differences on the emergence of leader loneliness. This study addresses this gap by drawing on the process model of workplace loneliness to examine how and under what conditions organizational power distance increases leader loneliness. We propose that organizational power distance, as a cultural norm, provides guidance on appropriate social interactions between leaders and followers, thus impacting social closeness and leader loneliness. Through three waves of data collection from 416 leaders, this study found that leader perceived power distance reduces social closeness between leaders and their followers, which in turn increases leader loneliness. Furthermore, the negative relationship between reduced social closeness and leader loneliness is weaker when leaders have a lower level of need to belong. These findings highlight the importance of considering organizational context and individual differences in leader loneliness research. Practically, this study suggests that organizations should foster a culture that encourages open communication and social interaction opportunities between leaders and followers in order to mitigate leader loneliness.]]></content:encoded>
 </item>
 <item>
-<title>A Commentary on Sackett et al. (2025): New Venture Team Diversity as an Emergent Complex System</title>
-<link>https://doi.org/10.1177/10596011261428298</link>
-<guid isPermaLink="false">10.1177/10596011261428298</guid>
-<pubDate>Wed, 18 Feb 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Robert M. Yawson]]></dc:creator>
-<dc:identifier>doi:10.1177/10596011261428298</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Examining the Impact of Daily AI-Supported Work on Employee Outcomes: A Challenge-Hindrance Approach</title>
 <link>https://doi.org/10.1177/10596011261442927</link>
 <guid isPermaLink="false">10.1177/10596011261442927</guid>
@@ -79,6 +70,16 @@
 <dc:identifier>doi:10.1177/10596011261498382</dc:identifier>
 <description><![CDATA[This comment was originally developed as a response to Zimmerman, Swider, Woo, and Allen’s 2016 article “Who withdraws? Psychological individual differences and employee withdrawal behaviors,” published in the Journal of Applied Psychology. Zimmerman et al. proposed how the Cognitive Affective Personality System, or CAPS model, could help understand how the effects of Five Factor traits on withdrawal behaviors are mediated by psychological processes. However, the CAPS model was developed with a forceful rejection of the notion that such units serve as distal or ‘basic’ causes of individual differences in behavior. Our comment details how downgrading the prominence of such factors in line with CAPS theory can better advance our understanding of the psychological processes underlying variation in workplace behaviors. This comment has been slightly revised from the original submitted to JAP in 2016, particularly to provide discussion of more recent research.]]></description>
 <content:encoded><![CDATA[This comment was originally developed as a response to Zimmerman, Swider, Woo, and Allen’s 2016 article “Who withdraws? Psychological individual differences and employee withdrawal behaviors,” published in the Journal of Applied Psychology. Zimmerman et al. proposed how the Cognitive Affective Personality System, or CAPS model, could help understand how the effects of Five Factor traits on withdrawal behaviors are mediated by psychological processes. However, the CAPS model was developed with a forceful rejection of the notion that such units serve as distal or ‘basic’ causes of individual differences in behavior. Our comment details how downgrading the prominence of such factors in line with CAPS theory can better advance our understanding of the psychological processes underlying variation in workplace behaviors. This comment has been slightly revised from the original submitted to JAP in 2016, particularly to provide discussion of more recent research.]]></content:encoded>
+</item>
+<item>
+<title>Self-Regulatory Demands at Work: A Conceptual Framework</title>
+<link>https://doi.org/10.1177/10596011261511975</link>
+<guid isPermaLink="false">10.1177/10596011261511975</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Patrick D. Converse; Mina Milosevic; Allyson R. DePasse; Kauyer Lor; Nicholas A. Moon; Zachary B. Hesson; Ryan Gunter; Richard L. Griffith; Kenneth Pitts; Brian A. Moore]]></dc:creator>
+<dc:identifier>doi:10.1177/10596011261511975</dc:identifier>
+<description><![CDATA[Modern workers are experiencing increasing pressures to effectively self-regulate as they navigate the shifting complexities of the contemporary work environment. As a result, there is substantial interest in the self-regulation-related demands workers experience. However, existing work relevant to this issue has two major limitations: discussions of these demands appear to confound two conceptualizations and the set of self-regulatory demands workers may face has not been clearly established. The current work develops a conceptual framework of work-related self-regulatory demands that addresses these limitations. Drawing from control theory, we establish an integrative conceptualization of self-regulation demands and outline an expanded taxonomy of these demands. Specifically, this framework explicates distinctions among and connections between self-regulatory difficulties, requirements, and responses, and proposes a taxonomy of demands across the categories of goals, current states, and actions. In developing this self-regulatory demands framework, we clarify and formalize the critical yet neglected intersection of self-regulation and work-related demands, offering distinct descriptive, explanatory, and generative utility for both domains.]]></description>
+<content:encoded><![CDATA[Modern workers are experiencing increasing pressures to effectively self-regulate as they navigate the shifting complexities of the contemporary work environment. As a result, there is substantial interest in the self-regulation-related demands workers experience. However, existing work relevant to this issue has two major limitations: discussions of these demands appear to confound two conceptualizations and the set of self-regulatory demands workers may face has not been clearly established. The current work develops a conceptual framework of work-related self-regulatory demands that addresses these limitations. Drawing from control theory, we establish an integrative conceptualization of self-regulation demands and outline an expanded taxonomy of these demands. Specifically, this framework explicates distinctions among and connections between self-regulatory difficulties, requirements, and responses, and proposes a taxonomy of demands across the categories of goals, current states, and actions. In developing this self-regulatory demands framework, we clarify and formalize the critical yet neglected intersection of self-regulation and work-related demands, offering distinct descriptive, explanatory, and generative utility for both domains.]]></content:encoded>
 </item>
 <item>
 <title>Backcasting Artificial Intelligence-Driven Workplaces Through Future-Oriented Imagination: Space, Time, Practices and Routines</title>
@@ -160,19 +161,19 @@
 <content:encoded><![CDATA[This commentary builds on Schertler et al.’s (2026) study of inclusion in remote work settings by developing a leader-employee training framework aimed at improving inclusivity in remote contexts. It proposes that leaders receive training that develops capabilities for creating and signaling inclusive virtual environments, while employees receive training that develops the complementary capabilities to interpret, respond to, and reinforce inclusionary cues. The commentary further outlines how training can target belongingness and authenticity at both the leader- and employee-level. Importantly, it positions the leader-employee training framework within an organizational training system that incorporates a training needs assessment, sound instructional design principles, assessments of learning and transfer, and evaluations of whether training actually leads to improvements in remote work inclusivity over time. Guidance is also offered for remedying issues with training transfer.]]></content:encoded>
 </item>
 <item>
-<title>Publisher’s Note</title>
-<link>https://doi.org/10.1177/10596011261467710</link>
-<guid isPermaLink="false">10.1177/10596011261467710</guid>
-<pubDate>Tue, 14 Jul 2026 00:00:00 +0000</pubDate>
-<dc:identifier>doi:10.1177/10596011261467710</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Retraction</title>
 <link>https://doi.org/10.1177/10596011261465651</link>
 <guid isPermaLink="false">10.1177/10596011261465651</guid>
 <pubDate>Tue, 14 Jul 2026 00:00:00 +0000</pubDate>
 <dc:identifier>doi:10.1177/10596011261465651</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Publisher’s Note</title>
+<link>https://doi.org/10.1177/10596011261467710</link>
+<guid isPermaLink="false">10.1177/10596011261467710</guid>
+<pubDate>Tue, 14 Jul 2026 00:00:00 +0000</pubDate>
+<dc:identifier>doi:10.1177/10596011261467710</dc:identifier>
 <description></description>
 </item>
 <item>

@@ -9,7 +9,7 @@
 <description>MISQ — MISQ · Latest in: Online First · Subfield: is</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/misq.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 10 Dec 2026 02:49:07 +0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 22:21:31 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -322,15 +322,6 @@
 <content:encoded><![CDATA[Depression is a common mental disorder involving a depressed mood or the loss of pleasure for long periods, which can have serious societal and financial impacts. Social media-based depression detection is an effective method for facilitating early intervention to mitigate these impacts. Because decisions about whether to intervene based on such detection can have significant consequences for individuals, the reliability and interpretability of the detection process are essential. Although a few studies have explained such decisions based on the importance of linguistic or demographic features, these explanations do not directly relate to depression diagnostic criteria that are based on symptoms. To fill this gap, we developed a “focused temporal prototype network” (FTPNet) to detect depression and provide interpretations based on depressive symptoms as well as their temporal distribution. Extensive evaluations using large-scale datasets show that FTPNet outperformed comprehensive benchmark methods with an F1-score of 0.864. Our results also reveal fine-grained and emerging manifestations of depressive symptoms, such as “sharing admiration for a different life,” that are unnoted in traditional depression surveys like the Patient Health Questionnaire-9 (PHQ-9). We further conducted a user study to demonstrate improved interpretability over the benchmark. This study contributes to the information systems literature by introducing an interpretable approach to depression detection that models the temporal distribution of depressive symptoms. In practice, multiple stakeholders, such as social media platforms and volunteers, could apply our approach to identify depressed users and deliver targeted assistance.]]></content:encoded>
 </item>
 <item>
-<title>Guest Editorial</title>
-<link>https://doi.org/10.25300/misq/2026/504e2</link>
-<guid isPermaLink="false">10.25300/misq/2026/504e2</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Satish Nambisan]]></dc:creator>
-<dc:identifier>doi:10.25300/misq/2026/504e2</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>How Do Recommender Systems Benefit Online Retailers in the Long Run? Evidence from a Field Experiment</title>
 <link>https://doi.org/10.25300/misq/2026/18885</link>
 <guid isPermaLink="false">10.25300/misq/2026/18885</guid>
@@ -349,6 +340,15 @@
 <dc:identifier>doi:10.25300/misq/2026/19977</dc:identifier>
 <description><![CDATA[We examine the methodological problem in which information systems (IS) research that describes itself as interpretive does not interpret meaning—in particular, the subjective meanings with which people come to understand not only the technologies they are using and managing, but also the overall lifeworld in which they live and work—with the result that meaning-related phenomena go undetected, uninvestigated, and therefore untheorized. We provide a review of how IS scholars originally emphasized meaning when interpretive research was first introduced to the IS discipline, and we offer some motivating ideas pertaining to meaning that come from the phenomenology of Martin Heidegger and the phenomenology of Alfred Schutz. We cite Orlikowski (1993) as an exemplar with which to illustrate the difference that the interpretation of meaning makes to theory and to point out the problem that would result if meaning were not interpreted or even acknowledged. We then examine how a study published by Califf et al. (2020) in MIS Quarterly can be considered to neglect meaning, and we give additional examples of published articles that describe themselves as interpretive but are not transparent in reporting the details of any interpretation of meaning. We offer paths to correcting the methodological problem by returning to and restoring the importance of the basics of meaning.]]></description>
 <content:encoded><![CDATA[We examine the methodological problem in which information systems (IS) research that describes itself as interpretive does not interpret meaning—in particular, the subjective meanings with which people come to understand not only the technologies they are using and managing, but also the overall lifeworld in which they live and work—with the result that meaning-related phenomena go undetected, uninvestigated, and therefore untheorized. We provide a review of how IS scholars originally emphasized meaning when interpretive research was first introduced to the IS discipline, and we offer some motivating ideas pertaining to meaning that come from the phenomenology of Martin Heidegger and the phenomenology of Alfred Schutz. We cite Orlikowski (1993) as an exemplar with which to illustrate the difference that the interpretation of meaning makes to theory and to point out the problem that would result if meaning were not interpreted or even acknowledged. We then examine how a study published by Califf et al. (2020) in MIS Quarterly can be considered to neglect meaning, and we give additional examples of published articles that describe themselves as interpretive but are not transparent in reporting the details of any interpretation of meaning. We offer paths to correcting the methodological problem by returning to and restoring the importance of the basics of meaning.]]></content:encoded>
+</item>
+<item>
+<title>Guest Editorial</title>
+<link>https://doi.org/10.25300/misq/2026/504e2</link>
+<guid isPermaLink="false">10.25300/misq/2026/504e2</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Satish Nambisan]]></dc:creator>
+<dc:identifier>doi:10.25300/misq/2026/504e2</dc:identifier>
+<description></description>
 </item>
 <item>
 <title>Curbing Excessive Smartphone Use Through Precommitment Apps: A Multiple Discrete-Continuous Extreme Value Approach</title>

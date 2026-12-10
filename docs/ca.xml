@@ -9,7 +9,7 @@
 <description>CA — University of Chicago Press · Latest in: Online First · Subfield: anthropology</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/ca.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 10 Dec 2026 02:49:07 +0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 22:21:31 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -281,23 +281,6 @@
 <description></description>
 </item>
 <item>
-<title>Front Matter</title>
-<link>https://doi.org/10.1086/742280</link>
-<guid isPermaLink="false">10.1086/742280</guid>
-<pubDate>Wed, 01 Apr 2026 00:00:00 +0000</pubDate>
-<dc:identifier>doi:10.1086/742280</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Being in Work</title>
-<link>https://doi.org/10.1086/740874</link>
-<guid isPermaLink="false">10.1086/740874</guid>
-<pubDate>Wed, 01 Apr 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Stefanie Mauksch; Giorgio Brocco]]></dc:creator>
-<dc:identifier>doi:10.1086/740874</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Fishing with Firelight</title>
 <link>https://doi.org/10.1086/743590</link>
 <guid isPermaLink="false">10.1086/743590</guid>
@@ -313,6 +296,24 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Julia Ashworth]]></dc:creator>
 <dc:identifier>doi:10.1086/743556</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Emotions and Emergence at the Intersection of Adivasi Identity and Class in the Central Indian Highlands</title>
+<link>https://doi.org/10.1086/743771</link>
+<guid isPermaLink="false">10.1086/743771</guid>
+<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Daniel J. Read]]></dc:creator>
+<dc:identifier>doi:10.1086/743771</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>The Materialities of Wonder</title>
+<link>https://doi.org/10.1086/743591</link>
+<guid isPermaLink="false">10.1086/743591</guid>
+<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Veronica Strang]]></dc:creator>
+<dc:identifier>doi:10.1086/743591</dc:identifier>
 <description></description>
 </item>
 <item>
