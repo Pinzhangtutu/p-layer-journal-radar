@@ -9,18 +9,9 @@
 <description>IM — Elsevier · Latest in: Articles in Press · Subfield: is</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/im.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 10 Dec 2026 22:21:31 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 14:44:33 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
-<item>
-<title>Breaking the spiral of silence in social media: The interplay between opinion climates and hardcore user identity</title>
-<link>https://doi.org/10.1016/j.im.2026.104430</link>
-<guid isPermaLink="false">10.1016/j.im.2026.104430</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Wanghao Dong; Weijun Wang; Wenjing Zhong; Yu Tong; Wei Wang; Chunmei Gan]]></dc:creator>
-<dc:identifier>doi:10.1016/j.im.2026.104430</dc:identifier>
-<description></description>
-</item>
 <item>
 <title>The sooner the better? Timing effects on managerial responses to negative online reviews</title>
 <link>https://doi.org/10.1016/j.im.2026.104433</link>
@@ -28,6 +19,15 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Morgan X. Yang; Irina Y. Yu; Kevin J. Zeng; Wenting Feng]]></dc:creator>
 <dc:identifier>doi:10.1016/j.im.2026.104433</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Breaking the spiral of silence in social media: The interplay between opinion climates and hardcore user identity</title>
+<link>https://doi.org/10.1016/j.im.2026.104430</link>
+<guid isPermaLink="false">10.1016/j.im.2026.104430</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Wanghao Dong; Weijun Wang; Wenjing Zhong; Yu Tong; Wei Wang; Chunmei Gan]]></dc:creator>
+<dc:identifier>doi:10.1016/j.im.2026.104430</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -64,15 +64,6 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Zhe Li; Mi Zhou; Hasan Cavusoglu]]></dc:creator>
 <dc:identifier>doi:10.1016/j.im.2026.104437</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Toward Responsible Conversational Commerce: Understanding Communication Inefficiency in Human–Chatbot Interactions</title>
-<link>https://doi.org/10.1016/j.im.2026.104485</link>
-<guid isPermaLink="false">10.1016/j.im.2026.104485</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Wen Xie; Yue (Katherine) Feng; Xin Xu]]></dc:creator>
-<dc:identifier>doi:10.1016/j.im.2026.104485</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -148,15 +139,6 @@
 <description></description>
 </item>
 <item>
-<title>Catalyzing Privacy: How Loss of Information Control and Situation Awareness Instigate Information Privacy Concerns</title>
-<link>https://doi.org/10.1016/j.im.2026.104487</link>
-<guid isPermaLink="false">10.1016/j.im.2026.104487</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Kevin Kim; Eric Bachura; Philip Menard; Merrill Warkentin]]></dc:creator>
-<dc:identifier>doi:10.1016/j.im.2026.104487</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Embedding text in crowdfunding campaign cover images: The impact on funding outcomes</title>
 <link>https://doi.org/10.1016/j.im.2026.104439</link>
 <guid isPermaLink="false">10.1016/j.im.2026.104439</guid>
@@ -175,21 +157,21 @@
 <description></description>
 </item>
 <item>
-<title>The effects of AI identity disclosure on user responses: A meta-analysis</title>
-<link>https://doi.org/10.1016/j.im.2026.104411</link>
-<guid isPermaLink="false">10.1016/j.im.2026.104411</guid>
-<pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Hao Chen; Mengqi Sun; Haitao Chen; Bailing Liu]]></dc:creator>
-<dc:identifier>doi:10.1016/j.im.2026.104411</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Effectiveness of empathetic AI in health management on consumers’ advice adherence: The moderating roles of digital devices and health conditions</title>
 <link>https://doi.org/10.1016/j.im.2026.104412</link>
 <guid isPermaLink="false">10.1016/j.im.2026.104412</guid>
 <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Shuqin Liu; Chundong Zheng; Nianfeng Zeng]]></dc:creator>
 <dc:identifier>doi:10.1016/j.im.2026.104412</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>The effects of AI identity disclosure on user responses: A meta-analysis</title>
+<link>https://doi.org/10.1016/j.im.2026.104411</link>
+<guid isPermaLink="false">10.1016/j.im.2026.104411</guid>
+<pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Hao Chen; Mengqi Sun; Haitao Chen; Bailing Liu]]></dc:creator>
+<dc:identifier>doi:10.1016/j.im.2026.104411</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -328,12 +310,12 @@
 <description></description>
 </item>
 <item>
-<title>A double-edged sword? Creators’ responses to AIGC tagging on digital art-sharing platforms</title>
-<link>https://doi.org/10.1016/j.im.2026.104475</link>
-<guid isPermaLink="false">10.1016/j.im.2026.104475</guid>
+<title>Toward responsible conversational commerce: understanding communication inefficiency in human–chatbot interactions</title>
+<link>https://doi.org/10.1016/j.im.2026.104485</link>
+<guid isPermaLink="false">10.1016/j.im.2026.104485</guid>
 <pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Xuan Liu; Peijian Song; Ling Xue]]></dc:creator>
-<dc:identifier>doi:10.1016/j.im.2026.104475</dc:identifier>
+<dc:creator><![CDATA[Wen Xie; Yue (Katherine) Feng; Xin Xu]]></dc:creator>
+<dc:identifier>doi:10.1016/j.im.2026.104485</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -346,12 +328,30 @@
 <description></description>
 </item>
 <item>
+<title>A double-edged sword? Creators’ responses to AIGC tagging on digital art-sharing platforms</title>
+<link>https://doi.org/10.1016/j.im.2026.104475</link>
+<guid isPermaLink="false">10.1016/j.im.2026.104475</guid>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Xuan Liu; Peijian Song; Ling Xue]]></dc:creator>
+<dc:identifier>doi:10.1016/j.im.2026.104475</dc:identifier>
+<description></description>
+</item>
+<item>
 <title>AI-generated images in E-commerce: mitigating perceived uncertainty with two compensatory control strategies</title>
 <link>https://doi.org/10.1016/j.im.2026.104474</link>
 <guid isPermaLink="false">10.1016/j.im.2026.104474</guid>
 <pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Dexiang Yin; Qianwen Yin; Ziru Li; Sai Liang]]></dc:creator>
 <dc:identifier>doi:10.1016/j.im.2026.104474</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Catalyzing privacy: how loss of information control and situation awareness instigate information privacy concerns</title>
+<link>https://doi.org/10.1016/j.im.2026.104487</link>
+<guid isPermaLink="false">10.1016/j.im.2026.104487</guid>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Kevin Kim; Eric Bachura; Philip Menard; Merrill Warkentin]]></dc:creator>
+<dc:identifier>doi:10.1016/j.im.2026.104487</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -382,21 +382,21 @@
 <description></description>
 </item>
 <item>
-<title>Ethics vs. exhaustion: Ethical AI design and job burnout in takeout platforms</title>
-<link>https://doi.org/10.1016/j.im.2026.104462</link>
-<guid isPermaLink="false">10.1016/j.im.2026.104462</guid>
-<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Nan Feng; Xueqing Wang; Aihui Chen; Yu Zhang]]></dc:creator>
-<dc:identifier>doi:10.1016/j.im.2026.104462</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>When product display video meets social commerce: an elaboration likelihood model perspective</title>
 <link>https://doi.org/10.1016/j.im.2026.104471</link>
 <guid isPermaLink="false">10.1016/j.im.2026.104471</guid>
 <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Xiang Gong; Xinjuan Li; Jinming Dang; Xiaoxiao Liu; Zhenxin Xiao]]></dc:creator>
 <dc:identifier>doi:10.1016/j.im.2026.104471</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Ethics vs. exhaustion: Ethical AI design and job burnout in takeout platforms</title>
+<link>https://doi.org/10.1016/j.im.2026.104462</link>
+<guid isPermaLink="false">10.1016/j.im.2026.104462</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Nan Feng; Xueqing Wang; Aihui Chen; Yu Zhang]]></dc:creator>
+<dc:identifier>doi:10.1016/j.im.2026.104462</dc:identifier>
 <description></description>
 </item>
 <item>
