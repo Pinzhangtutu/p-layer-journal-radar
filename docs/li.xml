@@ -9,7 +9,7 @@
 <description>LI — Elsevier · Latest in: Articles in Press · Subfield: education</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/li.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 11 Dec 2026 14:44:33 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 09:21:00 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -220,30 +220,21 @@
 <description></description>
 </item>
 <item>
-<title>Towards an adaptive AI scaffold for developing student collaborative problem solving</title>
-<link>https://doi.org/10.1016/j.learninstruc.2026.102418</link>
-<guid isPermaLink="false">10.1016/j.learninstruc.2026.102418</guid>
-<pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Kester Wong; Sahan Bulathwela; Mutlu Cukurova]]></dc:creator>
-<dc:identifier>doi:10.1016/j.learninstruc.2026.102418</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Facilitating adaptive learning: A QCA study on conditions for learning in simulation games</title>
-<link>https://doi.org/10.1016/j.learninstruc.2026.102380</link>
-<guid isPermaLink="false">10.1016/j.learninstruc.2026.102380</guid>
-<pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Marieke de Wijse-van Heeswijk; Sander Meijerink; Etiënne Rouwette; Emma Avoyan]]></dc:creator>
-<dc:identifier>doi:10.1016/j.learninstruc.2026.102380</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Interrelations among metacognitive control, working memory, and learning</title>
 <link>https://doi.org/10.1016/j.learninstruc.2026.102507</link>
 <guid isPermaLink="false">10.1016/j.learninstruc.2026.102507</guid>
 <pubDate>Thu, 01 Apr 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Eileen Rüegg; Katharina Zimmermann; Mariëtte van Loon]]></dc:creator>
 <dc:identifier>doi:10.1016/j.learninstruc.2026.102507</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>The Language of Knowledge: Cognitive Costs in Multilingual Conceptual Learning</title>
+<link>https://doi.org/10.1016/j.learninstruc.2026.102505</link>
+<guid isPermaLink="false">10.1016/j.learninstruc.2026.102505</guid>
+<pubDate>Thu, 01 Apr 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Moritz Wußing; Roland H. Grabner; Kevin Baumschlager; Lennart Schalk; Bert de Smedt; Henrik Saalbach]]></dc:creator>
+<dc:identifier>doi:10.1016/j.learninstruc.2026.102505</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -274,6 +265,15 @@
 <description></description>
 </item>
 <item>
+<title>Cognitive Task Performance Benefits of the Pomodoro Technique: Stronger Effects for Lower Early Performers</title>
+<link>https://doi.org/10.1016/j.learninstruc.2026.102518</link>
+<guid isPermaLink="false">10.1016/j.learninstruc.2026.102518</guid>
+<pubDate>Thu, 01 Apr 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Jung Ae Park; Min Hae Song; Jooyong Park]]></dc:creator>
+<dc:identifier>doi:10.1016/j.learninstruc.2026.102518</dc:identifier>
+<description></description>
+</item>
+<item>
 <title>Talking to Oneself: Cognitive Private Speech and Testing–Optimizing Across Repeated Engineering Problem-Solving Tasks</title>
 <link>https://doi.org/10.1016/j.learninstruc.2026.102517</link>
 <guid isPermaLink="false">10.1016/j.learninstruc.2026.102517</guid>
@@ -301,15 +301,6 @@
 <description></description>
 </item>
 <item>
-<title>Can elementary schools compensate for disparities across Europe?</title>
-<link>https://doi.org/10.1016/j.learninstruc.2026.102458</link>
-<guid isPermaLink="false">10.1016/j.learninstruc.2026.102458</guid>
-<pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Thomas Brüggemann; Ulrich Ludewig; Jakob Schwerter; Nele McElvany; Philipp Doebler]]></dc:creator>
-<dc:identifier>doi:10.1016/j.learninstruc.2026.102458</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Happy or redundant? Retrieval practice enhances lasting learning in non-interactive teaching for low-quality explanations</title>
 <link>https://doi.org/10.1016/j.learninstruc.2026.102462</link>
 <guid isPermaLink="false">10.1016/j.learninstruc.2026.102462</guid>
@@ -325,6 +316,15 @@
 <pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Yayun Gong; Junyu Huang; Lei Bao; Haidong Li; Junmin Liu; Peng Jing; Jianwen Xiong; Xiaoyu Tang]]></dc:creator>
 <dc:identifier>doi:10.1016/j.learninstruc.2026.102475</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Can elementary schools compensate for disparities across Europe?</title>
+<link>https://doi.org/10.1016/j.learninstruc.2026.102458</link>
+<guid isPermaLink="false">10.1016/j.learninstruc.2026.102458</guid>
+<pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Thomas Brüggemann; Ulrich Ludewig; Jakob Schwerter; Nele McElvany; Philipp Doebler]]></dc:creator>
+<dc:identifier>doi:10.1016/j.learninstruc.2026.102458</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -364,15 +364,6 @@
 <description></description>
 </item>
 <item>
-<title>Benefits and challenges of an urban foraging program: A situated learning theory lens</title>
-<link>https://doi.org/10.1016/j.learninstruc.2026.102499</link>
-<guid isPermaLink="false">10.1016/j.learninstruc.2026.102499</guid>
-<pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Dafna Gan]]></dc:creator>
-<dc:identifier>doi:10.1016/j.learninstruc.2026.102499</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>From revision to learning transfer: Self- and socially shared-regulated pathways in AI-assisted feedback</title>
 <link>https://doi.org/10.1016/j.learninstruc.2026.102489</link>
 <guid isPermaLink="false">10.1016/j.learninstruc.2026.102489</guid>
@@ -388,6 +379,15 @@
 <pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Anthony J. Onwuegbuzie]]></dc:creator>
 <dc:identifier>doi:10.1016/j.learninstruc.2026.102486</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Benefits and challenges of an urban foraging program: A situated learning theory lens</title>
+<link>https://doi.org/10.1016/j.learninstruc.2026.102499</link>
+<guid isPermaLink="false">10.1016/j.learninstruc.2026.102499</guid>
+<pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Dafna Gan]]></dc:creator>
+<dc:identifier>doi:10.1016/j.learninstruc.2026.102499</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -544,21 +544,21 @@
 <description></description>
 </item>
 <item>
-<title>Pretest measures – To include or not to include?</title>
-<link>https://doi.org/10.1016/j.learninstruc.2026.102495</link>
-<guid isPermaLink="false">10.1016/j.learninstruc.2026.102495</guid>
-<pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Carmen Köhler; Johannes Hartig]]></dc:creator>
-<dc:identifier>doi:10.1016/j.learninstruc.2026.102495</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>ICT use and student outcomes: Evidence from TIMSS 2019-2023</title>
 <link>https://doi.org/10.1016/j.learninstruc.2026.102485</link>
 <guid isPermaLink="false">10.1016/j.learninstruc.2026.102485</guid>
 <pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Nerea Gómez-Fernández; Mauro Mediavilla; Rubén Baeza-Cabrera]]></dc:creator>
 <dc:identifier>doi:10.1016/j.learninstruc.2026.102485</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Pretest measures – To include or not to include?</title>
+<link>https://doi.org/10.1016/j.learninstruc.2026.102495</link>
+<guid isPermaLink="false">10.1016/j.learninstruc.2026.102495</guid>
+<pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Carmen Köhler; Johannes Hartig]]></dc:creator>
+<dc:identifier>doi:10.1016/j.learninstruc.2026.102495</dc:identifier>
 <description></description>
 </item>
 <item>

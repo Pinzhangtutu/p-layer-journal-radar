@@ -9,7 +9,7 @@
 <description>IJRM — Elsevier / EMAC · Latest in: Articles in Press · Subfield: marketing</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/ijrm.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 11 Dec 2026 14:44:33 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 09:21:00 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -202,21 +202,21 @@
 <description></description>
 </item>
 <item>
-<title>Awe-inspired sustainability: The moral elevation link</title>
-<link>https://doi.org/10.1016/j.ijresmar.2026.09.001</link>
-<guid isPermaLink="false">10.1016/j.ijresmar.2026.09.001</guid>
-<pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Amogh Kumbargeri; Atul Kumar; Shailendra Pratap Jain; Sukriti Sekhri; Yash Chakarvarty; Arvind Sahay]]></dc:creator>
-<dc:identifier>doi:10.1016/j.ijresmar.2026.09.001</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>The unexpected misbehavior exposure effect: How exposure to customer-to-customer misbehavior affects observers’ relationship expectations with frontline employees</title>
 <link>https://doi.org/10.1016/j.ijresmar.2025.08.002</link>
 <guid isPermaLink="false">10.1016/j.ijresmar.2025.08.002</guid>
 <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Jihao Hu; Jiehang Song; Chundong Zheng; Xavier Font]]></dc:creator>
 <dc:identifier>doi:10.1016/j.ijresmar.2025.08.002</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Awe-inspired sustainability: The moral elevation link</title>
+<link>https://doi.org/10.1016/j.ijresmar.2026.09.001</link>
+<guid isPermaLink="false">10.1016/j.ijresmar.2026.09.001</guid>
+<pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Amogh Kumbargeri; Atul Kumar; Shailendra Pratap Jain; Sukriti Sekhri; Yash Chakarvarty; Arvind Sahay]]></dc:creator>
+<dc:identifier>doi:10.1016/j.ijresmar.2026.09.001</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -247,21 +247,21 @@
 <description></description>
 </item>
 <item>
-<title>Donor migration to contractual relationships and the impact on charity income</title>
-<link>https://doi.org/10.1016/j.ijresmar.2025.12.004</link>
-<guid isPermaLink="false">10.1016/j.ijresmar.2025.12.004</guid>
-<pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Nhat Quang Le; Bram Foubert; Kathleen Cleeren; Barbara Briers]]></dc:creator>
-<dc:identifier>doi:10.1016/j.ijresmar.2025.12.004</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>The brand-equity implications of selling through hard discounters</title>
 <link>https://doi.org/10.1016/j.ijresmar.2026.01.005</link>
 <guid isPermaLink="false">10.1016/j.ijresmar.2026.01.005</guid>
 <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Joep van der Plas; Inge Geyskens; Marnik G. Dekimpe]]></dc:creator>
 <dc:identifier>doi:10.1016/j.ijresmar.2026.01.005</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Donor migration to contractual relationships and the impact on charity income</title>
+<link>https://doi.org/10.1016/j.ijresmar.2025.12.004</link>
+<guid isPermaLink="false">10.1016/j.ijresmar.2025.12.004</guid>
+<pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Nhat Quang Le; Bram Foubert; Kathleen Cleeren; Barbara Briers]]></dc:creator>
+<dc:identifier>doi:10.1016/j.ijresmar.2025.12.004</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -319,12 +319,30 @@
 <description></description>
 </item>
 <item>
+<title>Beyond means: A dynamic framework for predicting customer satisfaction</title>
+<link>https://doi.org/10.1016/j.ijresmar.2026.03.006</link>
+<guid isPermaLink="false">10.1016/j.ijresmar.2026.03.006</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Christof Naumzik; Abdurahman Maarouf; Stefan Feuerriegel; Markus Weinmann]]></dc:creator>
+<dc:identifier>doi:10.1016/j.ijresmar.2026.03.006</dc:identifier>
+<description></description>
+</item>
+<item>
 <title>Too good to be true: The inverted U-shaped effects of product image aesthetics on sales performance</title>
 <link>https://doi.org/10.1016/j.ijresmar.2026.11.003</link>
 <guid isPermaLink="false">10.1016/j.ijresmar.2026.11.003</guid>
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Xin Tian; Zhaoxu Lu]]></dc:creator>
 <dc:identifier>doi:10.1016/j.ijresmar.2026.11.003</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Same, same, but funny: Alleviating consumer concerns about copycatting through self-deprecating humor</title>
+<link>https://doi.org/10.1016/j.ijresmar.2026.11.006</link>
+<guid isPermaLink="false">10.1016/j.ijresmar.2026.11.006</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Seongun Jeon; Femke van Horen; Michail D. Kokkoris]]></dc:creator>
+<dc:identifier>doi:10.1016/j.ijresmar.2026.11.006</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -337,12 +355,111 @@
 <description></description>
 </item>
 <item>
-<title>Same, same, but funny: Alleviating consumer concerns about copycatting through self-deprecating humor</title>
-<link>https://doi.org/10.1016/j.ijresmar.2026.11.006</link>
-<guid isPermaLink="false">10.1016/j.ijresmar.2026.11.006</guid>
+<title>Familiarity backfire effects? Disentangling the competing effects of repetition and fact-checking corrections of brand misinformation</title>
+<link>https://doi.org/10.1016/j.ijresmar.2026.03.007</link>
+<guid isPermaLink="false">10.1016/j.ijresmar.2026.03.007</guid>
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Seongun Jeon; Femke van Horen; Michail D. Kokkoris]]></dc:creator>
-<dc:identifier>doi:10.1016/j.ijresmar.2026.11.006</dc:identifier>
+<dc:creator><![CDATA[Ipek N. Nibat; Olivier Trendel; Robert Mai; Tinka Krüger; Wassili Lasarov; Stefan Hoffmann]]></dc:creator>
+<dc:identifier>doi:10.1016/j.ijresmar.2026.03.007</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>The “sponsored content residue” in influencer marketing</title>
+<link>https://doi.org/10.1016/j.ijresmar.2026.02.001</link>
+<guid isPermaLink="false">10.1016/j.ijresmar.2026.02.001</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Han Zhang; Jichang Zhao]]></dc:creator>
+<dc:identifier>doi:10.1016/j.ijresmar.2026.02.001</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>AI appreciation effect: how contagious diseases influence medical AI adoption</title>
+<link>https://doi.org/10.1016/j.ijresmar.2026.03.001</link>
+<guid isPermaLink="false">10.1016/j.ijresmar.2026.03.001</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Ying Hu; Ying Ding]]></dc:creator>
+<dc:identifier>doi:10.1016/j.ijresmar.2026.03.001</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>When does sales system agility lead to organizational performance?</title>
+<link>https://doi.org/10.1016/j.ijresmar.2026.05.002</link>
+<guid isPermaLink="false">10.1016/j.ijresmar.2026.05.002</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Boas Bamberger; Arnd Vomberg; Christian Homburg]]></dc:creator>
+<dc:identifier>doi:10.1016/j.ijresmar.2026.05.002</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Designing retail bundles: Should you BYOB?</title>
+<link>https://doi.org/10.1016/j.ijresmar.2026.05.001</link>
+<guid isPermaLink="false">10.1016/j.ijresmar.2026.05.001</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[I. Shaine Chiu; Gary J. Russell; Thomas S. Gruca]]></dc:creator>
+<dc:identifier>doi:10.1016/j.ijresmar.2026.05.001</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Procurement, ad revenue sharing, or hybrid? A strategic analysis of content acquisition contracts on digital content platforms</title>
+<link>https://doi.org/10.1016/j.ijresmar.2026.12.002</link>
+<guid isPermaLink="false">10.1016/j.ijresmar.2026.12.002</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Yuansheng Wei; Xing Zhang]]></dc:creator>
+<dc:identifier>doi:10.1016/j.ijresmar.2026.12.002</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Passive voice in consumer complaints reveals fault attribution and predicts escalation</title>
+<link>https://doi.org/10.1016/j.ijresmar.2026.04.004</link>
+<guid isPermaLink="false">10.1016/j.ijresmar.2026.04.004</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Amir Sepehri; Rod Duclos; Jonah Berger]]></dc:creator>
+<dc:identifier>doi:10.1016/j.ijresmar.2026.04.004</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Getting hands on(line)? A meta-analysis of the effectiveness of extended realities in online retailing</title>
+<link>https://doi.org/10.1016/j.ijresmar.2026.04.003</link>
+<guid isPermaLink="false">10.1016/j.ijresmar.2026.04.003</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Kim Uhlendorf-Leo; Sebastian Uhrich; Franziska Völckner]]></dc:creator>
+<dc:identifier>doi:10.1016/j.ijresmar.2026.04.003</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Craftsmanship in the service encounter: A practice-based view</title>
+<link>https://doi.org/10.1016/j.ijresmar.2026.02.003</link>
+<guid isPermaLink="false">10.1016/j.ijresmar.2026.02.003</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Fabienne Berger-Remy; Delphine Dion; Clément Dubreuil]]></dc:creator>
+<dc:identifier>doi:10.1016/j.ijresmar.2026.02.003</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>The impact of word of mouth precision and consumer sophistication on firm pricing and profit</title>
+<link>https://doi.org/10.1016/j.ijresmar.2026.03.002</link>
+<guid isPermaLink="false">10.1016/j.ijresmar.2026.03.002</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Mohsen Foroughifar; David Soberman]]></dc:creator>
+<dc:identifier>doi:10.1016/j.ijresmar.2026.03.002</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>A consumption dimension-based approach to product perceived newness: concept, measurement, and validation</title>
+<link>https://doi.org/10.1016/j.ijresmar.2026.02.002</link>
+<guid isPermaLink="false">10.1016/j.ijresmar.2026.02.002</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Claire-Lise Ackermann; Blandine Hetet; Imène Belboula]]></dc:creator>
+<dc:identifier>doi:10.1016/j.ijresmar.2026.02.002</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Spatial captivity: When consumers dislike or like feeling constrained by material surroundings in service settings</title>
+<link>https://doi.org/10.1016/j.ijresmar.2026.03.005</link>
+<guid isPermaLink="false">10.1016/j.ijresmar.2026.03.005</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Martin P. Fritze; André Marchand; Thorsten Hennig-Thurau; Stéphanie Feiereisen; Vince Mitchell]]></dc:creator>
+<dc:identifier>doi:10.1016/j.ijresmar.2026.03.005</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -487,123 +604,6 @@
 <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Qing Tang; Xun (Irene) Huang; Kuangjie Zhang]]></dc:creator>
 <dc:identifier>doi:10.1016/j.ijresmar.2025.04.007</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Trajectories of brand afterlife</title>
-<link>https://doi.org/10.1016/j.ijresmar.2025.06.001</link>
-<guid isPermaLink="false">10.1016/j.ijresmar.2025.06.001</guid>
-<pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Jacob Ostberg; Benjamin J. Hartmann]]></dc:creator>
-<dc:identifier>doi:10.1016/j.ijresmar.2025.06.001</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>The impact of generative artificial intelligence on consumer reviews: Insights from a quasi-experiment</title>
-<link>https://doi.org/10.1016/j.ijresmar.2026.06.002</link>
-<guid isPermaLink="false">10.1016/j.ijresmar.2026.06.002</guid>
-<pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Weilong K.M. Gu; Martin Spann]]></dc:creator>
-<dc:identifier>doi:10.1016/j.ijresmar.2026.06.002</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>The Bible of publishing: a perspective inspired by Don Lehmann</title>
-<link>https://doi.org/10.1016/j.ijresmar.2026.04.001</link>
-<guid isPermaLink="false">10.1016/j.ijresmar.2026.04.001</guid>
-<pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Stefan Stremersch; Marnik Dekimpe; Jacob Goldenberg; PK Kannan; Eitan Muller; Koen Pauwels; Roland T. Rust; Martin Schreier; Jan-Benedict Steenkamp]]></dc:creator>
-<dc:identifier>doi:10.1016/j.ijresmar.2026.04.001</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Digital platforms 2.0: Emerging topics, opportunities, and challenges</title>
-<link>https://doi.org/10.1016/j.ijresmar.2026.03.003</link>
-<guid isPermaLink="false">10.1016/j.ijresmar.2026.03.003</guid>
-<pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Shrabastee Banerjee; Ishita Chakraborty; Hana Choi; Hannes Datta; Remi Daviet; Chiara Farronato; Minkyung Kim; Anja Lambrecht; Puneet Manchanda; Aniko Öry; Ananya Sen; Marshall Van Alstyne; Prasad Vana; Kenneth C. Wilbur; Xu Zhang; Bobby Zhou]]></dc:creator>
-<dc:identifier>doi:10.1016/j.ijresmar.2026.03.003</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Financial infidelity asymmetry predicts couples’ financial and relationship well-being</title>
-<link>https://doi.org/10.1016/j.ijresmar.2025.07.003</link>
-<guid isPermaLink="false">10.1016/j.ijresmar.2025.07.003</guid>
-<pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Hristina Nikolova; Jenny G. Olson; Joe J. Gladstone]]></dc:creator>
-<dc:identifier>doi:10.1016/j.ijresmar.2025.07.003</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Integrating neuro-psychological habit research into consumer choice models</title>
-<link>https://doi.org/10.1016/j.ijresmar.2025.10.002</link>
-<guid isPermaLink="false">10.1016/j.ijresmar.2025.10.002</guid>
-<pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Ryan Webb; Jessica Fong; Peter Landry; Julia Levine; Alexendra Steiny Wellsjo; Olivia Natan; Asaf Mazar; Clarice Y. Zhao; Phillippa Lally; Sanne de Wit; John P. O’Doherty; Andrew T. Ching; Raphael Thomadsen; Matthew Osborne; Mark E. Bouton; Wendy Wood; Colin F. Camerer]]></dc:creator>
-<dc:identifier>doi:10.1016/j.ijresmar.2025.10.002</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Determining the quality of B2C sales leads from online chats</title>
-<link>https://doi.org/10.1016/j.ijresmar.2025.07.001</link>
-<guid isPermaLink="false">10.1016/j.ijresmar.2025.07.001</guid>
-<pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Valerie Good; Abhi Bhattacharya; Bryan W. Hochstein; Clay M. Voorhees]]></dc:creator>
-<dc:identifier>doi:10.1016/j.ijresmar.2025.07.001</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>A topic change point model for phrase-based topic inference</title>
-<link>https://doi.org/10.1016/j.ijresmar.2025.05.004</link>
-<guid isPermaLink="false">10.1016/j.ijresmar.2025.05.004</guid>
-<pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Joachim Büschken; Greg M. Allenby]]></dc:creator>
-<dc:identifier>doi:10.1016/j.ijresmar.2025.05.004</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Probabilistic Machine Learning: New Frontiers for Modeling Consumers and their Choices</title>
-<link>https://doi.org/10.1016/j.ijresmar.2024.11.002</link>
-<guid isPermaLink="false">10.1016/j.ijresmar.2024.11.002</guid>
-<pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Ryan Dew; Nicolas Padilla; Lan E. Luo; Shin Oblander; Asim Ansari; Khaled Boughanmi; Michael Braun; Fred Feinberg; Jia Liu; Thomas Otter; Longxiu Tian; Yixin Wang; Mingzhang Yin]]></dc:creator>
-<dc:identifier>doi:10.1016/j.ijresmar.2024.11.002</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Intentional hedonic consumption motivates prosocial behavior</title>
-<link>https://doi.org/10.1016/j.ijresmar.2025.07.002</link>
-<guid isPermaLink="false">10.1016/j.ijresmar.2025.07.002</guid>
-<pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Daniela Carmen Cristian; Bob Fennis; Anirban Mukhopadhyay; Luk Warlop]]></dc:creator>
-<dc:identifier>doi:10.1016/j.ijresmar.2025.07.002</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Politics in the middle: A call to study nuanced political differences in a binary world</title>
-<link>https://doi.org/10.1016/j.ijresmar.2025.08.003</link>
-<guid isPermaLink="false">10.1016/j.ijresmar.2025.08.003</guid>
-<pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Nailya Ordabayeva; Selin A. Malkoc; J. Christine Kim; Monika Lisjak; Elicia John; Grant Donnelly; Lisa A. Cavanaugh; Vikas Mittal]]></dc:creator>
-<dc:identifier>doi:10.1016/j.ijresmar.2025.08.003</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Search in service of choice: An agenda for comparing, extending, and integrating consumer search models</title>
-<link>https://doi.org/10.1016/j.ijresmar.2025.09.001</link>
-<guid isPermaLink="false">10.1016/j.ijresmar.2025.09.001</guid>
-<pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Antonia Krefeld-Schwalb; Ana Martinovici; Jacob L. Orquin; Anocha Aribarg; Tulin Erdem; Eric J. Johnson; Crystal Reeck; Dan R. Schley; Stephanie M. Smith; Maarten Speekenbrink; Neil Stewart; Elke U. Weber; Cathy Liu Yang]]></dc:creator>
-<dc:identifier>doi:10.1016/j.ijresmar.2025.09.001</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Choice in the age of post-generalization: fragmentation, hyper-personalization, and private universes of choice</title>
-<link>https://doi.org/10.1016/j.ijresmar.2026.04.002</link>
-<guid isPermaLink="false">10.1016/j.ijresmar.2026.04.002</guid>
-<pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Renana Peres; Martin Schreier; David A. Schweidel; Alina Sorescu]]></dc:creator>
-<dc:identifier>doi:10.1016/j.ijresmar.2026.04.002</dc:identifier>
 <description></description>
 </item>
 </channel>
