@@ -9,7 +9,7 @@
 <description>IJIM — Elsevier · Latest in: Articles in Press · Subfield: is</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/ijim.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 12 Dec 2026 09:21:00 +0000</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 04:15:11 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -67,21 +67,21 @@
 <description></description>
 </item>
 <item>
-<title>AI for Web3 ecosystems: A socio-technical conceptual framework</title>
-<link>https://doi.org/10.1016/j.ijinfomgt.2026.103118</link>
-<guid isPermaLink="false">10.1016/j.ijinfomgt.2026.103118</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Li Zhu; Jiaxin Wang; Ya Liu; Qianang Mao; Jiaqi Yan]]></dc:creator>
-<dc:identifier>doi:10.1016/j.ijinfomgt.2026.103118</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Information signal processing in digital transformation: How platform-based customer feedback and digital capacity shape external knowledge search</title>
 <link>https://doi.org/10.1016/j.ijinfomgt.2026.103110</link>
 <guid isPermaLink="false">10.1016/j.ijinfomgt.2026.103110</guid>
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Mauricio Codesso; Rogério João Lunkes; Fabrícia Silva Rosa; Daiane Antonini Bortoluzzi]]></dc:creator>
 <dc:identifier>doi:10.1016/j.ijinfomgt.2026.103110</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>AI for Web3 ecosystems: A socio-technical conceptual framework</title>
+<link>https://doi.org/10.1016/j.ijinfomgt.2026.103118</link>
+<guid isPermaLink="false">10.1016/j.ijinfomgt.2026.103118</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Li Zhu; Jiaxin Wang; Ya Liu; Qianang Mao; Jiaqi Yan]]></dc:creator>
+<dc:identifier>doi:10.1016/j.ijinfomgt.2026.103118</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -94,21 +94,21 @@
 <description></description>
 </item>
 <item>
-<title>The service variety paradox in crypto-exchanges: A stimulus-organism-response (SOR) perspective</title>
-<link>https://doi.org/10.1016/j.ijinfomgt.2026.103114</link>
-<guid isPermaLink="false">10.1016/j.ijinfomgt.2026.103114</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Cheuk Hang Au; Po-Hsu Shieh; Vladimir Nurbaev; Kris M.Y. Law; Kevin K.W. Ho]]></dc:creator>
-<dc:identifier>doi:10.1016/j.ijinfomgt.2026.103114</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Will embedding algorithms into performance appraisals influence the configuration of organizational authority? Experimental evidence from the public sector</title>
 <link>https://doi.org/10.1016/j.ijinfomgt.2026.103109</link>
 <guid isPermaLink="false">10.1016/j.ijinfomgt.2026.103109</guid>
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Yingwei Wang; Yining Tang]]></dc:creator>
 <dc:identifier>doi:10.1016/j.ijinfomgt.2026.103109</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>The service variety paradox in crypto-exchanges: A stimulus-organism-response (SOR) perspective</title>
+<link>https://doi.org/10.1016/j.ijinfomgt.2026.103114</link>
+<guid isPermaLink="false">10.1016/j.ijinfomgt.2026.103114</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Cheuk Hang Au; Po-Hsu Shieh; Vladimir Nurbaev; Kris M.Y. Law; Kevin K.W. Ho]]></dc:creator>
+<dc:identifier>doi:10.1016/j.ijinfomgt.2026.103114</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -154,6 +154,15 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Xiao-Ling Jin; Zedong Shen; Zhongyun Zhou]]></dc:creator>
 <dc:identifier>doi:10.1016/j.ijinfomgt.2026.103111</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Beyond adoption: The GenAI-RISE framework for understanding the lights and shadows of generative artificial intelligence</title>
+<link>https://doi.org/10.1016/j.ijinfomgt.2026.103152</link>
+<guid isPermaLink="false">10.1016/j.ijinfomgt.2026.103152</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Carlos Flavián; Luis V. Casaló; Russell W. Belk; Ulrike Gretzel; Jochen Wirtz]]></dc:creator>
+<dc:identifier>doi:10.1016/j.ijinfomgt.2026.103152</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -406,15 +415,6 @@
 <pubDate>Sat, 01 Aug 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Yiyun LUO; Xiaoxiao DUAN; Yanto CHANDRA; Aiqi WU]]></dc:creator>
 <dc:identifier>doi:10.1016/j.ijinfomgt.2026.103069</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Rethinking cybersecurity behavior beyond compliance: Evidence from distributed governance in household</title>
-<link>https://doi.org/10.1016/j.ijinfomgt.2026.103074</link>
-<guid isPermaLink="false">10.1016/j.ijinfomgt.2026.103074</guid>
-<pubDate>Sat, 01 Aug 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Ning Yang; Inaiya Armeen; Anne Herfurth; Jason Bennett Thatcher]]></dc:creator>
-<dc:identifier>doi:10.1016/j.ijinfomgt.2026.103074</dc:identifier>
 <description></description>
 </item>
 <item>

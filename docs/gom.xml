@@ -9,7 +9,7 @@
 <description>GOM — SAGE · Latest in: OnlineFirst · Subfield: ob</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/gom.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 12 Dec 2026 09:21:00 +0000</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 04:15:11 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -161,19 +161,19 @@
 <content:encoded><![CDATA[This commentary builds on Schertler et al.’s (2026) study of inclusion in remote work settings by developing a leader-employee training framework aimed at improving inclusivity in remote contexts. It proposes that leaders receive training that develops capabilities for creating and signaling inclusive virtual environments, while employees receive training that develops the complementary capabilities to interpret, respond to, and reinforce inclusionary cues. The commentary further outlines how training can target belongingness and authenticity at both the leader- and employee-level. Importantly, it positions the leader-employee training framework within an organizational training system that incorporates a training needs assessment, sound instructional design principles, assessments of learning and transfer, and evaluations of whether training actually leads to improvements in remote work inclusivity over time. Guidance is also offered for remedying issues with training transfer.]]></content:encoded>
 </item>
 <item>
-<title>Retraction</title>
-<link>https://doi.org/10.1177/10596011261465651</link>
-<guid isPermaLink="false">10.1177/10596011261465651</guid>
-<pubDate>Tue, 14 Jul 2026 00:00:00 +0000</pubDate>
-<dc:identifier>doi:10.1177/10596011261465651</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Publisher’s Note</title>
 <link>https://doi.org/10.1177/10596011261467710</link>
 <guid isPermaLink="false">10.1177/10596011261467710</guid>
 <pubDate>Tue, 14 Jul 2026 00:00:00 +0000</pubDate>
 <dc:identifier>doi:10.1177/10596011261467710</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Retraction</title>
+<link>https://doi.org/10.1177/10596011261465651</link>
+<guid isPermaLink="false">10.1177/10596011261465651</guid>
+<pubDate>Tue, 14 Jul 2026 00:00:00 +0000</pubDate>
+<dc:identifier>doi:10.1177/10596011261465651</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -262,15 +262,6 @@
 <dc:identifier>doi:10.1177/10596011261507318</dc:identifier>
 <description><![CDATA[Artificial intelligence (AI) has profoundly transformed organizational life through its capabilities to perform complex cognitive tasks, adapt autonomously via machine learning, and engage in interactions resembling human communication. These features generate novel challenges for understanding decision-making, accountability, and human–machine dynamics within organizations. Despite increased scholarly attention in organizational studies (OS), research on AI integration remains fragmented, lacking robust theoretical frameworks that address its unique characteristics. This study addresses this gap by systematically mapping the theories applied to AI research within OS and critically evaluating the extent to which these frameworks reflect AI’s unique characteristics in organizational contexts. First, using keyword-based clustering and bibliographic coupling, we identified and mapped theories employed in OS to explain AI. Second, we critically assessed the utility, falsifiability, assumptions, and boundaries of these theories in addressing AI’s distinct characteristics in organizational settings. Our analysis reveals that scholars have utilized native OS theories, borrowed frameworks, or extended existing theories, each focusing on specific dimensions of AI. Our evaluation of the theoretical landscape highlights the importance of critically assessing the boundaries of borrowing, blending, or constructing theories and the need for more integrated theoretical models that encompass both the technological-performance and relational-human dimensions of AI. Based on our findings, we provide guidelines for organizational scholars to evaluate and develop robust theories, advancing the theorization of AI research in OS.]]></description>
 <content:encoded><![CDATA[Artificial intelligence (AI) has profoundly transformed organizational life through its capabilities to perform complex cognitive tasks, adapt autonomously via machine learning, and engage in interactions resembling human communication. These features generate novel challenges for understanding decision-making, accountability, and human–machine dynamics within organizations. Despite increased scholarly attention in organizational studies (OS), research on AI integration remains fragmented, lacking robust theoretical frameworks that address its unique characteristics. This study addresses this gap by systematically mapping the theories applied to AI research within OS and critically evaluating the extent to which these frameworks reflect AI’s unique characteristics in organizational contexts. First, using keyword-based clustering and bibliographic coupling, we identified and mapped theories employed in OS to explain AI. Second, we critically assessed the utility, falsifiability, assumptions, and boundaries of these theories in addressing AI’s distinct characteristics in organizational settings. Our analysis reveals that scholars have utilized native OS theories, borrowed frameworks, or extended existing theories, each focusing on specific dimensions of AI. Our evaluation of the theoretical landscape highlights the importance of critically assessing the boundaries of borrowing, blending, or constructing theories and the need for more integrated theoretical models that encompass both the technological-performance and relational-human dimensions of AI. Based on our findings, we provide guidelines for organizational scholars to evaluate and develop robust theories, advancing the theorization of AI research in OS.]]></content:encoded>
-</item>
-<item>
-<title>Commentary on Sackett et al. (2025): What Goal Diversity Knows: The Structural Roots of Misalignment in New Venture Teams</title>
-<link>https://doi.org/10.1177/10596011261428925</link>
-<guid isPermaLink="false">10.1177/10596011261428925</guid>
-<pubDate>Thu, 19 Feb 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Amy Tucker]]></dc:creator>
-<dc:identifier>doi:10.1177/10596011261428925</dc:identifier>
-<description></description>
 </item>
 <item>
 <title>A Commentary on Barnes et al. (2025) Securing and Maintaining Longer-term Employment; when Does Military-connected Human Capital not Deploy?</title>
@@ -469,6 +460,15 @@
 <pubDate>Sat, 24 Oct 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Paul Harvey; William G. Obenauer]]></dc:creator>
 <dc:identifier>doi:10.1177/10596011261502803</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Commentary on “Voice Echoes: A Critical Review and Future Research Agenda on the Consequences of Employee Voice for Voicers, Their Co-Workers, and Managers”</title>
+<link>https://doi.org/10.1177/10596011261516493</link>
+<guid isPermaLink="false">10.1177/10596011261516493</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Yidan Xiong; Xi Wen (Carys) Chan; Sudong Shang; Adrian Wilkinson]]></dc:creator>
+<dc:identifier>doi:10.1177/10596011261516493</dc:identifier>
 <description></description>
 </item>
 <item>
