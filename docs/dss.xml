@@ -9,7 +9,7 @@
 <description>DSS — Elsevier · Latest in: Articles in Press · Subfield: is</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/dss.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sun, 13 Dec 2026 04:15:11 +0000</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 21:16:01 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -31,12 +31,12 @@
 <description></description>
 </item>
 <item>
-<title>SMSF: A signal-driven multimodal sequence fusion framework for sales prediction in short-form video commerce</title>
-<link>https://doi.org/10.1016/j.dss.2026.114719</link>
-<guid isPermaLink="false">10.1016/j.dss.2026.114719</guid>
-<pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Xingpeng Xu; Xiapu Liu; Qingfeng Zeng; Songqiao Han; Weiguo Fan]]></dc:creator>
-<dc:identifier>doi:10.1016/j.dss.2026.114719</dc:identifier>
+<title>When predict-and-prescribe with deep learning becomes fragile: Evidence from spot-and-futures procurement</title>
+<link>https://doi.org/10.1016/j.dss.2026.114817</link>
+<guid isPermaLink="false">10.1016/j.dss.2026.114817</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Yen-Chun Chou; Howard Hao-Chun Chuang; Pin-Chia Chen; Pa-Chieh Hsiao]]></dc:creator>
+<dc:identifier>doi:10.1016/j.dss.2026.114817</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -67,21 +67,21 @@
 <description></description>
 </item>
 <item>
-<title>The rise of AI-enabled new product ideation: End of innovation crowdsourcing?</title>
-<link>https://doi.org/10.1016/j.dss.2026.114774</link>
-<guid isPermaLink="false">10.1016/j.dss.2026.114774</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Heeseung Lee; Likoebe Maruping]]></dc:creator>
-<dc:identifier>doi:10.1016/j.dss.2026.114774</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Human-led or AI-led? How AI role configuration influences human engagement on knowledge-intensive gig platforms</title>
 <link>https://doi.org/10.1016/j.dss.2026.114781</link>
 <guid isPermaLink="false">10.1016/j.dss.2026.114781</guid>
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Xicheng Yin; Jiachen Wang; Guoyin Jiang]]></dc:creator>
 <dc:identifier>doi:10.1016/j.dss.2026.114781</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>The rise of AI-enabled new product ideation: End of innovation crowdsourcing?</title>
+<link>https://doi.org/10.1016/j.dss.2026.114774</link>
+<guid isPermaLink="false">10.1016/j.dss.2026.114774</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Heeseung Lee; Likoebe Maruping]]></dc:creator>
+<dc:identifier>doi:10.1016/j.dss.2026.114774</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -226,15 +226,6 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Kanlun Wang; Zhe Fu; Wangjiaxuan Xin; Kevin Hanson; Lina Zhou]]></dc:creator>
 <dc:identifier>doi:10.1016/j.dss.2026.114750</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>The word-of-AI effect: How AI-generated review summaries contribute to perceived review helpfulness</title>
-<link>https://doi.org/10.1016/j.dss.2026.114814</link>
-<guid isPermaLink="false">10.1016/j.dss.2026.114814</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Xiaowei Xu; Kewei Shi; Si Shi; Xiang Li]]></dc:creator>
-<dc:identifier>doi:10.1016/j.dss.2026.114814</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -481,6 +472,15 @@
 <description></description>
 </item>
 <item>
+<title>The word-of-AI effect: How AI-generated review summaries contribute to perceived review helpfulness</title>
+<link>https://doi.org/10.1016/j.dss.2026.114814</link>
+<guid isPermaLink="false">10.1016/j.dss.2026.114814</guid>
+<pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Xiaowei Xu; Kewei Shi; Si Shi; Xiang (Robert) Li]]></dc:creator>
+<dc:identifier>doi:10.1016/j.dss.2026.114814</dc:identifier>
+<description></description>
+</item>
+<item>
 <title>When AI joins the team: The impact of human-AI diversity on willingness to work with teammates</title>
 <link>https://doi.org/10.1016/j.dss.2026.114786</link>
 <guid isPermaLink="false">10.1016/j.dss.2026.114786</guid>
@@ -580,21 +580,21 @@
 <description></description>
 </item>
 <item>
-<title>Realizing the value of people analytics: How and when it improves performance</title>
-<link>https://doi.org/10.1016/j.dss.2026.114801</link>
-<guid isPermaLink="false">10.1016/j.dss.2026.114801</guid>
-<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[A.Mohammed Abubakar; Ofir Turel]]></dc:creator>
-<dc:identifier>doi:10.1016/j.dss.2026.114801</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Coping with envy on social network sites: Cognitive dissonance and personality differences</title>
 <link>https://doi.org/10.1016/j.dss.2026.114785</link>
 <guid isPermaLink="false">10.1016/j.dss.2026.114785</guid>
 <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Qian Wang; Xixi Li; Jose Benitez]]></dc:creator>
 <dc:identifier>doi:10.1016/j.dss.2026.114785</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Realizing the value of people analytics: How and when it improves performance</title>
+<link>https://doi.org/10.1016/j.dss.2026.114801</link>
+<guid isPermaLink="false">10.1016/j.dss.2026.114801</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[A.Mohammed Abubakar; Ofir Turel]]></dc:creator>
+<dc:identifier>doi:10.1016/j.dss.2026.114801</dc:identifier>
 <description></description>
 </item>
 </channel>
