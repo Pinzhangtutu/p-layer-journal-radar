@@ -9,7 +9,7 @@
 <description>CSE — Elsevier · Latest in: Articles in Press · Subfield: education</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/cse.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sun, 13 Dec 2026 21:16:01 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 13:44:50 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -40,6 +40,15 @@
 <description></description>
 </item>
 <item>
+<title>Large Language Models Approach Human Expert Performance in Coding Self-Regulated Learning Strategies</title>
+<link>https://doi.org/10.1016/j.compedu.2026.105822</link>
+<guid isPermaLink="false">10.1016/j.compedu.2026.105822</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Matúš Brziak; Kamila Urban; Veronika Hein; Marek Urban]]></dc:creator>
+<dc:identifier>doi:10.1016/j.compedu.2026.105822</dc:identifier>
+<description></description>
+</item>
+<item>
 <title>Fifty years of Computers &amp; Education: Continuities, transformations, and diversification in educational technology research</title>
 <link>https://doi.org/10.1016/j.compedu.2026.105770</link>
 <guid isPermaLink="false">10.1016/j.compedu.2026.105770</guid>
@@ -58,21 +67,21 @@
 <description></description>
 </item>
 <item>
-<title>Online learner engagement and academic support in the age of generative AI</title>
-<link>https://doi.org/10.1016/j.compedu.2026.105763</link>
-<guid isPermaLink="false">10.1016/j.compedu.2026.105763</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Jered Borup; Charles R. Graham; Leanna Archambault; Lauren Woo; Michael K. Barbour; Joan Kang Shin; Anya S. Evmenova]]></dc:creator>
-<dc:identifier>doi:10.1016/j.compedu.2026.105763</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Technology-enhanced second language learning in Computers &amp; Education: A 50-year review of outcomes, technical affordances, theoretical frameworks, and their connections</title>
 <link>https://doi.org/10.1016/j.compedu.2026.105762</link>
 <guid isPermaLink="false">10.1016/j.compedu.2026.105762</guid>
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Ruofei Zhang; Di Zou; Sangmin-Michelle Lee]]></dc:creator>
 <dc:identifier>doi:10.1016/j.compedu.2026.105762</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Online learner engagement and academic support in the age of generative AI</title>
+<link>https://doi.org/10.1016/j.compedu.2026.105763</link>
+<guid isPermaLink="false">10.1016/j.compedu.2026.105763</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Jered Borup; Charles R. Graham; Leanna Archambault; Lauren Woo; Michael K. Barbour; Joan Kang Shin; Anya S. Evmenova]]></dc:creator>
+<dc:identifier>doi:10.1016/j.compedu.2026.105763</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -148,6 +157,15 @@
 <description></description>
 </item>
 <item>
+<title>Shifting from learning product-oriented to process-oriented assessment: A pipeline from multidimensional evidence to interpretable feedback using explainable and generative AI</title>
+<link>https://doi.org/10.1016/j.compedu.2026.105818</link>
+<guid isPermaLink="false">10.1016/j.compedu.2026.105818</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Luzhen Tang; Kejie Shen; Naping Chen; Zijian Li; Mengyu Xia; Dragan Gašević; Danijela Gašević; Yizhou Fan]]></dc:creator>
+<dc:identifier>doi:10.1016/j.compedu.2026.105818</dc:identifier>
+<description></description>
+</item>
+<item>
 <title>From computer-supported collaborative learning to human–AI collaboration: CSCL research in fifty years of Computers &amp; Education</title>
 <link>https://doi.org/10.1016/j.compedu.2026.105753</link>
 <guid isPermaLink="false">10.1016/j.compedu.2026.105753</guid>
@@ -202,24 +220,6 @@
 <description></description>
 </item>
 <item>
-<title>Analysing student engagement in breakout rooms in an online language course</title>
-<link>https://doi.org/10.1016/j.compedu.2026.105704</link>
-<guid isPermaLink="false">10.1016/j.compedu.2026.105704</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Katja Peltola; Marjaana Veermans; Sara Routarinne]]></dc:creator>
-<dc:identifier>doi:10.1016/j.compedu.2026.105704</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Fifty years of topic development, thematic combination, and AI's evolving reach in Computers &amp; Education</title>
-<link>https://doi.org/10.1016/j.compedu.2026.105755</link>
-<guid isPermaLink="false">10.1016/j.compedu.2026.105755</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Jiun-Yu Wu; An-Ching Shih; Yuan-Hsuan Lee; Ching Sing Chai; Chin-Chung Tsai]]></dc:creator>
-<dc:identifier>doi:10.1016/j.compedu.2026.105755</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>How national contexts moderate socioeconomic inequality in adolescents’ educational and recreational digital technology use: A cross-country comparative study</title>
 <link>https://doi.org/10.1016/j.compedu.2026.105819</link>
 <guid isPermaLink="false">10.1016/j.compedu.2026.105819</guid>
@@ -265,21 +265,21 @@
 <description></description>
 </item>
 <item>
-<title>Synergizing mind and machine: Unlocking the potential of generative AI with metacognitive scaffolding to optimize upper elementary student learning</title>
-<link>https://doi.org/10.1016/j.compedu.2026.105792</link>
-<guid isPermaLink="false">10.1016/j.compedu.2026.105792</guid>
-<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Miao Yue; Morris Siu-Yung Jong; Wenjiao Wang]]></dc:creator>
-<dc:identifier>doi:10.1016/j.compedu.2026.105792</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Comparing three instructional arrangements for immersive and desktop science learning: A multischool cluster-randomized trial of conceptual understanding and delayed transfer</title>
 <link>https://doi.org/10.1016/j.compedu.2026.105805</link>
 <guid isPermaLink="false">10.1016/j.compedu.2026.105805</guid>
 <pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Hüseyin Ateş]]></dc:creator>
 <dc:identifier>doi:10.1016/j.compedu.2026.105805</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Synergizing mind and machine: Unlocking the potential of generative AI with metacognitive scaffolding to optimize upper elementary student learning</title>
+<link>https://doi.org/10.1016/j.compedu.2026.105792</link>
+<guid isPermaLink="false">10.1016/j.compedu.2026.105792</guid>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Miao Yue; Morris Siu-Yung Jong; Wenjiao Wang]]></dc:creator>
+<dc:identifier>doi:10.1016/j.compedu.2026.105792</dc:identifier>
 <description></description>
 </item>
 <item>

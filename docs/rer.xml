@@ -9,7 +9,7 @@
 <description>RER — SAGE · Latest in: OnlineFirst · Subfield: education</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/rer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sun, 13 Dec 2026 21:16:01 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 13:44:50 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -211,16 +211,6 @@
 <dc:identifier>doi:10.3102/00346543261446662</dc:identifier>
 <description><![CDATA[Numerous systematic reviews and studies have focused on the influence principals have on school improvement, but most of these studies have ignored the inclusion of students with special education needs. Building on the international attention to inclusion sparked by the 1994 Salamanca Statement, we have conducted a comprehensive review of empirical studies on principal leadership for inclusive schools published between 1995 and January 2024. Our search has yielded 38 studies across 13 countries. We have identified three areas of practice: (a) creating and sustaining a shared commitment to inclusion; (b) establishing and improving inclusive organizational conditions; and (c) building instructional and leadership capacity for inclusion. We have also identified 15 targeted practices. While most studies were focused within the United States, United Kingdom, and Australia, common practices and challenges are apparent in all parts of the world. We conclude with recommendations for future research, policy, and practice.]]></description>
 <content:encoded><![CDATA[Numerous systematic reviews and studies have focused on the influence principals have on school improvement, but most of these studies have ignored the inclusion of students with special education needs. Building on the international attention to inclusion sparked by the 1994 Salamanca Statement, we have conducted a comprehensive review of empirical studies on principal leadership for inclusive schools published between 1995 and January 2024. Our search has yielded 38 studies across 13 countries. We have identified three areas of practice: (a) creating and sustaining a shared commitment to inclusion; (b) establishing and improving inclusive organizational conditions; and (c) building instructional and leadership capacity for inclusion. We have also identified 15 targeted practices. While most studies were focused within the United States, United Kingdom, and Australia, common practices and challenges are apparent in all parts of the world. We conclude with recommendations for future research, policy, and practice.]]></content:encoded>
-</item>
-<item>
-<title>Caregiving Labor and Teachers’ Work: A Review of the Literature</title>
-<link>https://doi.org/10.3102/00346543251400772</link>
-<guid isPermaLink="false">10.3102/00346543251400772</guid>
-<pubDate>Tue, 27 Jan 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Janel Anderson]]></dc:creator>
-<dc:identifier>doi:10.3102/00346543251400772</dc:identifier>
-<description><![CDATA[This review analyzes how care labor has become embedded in teachers’ work and professional identity, including significant racial, gender, and labor-related complications of care. Results indicate five key findings: 1) While embraced as a pathway toward responsive schools, care theory results in complications for teachers’ work; 2) care literature suggests teachers provide academic, social-emotional, and physical care that extends beyond the school setting; 3) care is described through a student lens, with less insight into teachers’ conceptions of or experiences with care labor; 4) care work in schools is gendered and racially constructed in ways that lead to oppressive double binds; and 5) theorizing around ethical care includes little discussion of ethical limitations or professional boundaries for teachers’ work. This review asks readers to consider whether the heavy burdens care imposes on teachers’ labor require reforms to ensure teachers can provide the care students need, without reproducing oppressions in the field.]]></description>
-<content:encoded><![CDATA[This review analyzes how care labor has become embedded in teachers’ work and professional identity, including significant racial, gender, and labor-related complications of care. Results indicate five key findings: 1) While embraced as a pathway toward responsive schools, care theory results in complications for teachers’ work; 2) care literature suggests teachers provide academic, social-emotional, and physical care that extends beyond the school setting; 3) care is described through a student lens, with less insight into teachers’ conceptions of or experiences with care labor; 4) care work in schools is gendered and racially constructed in ways that lead to oppressive double binds; and 5) theorizing around ethical care includes little discussion of ethical limitations or professional boundaries for teachers’ work. This review asks readers to consider whether the heavy burdens care imposes on teachers’ labor require reforms to ensure teachers can provide the care students need, without reproducing oppressions in the field.]]></content:encoded>
 </item>
 <item>
 <title>What Do We Know About the Middle Tier of Education Governance from Latin America?</title>
@@ -629,6 +619,16 @@
 <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
 <dc:identifier>doi:10.3102/00346543261504851</dc:identifier>
 <description></description>
+</item>
+<item>
+<title>Teacher Leadership in School– University Partnerships: A Systematic Review Study</title>
+<link>https://doi.org/10.3102/00346543261510089</link>
+<guid isPermaLink="false">10.3102/00346543261510089</guid>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Emma Van Malderen; Vicky Willegems; Nadine Engels]]></dc:creator>
+<dc:identifier>doi:10.3102/00346543261510089</dc:identifier>
+<description><![CDATA[Despite the growing recognition of teacher leadership as a crucial factor in school development, its role within school–university partnerships (SUPs) remains ambiguous. This systematic review of 52 empirical articles clarifies how teacher leadership is conceptualized in SUPs, how teacher leadership is enacted in these contexts, and what conditions facilitate or hinder its development. Teacher leadership in SUPs manifests across multiple levels, from classroom practice to school governance and community or partnership engagement through processes of influence such as collaboration and capacity building. Thematic analysis revealed three interconnected categories of conditions that influence teacher leadership in SUPs: structural, relational, and individual factors. These findings highlight the multifaceted nature of teacher leadership in SUPs and underscore the need for intentional, relationally grounded structures to support its development and meaning in school-development processes.]]></description>
+<content:encoded><![CDATA[Despite the growing recognition of teacher leadership as a crucial factor in school development, its role within school–university partnerships (SUPs) remains ambiguous. This systematic review of 52 empirical articles clarifies how teacher leadership is conceptualized in SUPs, how teacher leadership is enacted in these contexts, and what conditions facilitate or hinder its development. Teacher leadership in SUPs manifests across multiple levels, from classroom practice to school governance and community or partnership engagement through processes of influence such as collaboration and capacity building. Thematic analysis revealed three interconnected categories of conditions that influence teacher leadership in SUPs: structural, relational, and individual factors. These findings highlight the multifaceted nature of teacher leadership in SUPs and underscore the need for intentional, relationally grounded structures to support its development and meaning in school-development processes.]]></content:encoded>
 </item>
 <item>
 <title>Unlocking Early Mathematics Potential at Home: A Meta-Analysis of the Effects of Home Mathematical Activity Interventions on Preschool Children’s Mathematical Learning</title>
