@@ -9,7 +9,7 @@
 <description>PsychBulletin — APA · Latest in: OnlineFirst · Subfield: psychology</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/psychbulletin.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 14 Dec 2026 13:44:50 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 13:54:44 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -517,20 +517,20 @@
 <description></description>
 </item>
 <item>
-<title>Positive and negative parenting practices and offspring disruptive behavior: A meta-analytic review of quasi-experimental evidence.</title>
-<link>https://doi.org/10.1037/bul0000495</link>
-<guid isPermaLink="false">10.1037/bul0000495</guid>
-<pubDate>Sat, 01 Nov 2025 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Lucy Karwatowska; Francesca Solmi; Jessie R. Baldwin; Sara R. Jaffee; Essi Viding; Jean-Baptiste Pingault; Bianca Lucia De Stavola]]></dc:creator>
-<dc:identifier>doi:10.1037/bul0000495</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Supplemental Material for Cattell–Horn–Carroll-Based Perspectives on the Flynn Effect: A Meta-Analysis on Generational IQ Test Score Changes (1909–2024)</title>
 <link>https://doi.org/10.1037/bul0000541.supp</link>
 <guid isPermaLink="false">10.1037/bul0000541.supp</guid>
 <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
 <dc:identifier>doi:10.1037/bul0000541.supp</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Cattell–Horn–Carroll-based perspectives on the Flynn effect: A meta-analysis on generational IQ test score changes (1909–2024).</title>
+<link>https://doi.org/10.1037/bul0000541</link>
+<guid isPermaLink="false">10.1037/bul0000541</guid>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Sandra Oberleiter; Jonathan Fries; Johanna Heller; Fabian Alexander Bodensteiner; Benedikt Steininger; Eleni Petkari; Martin Voracek; William Revelle; Jakob Pietschnig]]></dc:creator>
+<dc:identifier>doi:10.1037/bul0000541</dc:identifier>
 <description></description>
 </item>
 <item>

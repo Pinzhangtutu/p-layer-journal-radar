@@ -9,7 +9,7 @@
 <description>MS — INFORMS · Latest in: Articles in Advance · Subfield: marketing</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/ms.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 14 Dec 2026 13:44:50 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 13:54:44 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -41,26 +41,6 @@
 <dc:identifier>doi:10.1287/mksc.2025.0618</dc:identifier>
 <description><![CDATA[A large-scale field experiment shows AI-enabled returnless partial refunds increase customer value and reduce operating costs while raising strategic-behavior risks.]]></description>
 <content:encoded><![CDATA[A large-scale field experiment shows AI-enabled returnless partial refunds increase customer value and reduce operating costs while raising strategic-behavior risks.]]></content:encoded>
-</item>
-<item>
-<title>An Empirical Investigation of a Digital Platform’s Release Strategy for Serialized Content</title>
-<link>https://doi.org/10.1287/mksc.2023.0308</link>
-<guid isPermaLink="false">10.1287/mksc.2023.0308</guid>
-<pubDate>Wed, 19 Aug 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Clarice Zhao; Nitin Mehta; Mengze Shi]]></dc:creator>
-<dc:identifier>doi:10.1287/mksc.2023.0308</dc:identifier>
-<description><![CDATA[This paper examines how digital platforms can maximize serialized-content revenue by balancing binge consumption and product exploration through hybrid release strategies.]]></description>
-<content:encoded><![CDATA[This paper examines how digital platforms can maximize serialized-content revenue by balancing binge consumption and product exploration through hybrid release strategies.]]></content:encoded>
-</item>
-<item>
-<title>On the Value of Coalition Loyalty Programs</title>
-<link>https://doi.org/10.1287/mksc.2024.1138</link>
-<guid isPermaLink="false">10.1287/mksc.2024.1138</guid>
-<pubDate>Wed, 17 Jun 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Yan Liu; Jingmai Wang; Yulan Wang; Dan Zhang]]></dc:creator>
-<dc:identifier>doi:10.1287/mksc.2024.1138</dc:identifier>
-<description><![CDATA[This paper examines how coalition loyalty programs enhance firms’ ability to price discriminate and shows why the optimal program size depends on market composition.]]></description>
-<content:encoded><![CDATA[This paper examines how coalition loyalty programs enhance firms’ ability to price discriminate and shows why the optimal program size depends on market composition.]]></content:encoded>
 </item>
 <item>
 <title>Music Marketing with Generative AI</title>
@@ -179,26 +159,6 @@
 <dc:identifier>doi:10.1287/mksc.2023.0178</dc:identifier>
 <description><![CDATA[We examine how receiving engagement affects users’ subsequent behavior on social media platform, using a large-scale field experiment from Twitter.]]></description>
 <content:encoded><![CDATA[We examine how receiving engagement affects users’ subsequent behavior on social media platform, using a large-scale field experiment from Twitter.]]></content:encoded>
-</item>
-<item>
-<title>Choice Models and Permutation Invariance: Deep Demand Estimation in Differentiated Products Markets</title>
-<link>https://doi.org/10.1287/mksc.2024.0724</link>
-<guid isPermaLink="false">10.1287/mksc.2024.0724</guid>
-<pubDate>Tue, 28 Jul 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Amandeep Singh; Ye Liu; Hema Yoganarasimhan]]></dc:creator>
-<dc:identifier>doi:10.1287/mksc.2024.0724</dc:identifier>
-<description><![CDATA[This paper proposes a fundamental characterization of choice functions for flexible, data-driven demand estimation in differentiated products markets, accommodating endogenous product features and enabling valid inference on economic objects such as price elasticities]]></description>
-<content:encoded><![CDATA[This paper proposes a fundamental characterization of choice functions for flexible, data-driven demand estimation in differentiated products markets, accommodating endogenous product features and enabling valid inference on economic objects such as price elasticities]]></content:encoded>
-</item>
-<item>
-<title>A Representative Sampling Method for Peer Encouragement Designs in Network Experiments</title>
-<link>https://doi.org/10.1287/mksc.2022.0409</link>
-<guid isPermaLink="false">10.1287/mksc.2022.0409</guid>
-<pubDate>Tue, 28 Jul 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Yanyan Li; Sha Yang; Qing Liu]]></dc:creator>
-<dc:identifier>doi:10.1287/mksc.2022.0409</dc:identifier>
-<description><![CDATA[This paper proposes a representative ego network sampling method that controls sample contamination while preserving population representativeness for peer encouragement experiments.]]></description>
-<content:encoded><![CDATA[This paper proposes a representative ego network sampling method that controls sample contamination while preserving population representativeness for peer encouragement experiments.]]></content:encoded>
 </item>
 <item>
 <title>Machine Learning Instrument Variables for Causal Inference</title>
@@ -321,26 +281,6 @@
 <content:encoded><![CDATA[This paper frames the overlap violation problem in online advertising auctions as a missing-data problem and proposes a matrix completion approach to correct the resulting bias in observational studies with algorithmic ad allocation.]]></content:encoded>
 </item>
 <item>
-<title>Frontiers: Discrimination Against Femininity in Headshots: A Field Experiment with AI-Enabled Controllable Stimuli Generation</title>
-<link>https://doi.org/10.1287/mksc.2024.1176</link>
-<guid isPermaLink="false">10.1287/mksc.2024.1176</guid>
-<pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Lan E. Luo; Olivier Toubia]]></dc:creator>
-<dc:identifier>doi:10.1287/mksc.2024.1176</dc:identifier>
-<description><![CDATA[Using AI-generated headshots that vary only in femininity, a field experiment finds that consumers discriminate against femininity independently of gender identity.]]></description>
-<content:encoded><![CDATA[Using AI-generated headshots that vary only in femininity, a field experiment finds that consumers discriminate against femininity independently of gender identity.]]></content:encoded>
-</item>
-<item>
-<title>Does Premium Version Adoption in mHealth Improve User Engagement and Health-Related Outcomes?</title>
-<link>https://doi.org/10.1287/mksc.2022.0437</link>
-<guid isPermaLink="false">10.1287/mksc.2022.0437</guid>
-<pubDate>Thu, 06 Aug 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Yikun Jiang; Kosuke Uetake; Nathan Yang]]></dc:creator>
-<dc:identifier>doi:10.1287/mksc.2022.0437</dc:identifier>
-<description><![CDATA[Premium adoption in mHealth.]]></description>
-<content:encoded><![CDATA[Premium adoption in mHealth.]]></content:encoded>
-</item>
-<item>
 <title>Overall Evaluation Criteria for A/B Tests: A Meta-Analytic Approach</title>
 <link>https://doi.org/10.1287/mksc.2025.0164</link>
 <guid isPermaLink="false">10.1287/mksc.2025.0164</guid>
@@ -349,6 +289,96 @@
 <dc:identifier>doi:10.1287/mksc.2025.0164</dc:identifier>
 <description><![CDATA[This paper discusses meta-analytic methods for estimating the value of marketing interventions given a database of historical A/B tests with multiple outcome variables.]]></description>
 <content:encoded><![CDATA[This paper discusses meta-analytic methods for estimating the value of marketing interventions given a database of historical A/B tests with multiple outcome variables.]]></content:encoded>
+</item>
+<item>
+<title>On the Value of Coalition Loyalty Programs</title>
+<link>https://doi.org/10.1287/mksc.2024.1138</link>
+<guid isPermaLink="false">10.1287/mksc.2024.1138</guid>
+<pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Yan Liu; Jingmai Wang; Yulan Wang; Dan Zhang]]></dc:creator>
+<dc:identifier>doi:10.1287/mksc.2024.1138</dc:identifier>
+<description><![CDATA[This paper examines how coalition loyalty programs enhance firms’ ability to price discriminate and shows why the optimal program size depends on market composition.]]></description>
+<content:encoded><![CDATA[This paper examines how coalition loyalty programs enhance firms’ ability to price discriminate and shows why the optimal program size depends on market composition.]]></content:encoded>
+</item>
+<item>
+<title>Choice Models and Permutation Invariance: Deep Demand Estimation in Differentiated Products Markets</title>
+<link>https://doi.org/10.1287/mksc.2024.0724</link>
+<guid isPermaLink="false">10.1287/mksc.2024.0724</guid>
+<pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Amandeep Singh; Ye Liu; Hema Yoganarasimhan]]></dc:creator>
+<dc:identifier>doi:10.1287/mksc.2024.0724</dc:identifier>
+<description><![CDATA[This paper proposes a fundamental characterization of choice functions for flexible, data-driven demand estimation in differentiated products markets, accommodating endogenous product features and enabling valid inference on economic objects such as price elasticities]]></description>
+<content:encoded><![CDATA[This paper proposes a fundamental characterization of choice functions for flexible, data-driven demand estimation in differentiated products markets, accommodating endogenous product features and enabling valid inference on economic objects such as price elasticities]]></content:encoded>
+</item>
+<item>
+<title>Visual Plant Imagery and Property Valuation: A Descriptive Analysis</title>
+<link>https://doi.org/10.1287/mksc.2025.0145</link>
+<guid isPermaLink="false">10.1287/mksc.2025.0145</guid>
+<pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Yuqian Chang; Nathan Fong; Ning Ye; Maureen (Mimi) Morrin]]></dc:creator>
+<dc:identifier>doi:10.1287/mksc.2025.0145</dc:identifier>
+<description><![CDATA[Online home profiles with more plant imagery are associated with higher property valuations, even after accounting for extensive property, neighborhood, listing, and market factors.]]></description>
+<content:encoded><![CDATA[Online home profiles with more plant imagery are associated with higher property valuations, even after accounting for extensive property, neighborhood, listing, and market factors.]]></content:encoded>
+</item>
+<item>
+<title>Frontiers: Discrimination Against Femininity in Headshots: A Field Experiment with AI-Enabled Controllable Stimuli Generation</title>
+<link>https://doi.org/10.1287/mksc.2024.1176</link>
+<guid isPermaLink="false">10.1287/mksc.2024.1176</guid>
+<pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Lan E. Luo; Olivier Toubia]]></dc:creator>
+<dc:identifier>doi:10.1287/mksc.2024.1176</dc:identifier>
+<description><![CDATA[Using AI-generated headshots that vary only in femininity, a field experiment finds that consumers discriminate against femininity independently of gender identity.]]></description>
+<content:encoded><![CDATA[Using AI-generated headshots that vary only in femininity, a field experiment finds that consumers discriminate against femininity independently of gender identity.]]></content:encoded>
+</item>
+<item>
+<title>An Empirical Investigation of a Digital Platform’s Release Strategy for Serialized Content</title>
+<link>https://doi.org/10.1287/mksc.2023.0308</link>
+<guid isPermaLink="false">10.1287/mksc.2023.0308</guid>
+<pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Clarice Zhao; Nitin Mehta; Mengze Shi]]></dc:creator>
+<dc:identifier>doi:10.1287/mksc.2023.0308</dc:identifier>
+<description><![CDATA[This paper examines how digital platforms can maximize serialized-content revenue by balancing binge consumption and product exploration through hybrid release strategies.]]></description>
+<content:encoded><![CDATA[This paper examines how digital platforms can maximize serialized-content revenue by balancing binge consumption and product exploration through hybrid release strategies.]]></content:encoded>
+</item>
+<item>
+<title>When Food Gets Political: How Does News Drive Green Food Offerings?</title>
+<link>https://doi.org/10.1287/mksc.2025.0134</link>
+<guid isPermaLink="false">10.1287/mksc.2025.0134</guid>
+<pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Boya Xu; Tong Guo; Daniel Yi Xu]]></dc:creator>
+<dc:identifier>doi:10.1287/mksc.2025.0134</dc:identifier>
+<description><![CDATA[This paper provides causal evidence that local social media news significantly promotes small businesses’ adoption of sustainable food innovations, with stronger effects in liberal-leaning regions.]]></description>
+<content:encoded><![CDATA[This paper provides causal evidence that local social media news significantly promotes small businesses’ adoption of sustainable food innovations, with stronger effects in liberal-leaning regions.]]></content:encoded>
+</item>
+<item>
+<title>My Fair AI: Accuracy Parity and Strategic Identity Disclosure in AI Content Recommendation</title>
+<link>https://doi.org/10.1287/mksc.2024.0900</link>
+<guid isPermaLink="false">10.1287/mksc.2024.0900</guid>
+<pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Evelyn O. Smith; Jeffrey D. Shulman; Antino Kim]]></dc:creator>
+<dc:identifier>doi:10.1287/mksc.2024.0900</dc:identifier>
+<description><![CDATA[How consumers’ strategic identity disclosure decisions under AI accuracy parity policy interact with firm’s AI recommendation and AI learning investment decisions.]]></description>
+<content:encoded><![CDATA[How consumers’ strategic identity disclosure decisions under AI accuracy parity policy interact with firm’s AI recommendation and AI learning investment decisions.]]></content:encoded>
+</item>
+<item>
+<title>A Representative Sampling Method for Peer Encouragement Designs in Network Experiments</title>
+<link>https://doi.org/10.1287/mksc.2022.0409</link>
+<guid isPermaLink="false">10.1287/mksc.2022.0409</guid>
+<pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Yanyan Li; Sha Yang; Qing Liu]]></dc:creator>
+<dc:identifier>doi:10.1287/mksc.2022.0409</dc:identifier>
+<description><![CDATA[This paper proposes a representative ego network sampling method that controls sample contamination while preserving population representativeness for peer encouragement experiments.]]></description>
+<content:encoded><![CDATA[This paper proposes a representative ego network sampling method that controls sample contamination while preserving population representativeness for peer encouragement experiments.]]></content:encoded>
+</item>
+<item>
+<title>Does Premium Version Adoption in mHealth Improve User Engagement and Health-Related Outcomes?</title>
+<link>https://doi.org/10.1287/mksc.2022.0437</link>
+<guid isPermaLink="false">10.1287/mksc.2022.0437</guid>
+<pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Yikun Jiang; Kosuke Uetake; Nathan Yang]]></dc:creator>
+<dc:identifier>doi:10.1287/mksc.2022.0437</dc:identifier>
+<description><![CDATA[Premium adoption in mHealth.]]></description>
+<content:encoded><![CDATA[Premium adoption in mHealth.]]></content:encoded>
 </item>
 <item>
 <title>Entrepreneurs and Investors: Funding-Induced Distortions in Lean Start-up Product Experiments and Innovation</title>
@@ -399,14 +429,6 @@
 <content:encoded><![CDATA[This paper studies a platform’s incentive to disclose and disseminate consumer reviews about the vicinity safety of short-term rental listings.]]></content:encoded>
 </item>
 <item>
-<title>Focus on Authors</title>
-<link>https://doi.org/10.1287/mksc.2026.focusonaus.v45.n2</link>
-<guid isPermaLink="false">10.1287/mksc.2026.focusonaus.v45.n2</guid>
-<pubDate>Sun, 01 Mar 2026 00:00:00 +0000</pubDate>
-<dc:identifier>doi:10.1287/mksc.2026.focusonaus.v45.n2</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>The Identification of the Dynamic Discrete-Choice Model with Stockpiling</title>
 <link>https://doi.org/10.1287/mksc.2024.1280</link>
 <guid isPermaLink="false">10.1287/mksc.2024.1280</guid>
@@ -455,16 +477,6 @@
 <dc:identifier>doi:10.1287/mksc.2025.0292</dc:identifier>
 <description><![CDATA[Using a field experiment with 550 Rwandan firms, we show marketing analytics causally enhances entrepreneurs’ cognition and raises firm sales and profits.]]></description>
 <content:encoded><![CDATA[Using a field experiment with 550 Rwandan firms, we show marketing analytics causally enhances entrepreneurs’ cognition and raises firm sales and profits.]]></content:encoded>
-</item>
-<item>
-<title>Visual Plant Imagery and Property Valuation: A Descriptive Analysis</title>
-<link>https://doi.org/10.1287/mksc.2025.0145</link>
-<guid isPermaLink="false">10.1287/mksc.2025.0145</guid>
-<pubDate>Mon, 05 Oct 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Yuqian Chang; Nathan Fong; Ning Ye; Maureen (Mimi) Morrin]]></dc:creator>
-<dc:identifier>doi:10.1287/mksc.2025.0145</dc:identifier>
-<description><![CDATA[Online home profiles with more plant imagery are associated with higher property valuations, even after accounting for extensive property, neighborhood, listing, and market factors.]]></description>
-<content:encoded><![CDATA[Online home profiles with more plant imagery are associated with higher property valuations, even after accounting for extensive property, neighborhood, listing, and market factors.]]></content:encoded>
 </item>
 <item>
 <title>Swap and Save: How a Button Shapes Lasting Online Grocery Shopping Behavior</title>
@@ -535,26 +547,6 @@
 <dc:identifier>doi:10.1287/mksc.2024.0964</dc:identifier>
 <description><![CDATA[This paper examines the challenges of deploying an AI pricing tool developed by Airbnb and explores possible solutions.]]></description>
 <content:encoded><![CDATA[This paper examines the challenges of deploying an AI pricing tool developed by Airbnb and explores possible solutions.]]></content:encoded>
-</item>
-<item>
-<title>When Food Gets Political: How Does News Drive Green Food Offerings?</title>
-<link>https://doi.org/10.1287/mksc.2025.0134</link>
-<guid isPermaLink="false">10.1287/mksc.2025.0134</guid>
-<pubDate>Fri, 14 Aug 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Boya Xu; Tong Guo; Daniel Yi Xu]]></dc:creator>
-<dc:identifier>doi:10.1287/mksc.2025.0134</dc:identifier>
-<description><![CDATA[This paper provides causal evidence that local social media news significantly promotes small businesses’ adoption of sustainable food innovations, with stronger effects in liberal-leaning regions.]]></description>
-<content:encoded><![CDATA[This paper provides causal evidence that local social media news significantly promotes small businesses’ adoption of sustainable food innovations, with stronger effects in liberal-leaning regions.]]></content:encoded>
-</item>
-<item>
-<title>My Fair AI: Accuracy Parity and Strategic Identity Disclosure in AI Content Recommendation</title>
-<link>https://doi.org/10.1287/mksc.2024.0900</link>
-<guid isPermaLink="false">10.1287/mksc.2024.0900</guid>
-<pubDate>Fri, 14 Aug 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Evelyn O. Smith; Jeffrey D. Shulman; Antino Kim]]></dc:creator>
-<dc:identifier>doi:10.1287/mksc.2024.0900</dc:identifier>
-<description><![CDATA[How consumers’ strategic identity disclosure decisions under AI accuracy parity policy interact with firm’s AI recommendation and AI learning investment decisions.]]></description>
-<content:encoded><![CDATA[How consumers’ strategic identity disclosure decisions under AI accuracy parity policy interact with firm’s AI recommendation and AI learning investment decisions.]]></content:encoded>
 </item>
 <item>
 <title>The Digital Journey of Health Insurance Marketing: Narrative Ads and Product Page Design</title>

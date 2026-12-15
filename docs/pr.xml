@@ -9,7 +9,7 @@
 <description>PR — APA · Latest in: OnlineFirst · Subfield: psychology</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/pr.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 14 Dec 2026 13:44:50 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 13:54:44 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -569,20 +569,21 @@
 <description></description>
 </item>
 <item>
+<title>Beyond the pitch helix: The limits of geometrical models of musical pitch.</title>
+<link>https://doi.org/10.1037/rev0000656</link>
+<guid isPermaLink="false">10.1037/rev0000656</guid>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Raja Marjieh; Thomas L. Griffiths; Nori Jacoby]]></dc:creator>
+<dc:identifier>doi:10.1037/rev0000656</dc:identifier>
+<description></description>
+</item>
+<item>
 <title>Idea generation during emotion regulation: A proposed framework.</title>
 <link>https://doi.org/10.1037/rev0000651</link>
 <guid isPermaLink="false">10.1037/rev0000651</guid>
 <pubDate>Mon, 12 Oct 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Lucas Bellaiche; Kevin S. LaBar]]></dc:creator>
 <dc:identifier>doi:10.1037/rev0000651</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Supplemental Material for The Relative Psychometric Function: A General Analysis Framework for Relating Psychological Processes</title>
-<link>https://doi.org/10.1037/rev0000625.supp</link>
-<guid isPermaLink="false">10.1037/rev0000625.supp</guid>
-<pubDate>Mon, 11 May 2026 00:00:00 +0000</pubDate>
-<dc:identifier>doi:10.1037/rev0000625.supp</dc:identifier>
 <description></description>
 </item>
 <item>

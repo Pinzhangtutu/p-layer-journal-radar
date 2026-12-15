@@ -9,7 +9,7 @@
 <description>JEdPsych — APA · Latest in: OnlineFirst · Subfield: education</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/jedpsych.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 14 Dec 2026 13:44:50 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 13:54:44 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -19,23 +19,6 @@
 <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Caroline Byrd Hornburg; Nicole M. McNeil]]></dc:creator>
 <dc:identifier>doi:10.1037/edu0001082</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Differential predictions of mindsets for task effort cost and emotional cost perceptions in introductory college chemistry.</title>
-<link>https://doi.org/10.1037/edu0001057</link>
-<guid isPermaLink="false">10.1037/edu0001057</guid>
-<pubDate>Thu, 24 Sep 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Hyun Ji Lee; Patrick N. Beymer; Elise C. Allen]]></dc:creator>
-<dc:identifier>doi:10.1037/edu0001057</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Supplemental Material for In the Eye of the Beholder? Disentangling Shared Versus Perspective-Specific Ratings of Instructional Quality by Teachers and Students and Their Links to Teacher Motivation and Student Characteristics</title>
-<link>https://doi.org/10.1037/edu0001067.supp</link>
-<guid isPermaLink="false">10.1037/edu0001067.supp</guid>
-<pubDate>Thu, 24 Sep 2026 00:00:00 +0000</pubDate>
-<dc:identifier>doi:10.1037/edu0001067.supp</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -60,14 +43,6 @@
 <guid isPermaLink="false">10.1037/edu0001095.supp</guid>
 <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
 <dc:identifier>doi:10.1037/edu0001095.supp</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Supplemental Material for Differential Predictions of Mindsets for Task Effort Cost and Emotional Cost Perceptions in Introductory College Chemistry</title>
-<link>https://doi.org/10.1037/edu0001057.supp</link>
-<guid isPermaLink="false">10.1037/edu0001057.supp</guid>
-<pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
-<dc:identifier>doi:10.1037/edu0001057.supp</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -264,21 +239,21 @@
 <description></description>
 </item>
 <item>
-<title>Reading and cognitive predictors of reading anxiety: An 8-year longitudinal study.</title>
-<link>https://doi.org/10.1037/edu0001065</link>
-<guid isPermaLink="false">10.1037/edu0001065</guid>
-<pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Dacian Dorin Dolean; Daria Khanolainen; Minna Torppa]]></dc:creator>
-<dc:identifier>doi:10.1037/edu0001065</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>When expectancy meets emotional and effort costs: A longitudinal situated expectancy-value theory study regarding conditional indirect effects on mathematics achievement via maladaptive motivational engagement.</title>
 <link>https://doi.org/10.1037/edu0001043</link>
 <guid isPermaLink="false">10.1037/edu0001043</guid>
 <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Shu-Ling Peng; Biing-Lin Cherng; Li-Yun Chang]]></dc:creator>
 <dc:identifier>doi:10.1037/edu0001043</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Reading and cognitive predictors of reading anxiety: An 8-year longitudinal study.</title>
+<link>https://doi.org/10.1037/edu0001065</link>
+<guid isPermaLink="false">10.1037/edu0001065</guid>
+<pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Dacian Dorin Dolean; Daria Khanolainen; Minna Torppa]]></dc:creator>
+<dc:identifier>doi:10.1037/edu0001065</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -530,6 +505,33 @@
 <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Maximilian Stark; Katrin Lohrmann; Marina E. Pfeifer; Anne C. Frenzel]]></dc:creator>
 <dc:identifier>doi:10.1037/edu0001077</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Children’s emotional and behavioral reactions to reading: A latent profile analysis.</title>
+<link>https://doi.org/10.1037/edu0001102</link>
+<guid isPermaLink="false">10.1037/edu0001102</guid>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Rachelle M. Johnson; Sally L. Cole; Stephanie Estrera; Colleen M. Ganley; Jeanette Taylor; Sara A. Hart]]></dc:creator>
+<dc:identifier>doi:10.1037/edu0001102</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Does locomotive environment shape spatial perception and navigation in children? Evidence from urban and rural contexts.</title>
+<link>https://doi.org/10.1037/edu0001117</link>
+<guid isPermaLink="false">10.1037/edu0001117</guid>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Hongmei Xia; Rongrong Chen]]></dc:creator>
+<dc:identifier>doi:10.1037/edu0001117</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Exploring the relation between domain-specific instructional and domain-general interactional quality and child school readiness skills.</title>
+<link>https://doi.org/10.1037/edu0001115</link>
+<guid isPermaLink="false">10.1037/edu0001115</guid>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Runke Huang; Qingqing Yang; Iram Siraj]]></dc:creator>
+<dc:identifier>doi:10.1037/edu0001115</dc:identifier>
 <description></description>
 </item>
 <item>

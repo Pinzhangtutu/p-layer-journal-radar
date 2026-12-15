@@ -9,7 +9,7 @@
 <description>JAP — APA · Latest in: OnlineFirst · Subfield: ob</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/jap.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 14 Dec 2026 13:44:50 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 13:54:44 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -125,24 +125,6 @@
 <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Yongheng (Angus) Yao; Guangrui Guo]]></dc:creator>
 <dc:identifier>doi:10.1037/apl0001419</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>How leaders respond to team time urgency diversity: A functional leadership perspective.</title>
-<link>https://doi.org/10.1037/apl0001399</link>
-<guid isPermaLink="false">10.1037/apl0001399</guid>
-<pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Jiaxin Xue; Jinghao Zhang; Yuhui Li; Gerben S. van der Vegt; Niannian Dong; Chenghao Men]]></dc:creator>
-<dc:identifier>doi:10.1037/apl0001399</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Is the job-hopping penalty merited? Predicting selection decisions, turnover, and performance of job hoppers.</title>
-<link>https://doi.org/10.1037/apl0001428</link>
-<guid isPermaLink="false">10.1037/apl0001428</guid>
-<pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Jake T. Harrison; Emily D. Campion; Chad H. Van Iddekinge; Michael A. Campion; Carter Gibson; Andrew Barsa]]></dc:creator>
-<dc:identifier>doi:10.1037/apl0001428</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -483,38 +465,57 @@
 <description></description>
 </item>
 <item>
-<title>Supplemental Material for Who Do Employees Follow? An Analysis of Contrasting and Compensatory Effects Between Abusive Supervisors in Multiple Team Membership Contexts</title>
-<link>https://doi.org/10.1037/apl0001429.supp</link>
-<guid isPermaLink="false">10.1037/apl0001429.supp</guid>
-<pubDate>Mon, 14 Sep 2026 00:00:00 +0000</pubDate>
-<dc:identifier>doi:10.1037/apl0001429.supp</dc:identifier>
+<title>Uniquely self-absorbed: Examining the nature and consequences of profiles of employee narcissism.</title>
+<link>https://doi.org/10.1037/apl0001447</link>
+<guid isPermaLink="false">10.1037/apl0001447</guid>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Sara Hoseingholizade; Emily Grijalva; Min-Hsuan Tu; Yifan Song]]></dc:creator>
+<dc:identifier>doi:10.1037/apl0001447</dc:identifier>
 <description></description>
 </item>
 <item>
-<title>Adverse impact, job performance, and diversity outcomes of applicant attraction: A simulation and paradox.</title>
-<link>https://doi.org/10.1037/apl0001412</link>
-<guid isPermaLink="false">10.1037/apl0001412</guid>
-<pubDate>Mon, 14 Sep 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Matt Cho; Daniel A. Newman; Chen Tang; Leo Alexander]]></dc:creator>
-<dc:identifier>doi:10.1037/apl0001412</dc:identifier>
+<title>Affirmation or categorization? Heterogeneous effects of multiculturalism on racial minorities’ experiences of identity threat and organizational interest.</title>
+<link>https://doi.org/10.1037/apl0001460</link>
+<guid isPermaLink="false">10.1037/apl0001460</guid>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Charles Chu; Hannah Birnbaum; Naomi M. Fa-Kaji]]></dc:creator>
+<dc:identifier>doi:10.1037/apl0001460</dc:identifier>
 <description></description>
 </item>
 <item>
-<title>Do interactions matter? Assessing the role of job characteristics interactions on employee well-being.</title>
-<link>https://doi.org/10.1037/apl0001414</link>
-<guid isPermaLink="false">10.1037/apl0001414</guid>
-<pubDate>Mon, 14 Sep 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Jan Digutsch; Richard N. Landers; Hannah M. Schade; Hans-Joachim Lincke; Matthias Nuebling; Clemens Stachl; Gerhard Rinkenauer; Yannick A. Metzler]]></dc:creator>
-<dc:identifier>doi:10.1037/apl0001414</dc:identifier>
+<title>How generative AI adoption at work shapes employee quiet quitting: A dual-mechanism model.</title>
+<link>https://doi.org/10.1037/apl0001451</link>
+<guid isPermaLink="false">10.1037/apl0001451</guid>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Minya Xu; Shengming Liu; Ying Wang; Liping Chen]]></dc:creator>
+<dc:identifier>doi:10.1037/apl0001451</dc:identifier>
 <description></description>
 </item>
 <item>
-<title>Breadcrumbs to transformational acts: Enacting implicit leader prototypes to become psychologically empowered as a leader.</title>
-<link>https://doi.org/10.1037/apl0001421</link>
-<guid isPermaLink="false">10.1037/apl0001421</guid>
-<pubDate>Mon, 14 Sep 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Fadel K. Matta; Charles W. Bennion; Emma L. Frank; Cory M. Eisenhard]]></dc:creator>
-<dc:identifier>doi:10.1037/apl0001421</dc:identifier>
+<title>Brittle cohesion: When the retention benefits of relationship-oriented human resource practices become fragile under compositional disruption.</title>
+<link>https://doi.org/10.1037/apl0001450</link>
+<guid isPermaLink="false">10.1037/apl0001450</guid>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Sima Sajjadiani; John Kammeyer-Mueller; Alan Benson; Cheyenne Atwood]]></dc:creator>
+<dc:identifier>doi:10.1037/apl0001450</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Optimizing forced-choice measurement: An empirical study on the impact of block size and response format.</title>
+<link>https://doi.org/10.1037/apl0001454</link>
+<guid isPermaLink="false">10.1037/apl0001454</guid>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Bo Zhang; Mengtong Li; Ze Zhu; Yibo Dong; Jian Li; James M. LeBreton]]></dc:creator>
+<dc:identifier>doi:10.1037/apl0001454</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Beyond destructive rumination: Unpacking the role of constructive rumination in shaping employee performance following customer mistreatment.</title>
+<link>https://doi.org/10.1037/apl0001431</link>
+<guid isPermaLink="false">10.1037/apl0001431</guid>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Chang-Jun Li; Erica Xu; Xu Huang; Liangcheng Ma; Ye Zhou]]></dc:creator>
+<dc:identifier>doi:10.1037/apl0001431</dc:identifier>
 <description></description>
 </item>
 <item>
