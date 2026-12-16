@@ -9,7 +9,7 @@
 <description>AMJ — AOM · Latest in: Articles in Press · Subfield: management</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/amj.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 16 Dec 2026 08:33:35 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 20:59:11 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -37,6 +37,15 @@
 <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Meredith Woehler; Tae-Youn Park]]></dc:creator>
 <dc:identifier>doi:10.5465/amj.2024.1009</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Innovation under Scrutiny: How Certifications Reorient Technological Search</title>
+<link>https://doi.org/10.5465/amj.2024.0600</link>
+<guid isPermaLink="false">10.5465/amj.2024.0600</guid>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Thiago J. Soares; Daxin Sun; Shaker A. Zahra]]></dc:creator>
+<dc:identifier>doi:10.5465/amj.2024.0600</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -73,15 +82,6 @@
 <pubDate>Wed, 01 Apr 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Christian Schumacher; Steffen Keck; Abhinav Gupta]]></dc:creator>
 <dc:identifier>doi:10.5465/amj.2023.0306</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Deeply Rooted and Versatile? Knowledge Scouts and External Knowledge Integration in Multidivisional Firms</title>
-<link>https://doi.org/10.5465/amj.2024.0276</link>
-<guid isPermaLink="false">10.5465/amj.2024.0276</guid>
-<pubDate>Wed, 01 Apr 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Benoit Decreton; Felipe Monteiro; Francisco Polidoro]]></dc:creator>
-<dc:identifier>doi:10.5465/amj.2024.0276</dc:identifier>
 <description></description>
 </item>
 <item>

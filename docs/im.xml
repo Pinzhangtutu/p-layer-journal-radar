@@ -9,7 +9,7 @@
 <description>IM — Elsevier · Latest in: Articles in Press · Subfield: is</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/im.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 16 Dec 2026 08:33:35 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 20:59:11 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -37,15 +37,6 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Zhenya Robin Tang; Xueyan Dong; Yuxin Tian; Dahui Li]]></dc:creator>
 <dc:identifier>doi:10.1016/j.im.2026.104422</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Exploring the roles of privacy concern in digital marketing: A three-staged meta-model comparison based on privacy calculus theory</title>
-<link>https://doi.org/10.1016/j.im.2026.104476</link>
-<guid isPermaLink="false">10.1016/j.im.2026.104476</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Xiao-Yu Xu; Qing-Dan Jia; Fang-Kai (Larry) Chang]]></dc:creator>
-<dc:identifier>doi:10.1016/j.im.2026.104476</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -310,6 +301,15 @@
 <description></description>
 </item>
 <item>
+<title>Exploring the roles of privacy concern in digital marketing: A three-staged meta-model comparison based on privacy calculus theory</title>
+<link>https://doi.org/10.1016/j.im.2026.104476</link>
+<guid isPermaLink="false">10.1016/j.im.2026.104476</guid>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Xiao-Yu Xu; Qing-Dan Jia; Fang-Kai (Larry) Chang]]></dc:creator>
+<dc:identifier>doi:10.1016/j.im.2026.104476</dc:identifier>
+<description></description>
+</item>
+<item>
 <title>Toward responsible conversational commerce: understanding communication inefficiency in human–chatbot interactions</title>
 <link>https://doi.org/10.1016/j.im.2026.104485</link>
 <guid isPermaLink="false">10.1016/j.im.2026.104485</guid>
@@ -382,21 +382,21 @@
 <description></description>
 </item>
 <item>
-<title>When product display video meets social commerce: an elaboration likelihood model perspective</title>
-<link>https://doi.org/10.1016/j.im.2026.104471</link>
-<guid isPermaLink="false">10.1016/j.im.2026.104471</guid>
-<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Xiang Gong; Xinjuan Li; Jinming Dang; Xiaoxiao Liu; Zhenxin Xiao]]></dc:creator>
-<dc:identifier>doi:10.1016/j.im.2026.104471</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Ethics vs. exhaustion: Ethical AI design and job burnout in takeout platforms</title>
 <link>https://doi.org/10.1016/j.im.2026.104462</link>
 <guid isPermaLink="false">10.1016/j.im.2026.104462</guid>
 <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Nan Feng; Xueqing Wang; Aihui Chen; Yu Zhang]]></dc:creator>
 <dc:identifier>doi:10.1016/j.im.2026.104462</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>When product display video meets social commerce: an elaboration likelihood model perspective</title>
+<link>https://doi.org/10.1016/j.im.2026.104471</link>
+<guid isPermaLink="false">10.1016/j.im.2026.104471</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Xiang Gong; Xinjuan Li; Jinming Dang; Xiaoxiao Liu; Zhenxin Xiao]]></dc:creator>
+<dc:identifier>doi:10.1016/j.im.2026.104471</dc:identifier>
 <description></description>
 </item>
 <item>

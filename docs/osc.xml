@@ -9,7 +9,7 @@
 <description>OSc — SAGE · Latest in: OnlineFirst · Subfield: ob</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/osc.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 16 Dec 2026 08:33:35 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 20:59:11 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -631,7 +631,7 @@
 <content:encoded><![CDATA[Measuring organizational constructs in large-scale unstructured text requires methods that preserve interpretive depth while enabling systematic, per-document classification. Structural Topic Modeling (STM) supports interpretive depth by surfacing patterns that inform construct operationalization, but its topic proportions are not designed as standalone per-document construct measures; transformer-based models such as BERT can scale measurement but require construct operationalization grounded in interpretive work. We address this challenge through a two-stage framework in which STM and BERT play structurally distinct roles. Coding schemes are developed through qualitative interpretation and STM analysis; BERT is then fine-tuned to apply these schemes across documents. We formalize two research approaches—construct-guided and pattern-discovery—that provide principled paths from different theoretical starting points toward a shared methodological endpoint: validated, auditable per-document construct measures. We illustrate the framework using more than 20,000 employee reviews. The framework supports iterative construct validation, using computational diagnostics to guide interpretive refinement and producing document-level measures suitable for theory-informed organizational analysis.]]></content:encoded>
 </item>
 <item>
-<title>Media Review: The Ocean between Utopias and Dystopias</title>
+<title>Media Review: The Ocean Between Utopias and Dystopias RytzM. (2023). Deep Rising, Documentary. United States: Arcar Films.</title>
 <link>https://doi.org/10.1177/01708406261499498</link>
 <guid isPermaLink="false">10.1177/01708406261499498</guid>
 <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
