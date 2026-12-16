@@ -9,7 +9,7 @@
 <description>AME — AOM · Latest in: Articles in Press · Subfield: management</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/ame.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 15 Dec 2026 13:54:44 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 08:33:35 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -100,6 +100,15 @@
 <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Aleksi Niittymies; Mika Yrjölä; Abdollah Mohammadparast Tabas; Kalle Pajunen]]></dc:creator>
 <dc:identifier>doi:10.5465/amp.2025.0051</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Bridging the Practice Gap: How do you make “Management Innovation” Relevant to Academics &lt;i&gt;and&lt;/i&gt; Businesspeople?</title>
+<link>https://doi.org/10.5465/amp.2026.0263</link>
+<guid isPermaLink="false">10.5465/amp.2026.0263</guid>
+<pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Julian Birkinshaw]]></dc:creator>
+<dc:identifier>doi:10.5465/amp.2026.0263</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -382,21 +391,21 @@
 <description></description>
 </item>
 <item>
-<title>How Participative Management Builds the Foundation for Organizational Ambidexterity: Toyota’s 3 Pillar Activity</title>
-<link>https://doi.org/10.5465/amp.2024.0095</link>
-<guid isPermaLink="false">10.5465/amp.2024.0095</guid>
-<pubDate>Sat, 01 Nov 2025 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Katsuki Aoki]]></dc:creator>
-<dc:identifier>doi:10.5465/amp.2024.0095</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>What Is Your AI Strategy? Systematically Integrating Self-Learning Technologies into Your Business Strategy</title>
 <link>https://doi.org/10.5465/amp.2023.0243</link>
 <guid isPermaLink="false">10.5465/amp.2023.0243</guid>
 <pubDate>Sat, 01 Nov 2025 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Thomas Hutzschenreuter; Tim Lämmermann]]></dc:creator>
 <dc:identifier>doi:10.5465/amp.2023.0243</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>How Participative Management Builds the Foundation for Organizational Ambidexterity: Toyota’s 3 Pillar Activity</title>
+<link>https://doi.org/10.5465/amp.2024.0095</link>
+<guid isPermaLink="false">10.5465/amp.2024.0095</guid>
+<pubDate>Sat, 01 Nov 2025 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Katsuki Aoki]]></dc:creator>
+<dc:identifier>doi:10.5465/amp.2024.0095</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -631,15 +640,6 @@
 <pubDate>Fri, 01 Aug 2025 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Muhammad A. Muhammad; Jennifer E. Jennings; Hans Hansen; Zahid Rahman]]></dc:creator>
 <dc:identifier>doi:10.5465/amp.2023.0395</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>The Important Role of Policy in Employee Intersectional Authenticity</title>
-<link>https://doi.org/10.5465/amp.2023.0399</link>
-<guid isPermaLink="false">10.5465/amp.2023.0399</guid>
-<pubDate>Fri, 01 Aug 2025 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Tisnue Jean-Baptiste; Danielle D. King; Dominique N. Burrows]]></dc:creator>
-<dc:identifier>doi:10.5465/amp.2023.0399</dc:identifier>
 <description></description>
 </item>
 </channel>

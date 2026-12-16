@@ -9,7 +9,7 @@
 <description>JPE — University of Chicago Press · Latest in: Online First · Subfield: economics</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/jpe.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 15 Dec 2026 13:54:44 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 08:33:35 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -49,15 +49,6 @@
 <description></description>
 </item>
 <item>
-<title>Safe Spaces: Shelters or Tribes?</title>
-<link>https://doi.org/10.1086/743388</link>
-<guid isPermaLink="false">10.1086/743388</guid>
-<pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Jean Tirole]]></dc:creator>
-<dc:identifier>doi:10.1086/743388</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Who Values Democracy?</title>
 <link>https://doi.org/10.1086/743899</link>
 <guid isPermaLink="false">10.1086/743899</guid>
@@ -73,15 +64,6 @@
 <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[John J. Conlon; Malavika Mani; Gautam Rao; Matthew Ridley; Frank Schilbach]]></dc:creator>
 <dc:identifier>doi:10.1086/743914</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>The Economic Dynamics of City Structure: Evidence from Hiroshima’s Recovery</title>
-<link>https://doi.org/10.1086/743334</link>
-<guid isPermaLink="false">10.1086/743334</guid>
-<pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Kohei Takeda; Atsushi Yamagishi]]></dc:creator>
-<dc:identifier>doi:10.1086/743334</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -112,6 +94,15 @@
 <description></description>
 </item>
 <item>
+<title>Using Consumption Data to Derive Optimal Top Income and Capital Tax Rates</title>
+<link>https://doi.org/10.1086/743901</link>
+<guid isPermaLink="false">10.1086/743901</guid>
+<pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Christian Hellwig; Nicolas Werquin]]></dc:creator>
+<dc:identifier>doi:10.1086/743901</dc:identifier>
+<description></description>
+</item>
+<item>
 <title>Firm Heterogeneity and the Impact of Immigration: Evidence from German Establishments</title>
 <link>https://doi.org/10.1086/744485</link>
 <guid isPermaLink="false">10.1086/744485</guid>
@@ -127,15 +118,6 @@
 <pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Yizhou Jin; Shoshana Vasserman]]></dc:creator>
 <dc:identifier>doi:10.1086/744482</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>The Demand for Mobility: Evidence from an Experiment with Uber Riders</title>
-<link>https://doi.org/10.1086/743387</link>
-<guid isPermaLink="false">10.1086/743387</guid>
-<pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Peter Christensen; Gustavo Nino; Adam Osman]]></dc:creator>
-<dc:identifier>doi:10.1086/743387</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -262,39 +244,12 @@
 <description></description>
 </item>
 <item>
-<title>Political Parties as Drivers of US Polarization: 1927–2018</title>
-<link>https://doi.org/10.1086/743333</link>
-<guid isPermaLink="false">10.1086/743333</guid>
-<pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Nathan Canen; Chad Kendall; Francesco Trebbi]]></dc:creator>
-<dc:identifier>doi:10.1086/743333</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Can Gifted Education Help Higher-Ability Boys from Disadvantaged Backgrounds?</title>
-<link>https://doi.org/10.1086/743389</link>
-<guid isPermaLink="false">10.1086/743389</guid>
-<pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[David Card; Eric Chyn; Laura Giuliano]]></dc:creator>
-<dc:identifier>doi:10.1086/743389</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Intermediate Input Prices and the Labor Share</title>
 <link>https://doi.org/10.1086/745092</link>
 <guid isPermaLink="false">10.1086/745092</guid>
 <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Juanma Castro-Vincenzi; Benny Kleinman]]></dc:creator>
 <dc:identifier>doi:10.1086/745092</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>How to Get Away with Merger: Stealth Consolidation and Its Effects on US Dialysis</title>
-<link>https://doi.org/10.1086/743329</link>
-<guid isPermaLink="false">10.1086/743329</guid>
-<pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Thomas G. Wollmann]]></dc:creator>
-<dc:identifier>doi:10.1086/743329</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -403,15 +358,6 @@
 <description></description>
 </item>
 <item>
-<title>Why Is Intermediating Houses So Difficult? Evidence from iBuyers</title>
-<link>https://doi.org/10.1086/742710</link>
-<guid isPermaLink="false">10.1086/742710</guid>
-<pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Greg Buchak; Gregor Matvos; Tomasz Piskorski; Amit Seru]]></dc:creator>
-<dc:identifier>doi:10.1086/742710</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Regulatory Competition in the US Life Insurance Industry</title>
 <link>https://doi.org/10.1086/742725</link>
 <guid isPermaLink="false">10.1086/742725</guid>
@@ -421,12 +367,117 @@
 <description></description>
 </item>
 <item>
+<title>Why Is Intermediating Houses So Difficult? Evidence from iBuyers</title>
+<link>https://doi.org/10.1086/742710</link>
+<guid isPermaLink="false">10.1086/742710</guid>
+<pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Greg Buchak; Gregor Matvos; Tomasz Piskorski; Amit Seru]]></dc:creator>
+<dc:identifier>doi:10.1086/742710</dc:identifier>
+<description></description>
+</item>
+<item>
 <title>Peer Effects and Rank Concerns in the Classroom</title>
 <link>https://doi.org/10.1086/742714</link>
 <guid isPermaLink="false">10.1086/742714</guid>
 <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Michela M. Tincani]]></dc:creator>
 <dc:identifier>doi:10.1086/742714</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Recent Referees</title>
+<link>https://doi.org/10.1086/745351</link>
+<guid isPermaLink="false">10.1086/745351</guid>
+<pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+<dc:identifier>doi:10.1086/745351</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Front Matter</title>
+<link>https://doi.org/10.1086/745350</link>
+<guid isPermaLink="false">10.1086/745350</guid>
+<pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+<dc:identifier>doi:10.1086/745350</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>From Heterogeneous Firms to Heterogeneous Trade Elasticities: The Aggregate Implications of Firm Export Decisions</title>
+<link>https://doi.org/10.1086/743331</link>
+<guid isPermaLink="false">10.1086/743331</guid>
+<pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Rodrigo Adão; Costas Arkolakis; Sharat Ganapati]]></dc:creator>
+<dc:identifier>doi:10.1086/743331</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>How to Get Away with Merger: Stealth Consolidation and Its Effects on US Dialysis</title>
+<link>https://doi.org/10.1086/743329</link>
+<guid isPermaLink="false">10.1086/743329</guid>
+<pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Thomas G. Wollmann]]></dc:creator>
+<dc:identifier>doi:10.1086/743329</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Safe Spaces: Shelters or Tribes?</title>
+<link>https://doi.org/10.1086/743388</link>
+<guid isPermaLink="false">10.1086/743388</guid>
+<pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Jean Tirole]]></dc:creator>
+<dc:identifier>doi:10.1086/743388</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Political Parties as Drivers of US Polarization: 1927–2018</title>
+<link>https://doi.org/10.1086/743333</link>
+<guid isPermaLink="false">10.1086/743333</guid>
+<pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Nathan Canen; Chad Kendall; Francesco Trebbi]]></dc:creator>
+<dc:identifier>doi:10.1086/743333</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Can Gifted Education Help Higher-Ability Boys from Disadvantaged Backgrounds?</title>
+<link>https://doi.org/10.1086/743389</link>
+<guid isPermaLink="false">10.1086/743389</guid>
+<pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[David Card; Eric Chyn; Laura Giuliano]]></dc:creator>
+<dc:identifier>doi:10.1086/743389</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>A Theory of Redistribution and Public Good Provision under Nondemocracy</title>
+<link>https://doi.org/10.1086/743332</link>
+<guid isPermaLink="false">10.1086/743332</guid>
+<pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Nicola Persico]]></dc:creator>
+<dc:identifier>doi:10.1086/743332</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>The Economic Dynamics of City Structure: Evidence from Hiroshima’s Recovery</title>
+<link>https://doi.org/10.1086/743334</link>
+<guid isPermaLink="false">10.1086/743334</guid>
+<pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Kohei Takeda; Atsushi Yamagishi]]></dc:creator>
+<dc:identifier>doi:10.1086/743334</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>The Demand for Mobility: Evidence from an Experiment with Uber Riders</title>
+<link>https://doi.org/10.1086/743387</link>
+<guid isPermaLink="false">10.1086/743387</guid>
+<pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Peter Christensen; Gustavo Nino; Adam Osman]]></dc:creator>
+<dc:identifier>doi:10.1086/743387</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>JPE Turnaround Times</title>
+<link>https://doi.org/10.1086/745051</link>
+<guid isPermaLink="false">10.1086/745051</guid>
+<pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+<dc:identifier>doi:10.1086/745051</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -474,65 +525,12 @@
 <description></description>
 </item>
 <item>
-<title>Do Mergers and Acquisitions Improve Efficiency? Evidence from Power Plants</title>
-<link>https://doi.org/10.1086/740222</link>
-<guid isPermaLink="false">10.1086/740222</guid>
-<pubDate>Sat, 01 Aug 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Mert Demirer; Ömer Karaduman]]></dc:creator>
-<dc:identifier>doi:10.1086/740222</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>JPE Turnaround Times</title>
-<link>https://doi.org/10.1086/743444</link>
-<guid isPermaLink="false">10.1086/743444</guid>
-<pubDate>Sat, 01 Aug 2026 00:00:00 +0000</pubDate>
-<dc:identifier>doi:10.1086/743444</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Making a Swap: Network Formation with Increasing Marginal Costs</title>
-<link>https://doi.org/10.1086/741274</link>
-<guid isPermaLink="false">10.1086/741274</guid>
-<pubDate>Sat, 01 Aug 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Evan Sadler]]></dc:creator>
-<dc:identifier>doi:10.1086/741274</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>The Macroeconomic Dynamics of Labor Market Polices</title>
 <link>https://doi.org/10.1086/743915</link>
 <guid isPermaLink="false">10.1086/743915</guid>
 <pubDate>Mon, 31 Aug 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Erik G. Hurst; Patrick Kehoe; Elena Pastorino; Thomas Winberry]]></dc:creator>
 <dc:identifier>doi:10.1086/743915</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Using Consumption Data to Derive Optimal Top Income and Capital Tax Rates</title>
-<link>https://doi.org/10.1086/743901</link>
-<guid isPermaLink="false">10.1086/743901</guid>
-<pubDate>Mon, 31 Aug 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Christian Hellwig; Nicolas Werquin]]></dc:creator>
-<dc:identifier>doi:10.1086/743901</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>A Theory of Redistribution and Public Good Provision under Nondemocracy</title>
-<link>https://doi.org/10.1086/743332</link>
-<guid isPermaLink="false">10.1086/743332</guid>
-<pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Nicola Persico]]></dc:creator>
-<dc:identifier>doi:10.1086/743332</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>From Heterogeneous Firms to Heterogeneous Trade Elasticities: The Aggregate Implications of Firm Export Decisions</title>
-<link>https://doi.org/10.1086/743331</link>
-<guid isPermaLink="false">10.1086/743331</guid>
-<pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Rodrigo Adão; Costas Arkolakis; Sharat Ganapati]]></dc:creator>
-<dc:identifier>doi:10.1086/743331</dc:identifier>
 <description></description>
 </item>
 <item>
