@@ -9,7 +9,7 @@
 <description>CA — University of Chicago Press · Latest in: Online First · Subfield: anthropology</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/ca.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 17 Dec 2026 12:51:26 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 21:58:33 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -272,15 +272,6 @@
 <description></description>
 </item>
 <item>
-<title>&lt;i&gt;The Pulse of the Earth: Political Geology in Java&lt;/i&gt;</title>
-<link>https://doi.org/10.1086/740952</link>
-<guid isPermaLink="false">10.1086/740952</guid>
-<pubDate>Wed, 01 Apr 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Sophie Chao]]></dc:creator>
-<dc:identifier>doi:10.1086/740952</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Fishing with Firelight</title>
 <link>https://doi.org/10.1086/743590</link>
 <guid isPermaLink="false">10.1086/743590</guid>
@@ -296,6 +287,15 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Julia Ashworth]]></dc:creator>
 <dc:identifier>doi:10.1086/743556</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Clinching and Painted Nails</title>
+<link>https://doi.org/10.1086/743446</link>
+<guid isPermaLink="false">10.1086/743446</guid>
+<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Sara Kim Hjortborg]]></dc:creator>
+<dc:identifier>doi:10.1086/743446</dc:identifier>
 <description></description>
 </item>
 <item>
