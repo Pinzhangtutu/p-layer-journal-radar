@@ -9,7 +9,7 @@
 <description>MS — INFORMS · Latest in: Articles in Advance · Subfield: marketing</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/ms.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 17 Dec 2026 05:33:38 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 12:51:26 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -281,6 +281,16 @@
 <content:encoded><![CDATA[This paper frames the overlap violation problem in online advertising auctions as a missing-data problem and proposes a matrix completion approach to correct the resulting bias in observational studies with algorithmic ad allocation.]]></content:encoded>
 </item>
 <item>
+<title>Retailer Price Competition and Assortment Differentiation: Evidence from Entry Lotteries</title>
+<link>https://doi.org/10.1287/mksc.2024.0902</link>
+<guid isPermaLink="false">10.1287/mksc.2024.0902</guid>
+<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Sylvia Hristakeva; Brett William Hollenbeck; Kosuke Uetake]]></dc:creator>
+<dc:identifier>doi:10.1287/mksc.2024.0902</dc:identifier>
+<description><![CDATA[This paper studies how local competition affects pricing and product assortment decisions. We leverage a unique circumstance in the context of the legalized cannabis industry in Washington State, where retail licenses were allocated via a lottery, which generates quasi-random variation in the number and proximity of competitors. This natural experiment helps address the endogeneity issues commonly encountered in causal analyses of competitive effects. The analyses yield three key findings: first, additional nearby competitors reduce markups, with nearly all of the effect concentrated in the first two competitors. Second, retailers facing more nearby competition differentiate their assortments. Third, this differentiation helps mitigate the intensity of price competition among retailers. In a partial equilibrium simulation, we evaluate a 10% increase in the number of licensed retailers and estimate that it would reduce markups and generate approximately $7.6 million in annual consumer savings. These findings shed light on the nature of localized competition and the implications of entry restrictions in regulated retail markets.]]></description>
+<content:encoded><![CDATA[This paper studies how local competition affects pricing and product assortment decisions. We leverage a unique circumstance in the context of the legalized cannabis industry in Washington State, where retail licenses were allocated via a lottery, which generates quasi-random variation in the number and proximity of competitors. This natural experiment helps address the endogeneity issues commonly encountered in causal analyses of competitive effects. The analyses yield three key findings: first, additional nearby competitors reduce markups, with nearly all of the effect concentrated in the first two competitors. Second, retailers facing more nearby competition differentiate their assortments. Third, this differentiation helps mitigate the intensity of price competition among retailers. In a partial equilibrium simulation, we evaluate a 10% increase in the number of licensed retailers and estimate that it would reduce markups and generate approximately $7.6 million in annual consumer savings. These findings shed light on the nature of localized competition and the implications of entry restrictions in regulated retail markets.]]></content:encoded>
+</item>
+<item>
 <title>Overall Evaluation Criteria for A/B Tests: A Meta-Analytic Approach</title>
 <link>https://doi.org/10.1287/mksc.2025.0164</link>
 <guid isPermaLink="false">10.1287/mksc.2025.0164</guid>
@@ -417,16 +427,6 @@
 <pubDate>Sun, 01 Mar 2026 00:00:00 +0000</pubDate>
 <dc:identifier>doi:10.1287/mksc.2026.servawards.v45.n2</dc:identifier>
 <description></description>
-</item>
-<item>
-<title>Safety Reviews on Airbnb: An Information Tale</title>
-<link>https://doi.org/10.1287/mksc.2023.0552</link>
-<guid isPermaLink="false">10.1287/mksc.2023.0552</guid>
-<pubDate>Sun, 01 Mar 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Aron Culotta; Ginger Zhe Jin; Yidan Sun; Liad Wagman]]></dc:creator>
-<dc:identifier>doi:10.1287/mksc.2023.0552</dc:identifier>
-<description><![CDATA[This paper studies a platform’s incentive to disclose and disseminate consumer reviews about the vicinity safety of short-term rental listings.]]></description>
-<content:encoded><![CDATA[This paper studies a platform’s incentive to disclose and disseminate consumer reviews about the vicinity safety of short-term rental listings.]]></content:encoded>
 </item>
 <item>
 <title>The Identification of the Dynamic Discrete-Choice Model with Stockpiling</title>
