@@ -9,7 +9,7 @@
 <description>Cognition — Elsevier · Latest in: Articles in Press · Subfield: psychology</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/cognition.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 16 Dec 2026 20:59:11 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 05:33:38 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -19,6 +19,15 @@
 <pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Yanwan Zhu; Roman Feiman]]></dc:creator>
 <dc:identifier>doi:10.1016/j.cognition.2026.106775</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Does inference feel like perception? Metacognitive evaluation in event completion</title>
+<link>https://doi.org/10.1016/j.cognition.2026.106793</link>
+<guid isPermaLink="false">10.1016/j.cognition.2026.106793</guid>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Simge Hamaloğlu; Markus Huff; Frank Papenmeier; Nadia Said]]></dc:creator>
+<dc:identifier>doi:10.1016/j.cognition.2026.106793</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -112,6 +121,15 @@
 <description></description>
 </item>
 <item>
+<title>Working- and long-term memory target templates converge to produce coactive guidance of attention during visual search</title>
+<link>https://doi.org/10.1016/j.cognition.2026.106747</link>
+<guid isPermaLink="false">10.1016/j.cognition.2026.106747</guid>
+<pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Brett Bahle; Zexuan Niu; Jeremy Strueder; Andrew Hollingworth]]></dc:creator>
+<dc:identifier>doi:10.1016/j.cognition.2026.106747</dc:identifier>
+<description></description>
+</item>
+<item>
 <title>Unpacking the dynamics of cross-situational word learning strategies through trial-by-trial analysis: effects of word frequency distribution and learning context</title>
 <link>https://doi.org/10.1016/j.cognition.2026.106754</link>
 <guid isPermaLink="false">10.1016/j.cognition.2026.106754</guid>
@@ -136,15 +154,6 @@
 <pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Nathan K. Mathews; Senne Braem; Eliana Vassena; A. Ross Otto]]></dc:creator>
 <dc:identifier>doi:10.1016/j.cognition.2026.106783</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Working- and long-term memory target templates converge to produce coactive guidance of attention during visual search</title>
-<link>https://doi.org/10.1016/j.cognition.2026.106747</link>
-<guid isPermaLink="false">10.1016/j.cognition.2026.106747</guid>
-<pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Brett Bahle; Zexuan Niu; Jeremy Strueder; Andrew Hollingworth]]></dc:creator>
-<dc:identifier>doi:10.1016/j.cognition.2026.106747</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -346,21 +355,21 @@
 <description></description>
 </item>
 <item>
-<title>Universal patterns in the acquisition of negation and disjunction: Parallels between L1 and L2</title>
-<link>https://doi.org/10.1016/j.cognition.2026.106746</link>
-<guid isPermaLink="false">10.1016/j.cognition.2026.106746</guid>
-<pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Elena Pagliarini; Jin Yan; Anna Gavarró]]></dc:creator>
-<dc:identifier>doi:10.1016/j.cognition.2026.106746</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Heterogeneity in holistic face processing disruptions in developmental prosopagnosia</title>
 <link>https://doi.org/10.1016/j.cognition.2026.106774</link>
 <guid isPermaLink="false">10.1016/j.cognition.2026.106774</guid>
 <pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Angus F. Chapman; Lauren C. Bell; Bradley Duchaine; Tirta Susilo]]></dc:creator>
 <dc:identifier>doi:10.1016/j.cognition.2026.106774</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Universal patterns in the acquisition of negation and disjunction: Parallels between L1 and L2</title>
+<link>https://doi.org/10.1016/j.cognition.2026.106746</link>
+<guid isPermaLink="false">10.1016/j.cognition.2026.106746</guid>
+<pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Elena Pagliarini; Jin Yan; Anna Gavarró]]></dc:creator>
+<dc:identifier>doi:10.1016/j.cognition.2026.106746</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -373,12 +382,12 @@
 <description></description>
 </item>
 <item>
-<title>Metarepresentation and the puzzle of desire-attribution</title>
-<link>https://doi.org/10.1016/j.cognition.2026.106781</link>
-<guid isPermaLink="false">10.1016/j.cognition.2026.106781</guid>
+<title>Cognition outstanding reviewer awards - 2026</title>
+<link>https://doi.org/10.1016/j.cognition.2026.106799</link>
+<guid isPermaLink="false">10.1016/j.cognition.2026.106799</guid>
 <pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Evan Westra; Gavin Robert Foster]]></dc:creator>
-<dc:identifier>doi:10.1016/j.cognition.2026.106781</dc:identifier>
+<dc:creator><![CDATA[Ian Dobbins; Ori Friedman; Katrien Segaert; Johan Wagemans]]></dc:creator>
+<dc:identifier>doi:10.1016/j.cognition.2026.106799</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -391,21 +400,21 @@
 <description></description>
 </item>
 <item>
+<title>Metarepresentation and the puzzle of desire-attribution</title>
+<link>https://doi.org/10.1016/j.cognition.2026.106781</link>
+<guid isPermaLink="false">10.1016/j.cognition.2026.106781</guid>
+<pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Evan Westra; Gavin Robert Foster]]></dc:creator>
+<dc:identifier>doi:10.1016/j.cognition.2026.106781</dc:identifier>
+<description></description>
+</item>
+<item>
 <title>When looking away means looking inward: contextual interpretation of gaze aversions determines their attentional value</title>
 <link>https://doi.org/10.1016/j.cognition.2026.106771</link>
 <guid isPermaLink="false">10.1016/j.cognition.2026.106771</guid>
 <pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Amit Zehngut; Shlomit Yuval-Greenberg]]></dc:creator>
 <dc:identifier>doi:10.1016/j.cognition.2026.106771</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Cognition outstanding reviewer awards - 2026</title>
-<link>https://doi.org/10.1016/j.cognition.2026.106799</link>
-<guid isPermaLink="false">10.1016/j.cognition.2026.106799</guid>
-<pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Ian Dobbins; Ori Friedman; Katrien Segaert; Johan Wagemans]]></dc:creator>
-<dc:identifier>doi:10.1016/j.cognition.2026.106799</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -526,21 +535,21 @@
 <description></description>
 </item>
 <item>
-<title>The cost of “what might have been”: false memories for counterfactual actions</title>
-<link>https://doi.org/10.1016/j.cognition.2026.106701</link>
-<guid isPermaLink="false">10.1016/j.cognition.2026.106701</guid>
-<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Silvia Seghezzi; Maia Juliet Armstrong; Patrick Haggard]]></dc:creator>
-<dc:identifier>doi:10.1016/j.cognition.2026.106701</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>The objecthood of visual working memory representations influences their interaction with attention</title>
 <link>https://doi.org/10.1016/j.cognition.2026.106727</link>
 <guid isPermaLink="false">10.1016/j.cognition.2026.106727</guid>
 <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Litian Chen; Jiewei Zheng; Mengjiao Xu; Ping Zhu; Yingtao Fu; Mowei Shen; Hui Chen]]></dc:creator>
 <dc:identifier>doi:10.1016/j.cognition.2026.106727</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>The cost of “what might have been”: false memories for counterfactual actions</title>
+<link>https://doi.org/10.1016/j.cognition.2026.106701</link>
+<guid isPermaLink="false">10.1016/j.cognition.2026.106701</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Silvia Seghezzi; Maia Juliet Armstrong; Patrick Haggard]]></dc:creator>
+<dc:identifier>doi:10.1016/j.cognition.2026.106701</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -586,15 +595,6 @@
 <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Xiangqi Luo; Minhong Zhu; Zhenjiang Cui; J.S.H. Taylor; Huafeng Tang; Zhiyun Dai; Xuliang Zhang; Yuxin Liu; Dorothy Z. Gao; Serena Yu-Xi Shi; Zaizhu Han]]></dc:creator>
 <dc:identifier>doi:10.1016/j.cognition.2026.106695</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Grammatical acceptability is affected by the fit between the construction and noun phrase/contextual meaning: Evidence from six pre-registered judgment studies</title>
-<link>https://doi.org/10.1016/j.cognition.2026.106738</link>
-<guid isPermaLink="false">10.1016/j.cognition.2026.106738</guid>
-<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Ben Ambridge; Aliza Bukhari; I. Made Sena Darmasetiyawan; Chanel Hanes; Wenting Xu; Jingyuan Sun; Yang Cui]]></dc:creator>
-<dc:identifier>doi:10.1016/j.cognition.2026.106738</dc:identifier>
 <description></description>
 </item>
 <item>

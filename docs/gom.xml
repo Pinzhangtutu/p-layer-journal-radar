@@ -9,7 +9,7 @@
 <description>GOM — SAGE · Latest in: OnlineFirst · Subfield: ob</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/gom.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 16 Dec 2026 20:59:11 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 05:33:38 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -50,6 +50,16 @@
 <dc:identifier>doi:10.1177/10596011261435072</dc:identifier>
 <description><![CDATA[Despite holding power and authority, leaders are not immune to loneliness. However, existing research has overlooked the impact of contextual factors and individual differences on the emergence of leader loneliness. This study addresses this gap by drawing on the process model of workplace loneliness to examine how and under what conditions organizational power distance increases leader loneliness. We propose that organizational power distance, as a cultural norm, provides guidance on appropriate social interactions between leaders and followers, thus impacting social closeness and leader loneliness. Through three waves of data collection from 416 leaders, this study found that leader perceived power distance reduces social closeness between leaders and their followers, which in turn increases leader loneliness. Furthermore, the negative relationship between reduced social closeness and leader loneliness is weaker when leaders have a lower level of need to belong. These findings highlight the importance of considering organizational context and individual differences in leader loneliness research. Practically, this study suggests that organizations should foster a culture that encourages open communication and social interaction opportunities between leaders and followers in order to mitigate leader loneliness.]]></description>
 <content:encoded><![CDATA[Despite holding power and authority, leaders are not immune to loneliness. However, existing research has overlooked the impact of contextual factors and individual differences on the emergence of leader loneliness. This study addresses this gap by drawing on the process model of workplace loneliness to examine how and under what conditions organizational power distance increases leader loneliness. We propose that organizational power distance, as a cultural norm, provides guidance on appropriate social interactions between leaders and followers, thus impacting social closeness and leader loneliness. Through three waves of data collection from 416 leaders, this study found that leader perceived power distance reduces social closeness between leaders and their followers, which in turn increases leader loneliness. Furthermore, the negative relationship between reduced social closeness and leader loneliness is weaker when leaders have a lower level of need to belong. These findings highlight the importance of considering organizational context and individual differences in leader loneliness research. Practically, this study suggests that organizations should foster a culture that encourages open communication and social interaction opportunities between leaders and followers in order to mitigate leader loneliness.]]></content:encoded>
+</item>
+<item>
+<title>A Commentary on Hernandez et al. (2025): An Integrative Science for All Workers Through Mind Perception</title>
+<link>https://doi.org/10.1177/10596011261515726</link>
+<guid isPermaLink="false">10.1177/10596011261515726</guid>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Changyoon Byun; Lindsay Larson; Alexandra Harris-Watson]]></dc:creator>
+<dc:identifier>doi:10.1177/10596011261515726</dc:identifier>
+<description><![CDATA[Hernandez and colleagues (2025) note that scarce research in the organizational sciences acknowledges nonhuman animals' mental experiences and separable needs. They further assert that organizational sciences should examine the distinct roles and mental states of working nonhuman animals in the same way they study other working entities. However, reaching consensus on what constitutes a “worker” worthy of scientific research is exceedingly difficult. We propose mind perception, the perceived agency and conscious experience of an entity, as an implicitly assumed criterion when determining the worker status of an entity (e.g., nonhuman animals). We highlight mind perception as a framework for understanding differing opinions on whether nonhuman animals can qualify as workers. Further, we suggest that mind perception is a necessary but not sufficient boundary condition for the existing worker criteria and, when combined with other existing worker criteria, provides a more comprehensive framework for understanding when and for whom nonhuman animals may be perceived as workers. We conclude by discussing the implications of our framework for reconciling deeply held differences over how much mindedness an entity has and for modifying existing scientific frameworks to accommodate highly minded entities.]]></description>
+<content:encoded><![CDATA[Hernandez and colleagues (2025) note that scarce research in the organizational sciences acknowledges nonhuman animals' mental experiences and separable needs. They further assert that organizational sciences should examine the distinct roles and mental states of working nonhuman animals in the same way they study other working entities. However, reaching consensus on what constitutes a “worker” worthy of scientific research is exceedingly difficult. We propose mind perception, the perceived agency and conscious experience of an entity, as an implicitly assumed criterion when determining the worker status of an entity (e.g., nonhuman animals). We highlight mind perception as a framework for understanding differing opinions on whether nonhuman animals can qualify as workers. Further, we suggest that mind perception is a necessary but not sufficient boundary condition for the existing worker criteria and, when combined with other existing worker criteria, provides a more comprehensive framework for understanding when and for whom nonhuman animals may be perceived as workers. We conclude by discussing the implications of our framework for reconciling deeply held differences over how much mindedness an entity has and for modifying existing scientific frameworks to accommodate highly minded entities.]]></content:encoded>
 </item>
 <item>
 <title>Examining the Impact of Daily AI-Supported Work on Employee Outcomes: A Challenge-Hindrance Approach</title>
@@ -161,19 +171,19 @@
 <content:encoded><![CDATA[This commentary builds on Schertler et al.’s (2026) study of inclusion in remote work settings by developing a leader-employee training framework aimed at improving inclusivity in remote contexts. It proposes that leaders receive training that develops capabilities for creating and signaling inclusive virtual environments, while employees receive training that develops the complementary capabilities to interpret, respond to, and reinforce inclusionary cues. The commentary further outlines how training can target belongingness and authenticity at both the leader- and employee-level. Importantly, it positions the leader-employee training framework within an organizational training system that incorporates a training needs assessment, sound instructional design principles, assessments of learning and transfer, and evaluations of whether training actually leads to improvements in remote work inclusivity over time. Guidance is also offered for remedying issues with training transfer.]]></content:encoded>
 </item>
 <item>
-<title>Retraction</title>
-<link>https://doi.org/10.1177/10596011261465651</link>
-<guid isPermaLink="false">10.1177/10596011261465651</guid>
-<pubDate>Tue, 14 Jul 2026 00:00:00 +0000</pubDate>
-<dc:identifier>doi:10.1177/10596011261465651</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Publisher’s Note</title>
 <link>https://doi.org/10.1177/10596011261467710</link>
 <guid isPermaLink="false">10.1177/10596011261467710</guid>
 <pubDate>Tue, 14 Jul 2026 00:00:00 +0000</pubDate>
 <dc:identifier>doi:10.1177/10596011261467710</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Retraction</title>
+<link>https://doi.org/10.1177/10596011261465651</link>
+<guid isPermaLink="false">10.1177/10596011261465651</guid>
+<pubDate>Tue, 14 Jul 2026 00:00:00 +0000</pubDate>
+<dc:identifier>doi:10.1177/10596011261465651</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -212,16 +222,6 @@
 <dc:creator><![CDATA[Mohammad Sadegh Khorshidi; José M. Merigó; Claudio Muller; Chandra Shekhar Pathki; William L. Gardner; Yannick Griep]]></dc:creator>
 <dc:identifier>doi:10.1177/10596011261433510</dc:identifier>
 <description></description>
-</item>
-<item>
-<title>Does Authentic Leadership Predict Employee Resilience Through Trust? A Daily Diary Investigation into Construction Engineering Project Employees in China</title>
-<link>https://doi.org/10.1177/10596011261428503</link>
-<guid isPermaLink="false">10.1177/10596011261428503</guid>
-<pubDate>Thu, 26 Feb 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Mei Xie; Shujun Wang; Junpeng Chen; Yanhui Mao; Xuemei Gao; Giovanni Antonio Travaglino]]></dc:creator>
-<dc:identifier>doi:10.1177/10596011261428503</dc:identifier>
-<description><![CDATA[Grounded in social exchange theory and conservation of resources theory, this study aims to explore the impact of daily perceived authentic leadership on employee resilience within construction engineering project organizations, with a particular focus on the mediating role of trust in leaders. The study employed a diary method involving 204 employees in southwest China. Data were gathered over three weeks through online questionnaires, yielding a total of 3,060 data points. A multilevel time-series cross-lagged path analysis was conducted to test main and mediating effects. Perceptions of authentic leadership on the prior day positively predicted employees’ resilience the following day. Trust in leaders mediated this association, indicating that authentic leadership enhances trust, which in turn bolsters employee resilience. The findings revealed the crucial role of trust in the dynamic between authentic leadership and employee resilience, offering theoretical and practical insights into the impact of leadership on employee outcomes. Future research should explore various organizational contexts and cultural settings to validate and extend these findings, thereby improving the external validity and generalizability of the conclusions. The results suggest that construction engineering project managers should foster authentic leadership and implement trust-building initiatives to strengthen workforce resilience. This study advances the literature by identifying trust as a key mediator in the relationship between authentic leadership and employee resilience. It employs a novel daily diary approach to explore dynamic relationships, highlighting new avenues for research on leadership and resilience within organizational contexts.]]></description>
-<content:encoded><![CDATA[Grounded in social exchange theory and conservation of resources theory, this study aims to explore the impact of daily perceived authentic leadership on employee resilience within construction engineering project organizations, with a particular focus on the mediating role of trust in leaders. The study employed a diary method involving 204 employees in southwest China. Data were gathered over three weeks through online questionnaires, yielding a total of 3,060 data points. A multilevel time-series cross-lagged path analysis was conducted to test main and mediating effects. Perceptions of authentic leadership on the prior day positively predicted employees’ resilience the following day. Trust in leaders mediated this association, indicating that authentic leadership enhances trust, which in turn bolsters employee resilience. The findings revealed the crucial role of trust in the dynamic between authentic leadership and employee resilience, offering theoretical and practical insights into the impact of leadership on employee outcomes. Future research should explore various organizational contexts and cultural settings to validate and extend these findings, thereby improving the external validity and generalizability of the conclusions. The results suggest that construction engineering project managers should foster authentic leadership and implement trust-building initiatives to strengthen workforce resilience. This study advances the literature by identifying trust as a key mediator in the relationship between authentic leadership and employee resilience. It employs a novel daily diary approach to explore dynamic relationships, highlighting new avenues for research on leadership and resilience within organizational contexts.]]></content:encoded>
 </item>
 <item>
 <title>The Double-Edged Sword of Ambidextrous Leadership in Teams: A Social Information Processing Perspective</title>

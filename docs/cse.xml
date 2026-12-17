@@ -9,18 +9,9 @@
 <description>CSE — Elsevier · Latest in: Articles in Press · Subfield: education</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/cse.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 16 Dec 2026 20:59:11 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 05:33:38 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
-<item>
-<title>Mapping fifty years of technology-enhanced science and mathematics education in Computers &amp; Education: Trends and connections with technologies, functions, and theories</title>
-<link>https://doi.org/10.1016/j.compedu.2026.105756</link>
-<guid isPermaLink="false">10.1016/j.compedu.2026.105756</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Min-Hsien Lee; Tzung-Jin Lin; Edwin Chng; Guo-Li Chiou; Aik-Ling Tan; Jyh-Chong Liang; Pin-Chi Huang; Seng Chee Tan; Chin-Chung Tsai]]></dc:creator>
-<dc:identifier>doi:10.1016/j.compedu.2026.105756</dc:identifier>
-<description></description>
-</item>
 <item>
 <title>I hear you: Enhancing middle school mathematics engagement and learning outcomes through teachable agent voice design</title>
 <link>https://doi.org/10.1016/j.compedu.2026.105725</link>
@@ -28,6 +19,15 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Hai Li; Wanli Xing; Chenglu Li; Bailing Lyu]]></dc:creator>
 <dc:identifier>doi:10.1016/j.compedu.2026.105725</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Mapping fifty years of technology-enhanced science and mathematics education in Computers &amp; Education: Trends and connections with technologies, functions, and theories</title>
+<link>https://doi.org/10.1016/j.compedu.2026.105756</link>
+<guid isPermaLink="false">10.1016/j.compedu.2026.105756</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Min-Hsien Lee; Tzung-Jin Lin; Edwin Chng; Guo-Li Chiou; Aik-Ling Tan; Jyh-Chong Liang; Pin-Chi Huang; Seng Chee Tan; Chin-Chung Tsai]]></dc:creator>
+<dc:identifier>doi:10.1016/j.compedu.2026.105756</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -49,21 +49,21 @@
 <description></description>
 </item>
 <item>
-<title>Technology-enhanced second language learning in Computers &amp; Education: A 50-year review of outcomes, technical affordances, theoretical frameworks, and their connections</title>
-<link>https://doi.org/10.1016/j.compedu.2026.105762</link>
-<guid isPermaLink="false">10.1016/j.compedu.2026.105762</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Ruofei Zhang; Di Zou; Sangmin-Michelle Lee]]></dc:creator>
-<dc:identifier>doi:10.1016/j.compedu.2026.105762</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Online learner engagement and academic support in the age of generative AI</title>
 <link>https://doi.org/10.1016/j.compedu.2026.105763</link>
 <guid isPermaLink="false">10.1016/j.compedu.2026.105763</guid>
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Jered Borup; Charles R. Graham; Leanna Archambault; Lauren Woo; Michael K. Barbour; Joan Kang Shin; Anya S. Evmenova]]></dc:creator>
 <dc:identifier>doi:10.1016/j.compedu.2026.105763</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Technology-enhanced second language learning in Computers &amp; Education: A 50-year review of outcomes, technical affordances, theoretical frameworks, and their connections</title>
+<link>https://doi.org/10.1016/j.compedu.2026.105762</link>
+<guid isPermaLink="false">10.1016/j.compedu.2026.105762</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Ruofei Zhang; Di Zou; Sangmin-Michelle Lee]]></dc:creator>
+<dc:identifier>doi:10.1016/j.compedu.2026.105762</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -139,21 +139,21 @@
 <description></description>
 </item>
 <item>
-<title>From computer-supported collaborative learning to human–AI collaboration: CSCL research in fifty years of Computers &amp; Education</title>
-<link>https://doi.org/10.1016/j.compedu.2026.105753</link>
-<guid isPermaLink="false">10.1016/j.compedu.2026.105753</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Ramazan Yilmaz; Fatma Gizem Karaoglan Yilmaz]]></dc:creator>
-<dc:identifier>doi:10.1016/j.compedu.2026.105753</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Measuring task-level behavioral learning engagement during text revision</title>
 <link>https://doi.org/10.1016/j.compedu.2026.105656</link>
 <guid isPermaLink="false">10.1016/j.compedu.2026.105656</guid>
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Ronja Schiller; Johanna Fleckenstein; Ute Mertens; Jennifer Meyer]]></dc:creator>
 <dc:identifier>doi:10.1016/j.compedu.2026.105656</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>From computer-supported collaborative learning to human–AI collaboration: CSCL research in fifty years of Computers &amp; Education</title>
+<link>https://doi.org/10.1016/j.compedu.2026.105753</link>
+<guid isPermaLink="false">10.1016/j.compedu.2026.105753</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Ramazan Yilmaz; Fatma Gizem Karaoglan Yilmaz]]></dc:creator>
+<dc:identifier>doi:10.1016/j.compedu.2026.105753</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -184,15 +184,6 @@
 <description></description>
 </item>
 <item>
-<title>Fostering career awareness and self-directed learning through an AI-Induced Disruptive Learning Environment</title>
-<link>https://doi.org/10.1016/j.compedu.2026.105688</link>
-<guid isPermaLink="false">10.1016/j.compedu.2026.105688</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Min Jou; Yungwei Hao]]></dc:creator>
-<dc:identifier>doi:10.1016/j.compedu.2026.105688</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>How national contexts moderate socioeconomic inequality in adolescents’ educational and recreational digital technology use: A cross-country comparative study</title>
 <link>https://doi.org/10.1016/j.compedu.2026.105819</link>
 <guid isPermaLink="false">10.1016/j.compedu.2026.105819</guid>
@@ -202,21 +193,21 @@
 <description></description>
 </item>
 <item>
-<title>Large language models approach human expert performance in coding self-regulated learning strategies</title>
-<link>https://doi.org/10.1016/j.compedu.2026.105822</link>
-<guid isPermaLink="false">10.1016/j.compedu.2026.105822</guid>
-<pubDate>Thu, 01 Apr 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Matúš Brziak; Kamila Urban; Veronika Hein; Marek Urban]]></dc:creator>
-<dc:identifier>doi:10.1016/j.compedu.2026.105822</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Preservice elementary teachers’ AI teaching efficacy following a computational thinking module incorporating AI education</title>
 <link>https://doi.org/10.1016/j.compedu.2026.105821</link>
 <guid isPermaLink="false">10.1016/j.compedu.2026.105821</guid>
 <pubDate>Thu, 01 Apr 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Erdogan Kaya; Dai Gu; Ezgi Yesilyurt; Eter Mjavanadze; Hasan Deniz]]></dc:creator>
 <dc:identifier>doi:10.1016/j.compedu.2026.105821</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Large language models approach human expert performance in coding self-regulated learning strategies</title>
+<link>https://doi.org/10.1016/j.compedu.2026.105822</link>
+<guid isPermaLink="false">10.1016/j.compedu.2026.105822</guid>
+<pubDate>Thu, 01 Apr 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Matúš Brziak; Kamila Urban; Veronika Hein; Marek Urban]]></dc:creator>
+<dc:identifier>doi:10.1016/j.compedu.2026.105822</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -265,12 +256,12 @@
 <description></description>
 </item>
 <item>
-<title>Comparing three instructional arrangements for immersive and desktop science learning: A multischool cluster-randomized trial of conceptual understanding and delayed transfer</title>
-<link>https://doi.org/10.1016/j.compedu.2026.105805</link>
-<guid isPermaLink="false">10.1016/j.compedu.2026.105805</guid>
-<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Hüseyin Ateş]]></dc:creator>
-<dc:identifier>doi:10.1016/j.compedu.2026.105805</dc:identifier>
+<title>The Intelligent SQD-model: Strategies for the development of teachers’ AI competencies</title>
+<link>https://doi.org/10.1016/j.compedu.2026.105820</link>
+<guid isPermaLink="false">10.1016/j.compedu.2026.105820</guid>
+<pubDate>Thu, 01 Apr 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Tian Zhou; Jo Tondeur; Thibaut Cromphaut]]></dc:creator>
+<dc:identifier>doi:10.1016/j.compedu.2026.105820</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -280,6 +271,15 @@
 <pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Miao Yue; Morris Siu-Yung Jong; Wenjiao Wang]]></dc:creator>
 <dc:identifier>doi:10.1016/j.compedu.2026.105792</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Comparing three instructional arrangements for immersive and desktop science learning: A multischool cluster-randomized trial of conceptual understanding and delayed transfer</title>
+<link>https://doi.org/10.1016/j.compedu.2026.105805</link>
+<guid isPermaLink="false">10.1016/j.compedu.2026.105805</guid>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Hüseyin Ateş]]></dc:creator>
+<dc:identifier>doi:10.1016/j.compedu.2026.105805</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -445,21 +445,21 @@
 <description></description>
 </item>
 <item>
-<title>Social knowledge construction across metaverse and chat collaboration: An epistemic network analysis of sequential hybrid learning</title>
-<link>https://doi.org/10.1016/j.compedu.2026.105750</link>
-<guid isPermaLink="false">10.1016/j.compedu.2026.105750</guid>
-<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Shu Ching Yang; Suwandi]]></dc:creator>
-<dc:identifier>doi:10.1016/j.compedu.2026.105750</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Engagement with GenAI-Assisted L2 writing: Conceptualization, measurement, and associations with personality traits</title>
 <link>https://doi.org/10.1016/j.compedu.2026.105751</link>
 <guid isPermaLink="false">10.1016/j.compedu.2026.105751</guid>
 <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Chengchen Li; Ye Han; Enhao Feng]]></dc:creator>
 <dc:identifier>doi:10.1016/j.compedu.2026.105751</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Social knowledge construction across metaverse and chat collaboration: An epistemic network analysis of sequential hybrid learning</title>
+<link>https://doi.org/10.1016/j.compedu.2026.105750</link>
+<guid isPermaLink="false">10.1016/j.compedu.2026.105750</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Shu Ching Yang; Suwandi]]></dc:creator>
+<dc:identifier>doi:10.1016/j.compedu.2026.105750</dc:identifier>
 <description></description>
 </item>
 <item>
