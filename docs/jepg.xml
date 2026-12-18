@@ -9,7 +9,7 @@
 <description>JEPG — APA · Latest in: OnlineFirst · Subfield: psychology</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/jepg.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 18 Dec 2026 04:58:57 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 12:28:48 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -130,21 +130,21 @@
 <description></description>
 </item>
 <item>
-<title>Systematic modulation of sensorimotor learning by domain-specific working memory.</title>
-<link>https://doi.org/10.1037/xge0002019</link>
-<guid isPermaLink="false">10.1037/xge0002019</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Sean R. O'Bryan; Joshua J. Liddy; Joo-Hyun Song]]></dc:creator>
-<dc:identifier>doi:10.1037/xge0002019</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Motivational moderation of stimulus–response binding and retrieval.</title>
 <link>https://doi.org/10.1037/xge0002014</link>
 <guid isPermaLink="false">10.1037/xge0002014</guid>
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Andreas B. Eder; Anand Krishna; Carina G. Giesen]]></dc:creator>
 <dc:identifier>doi:10.1037/xge0002014</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Systematic modulation of sensorimotor learning by domain-specific working memory.</title>
+<link>https://doi.org/10.1037/xge0002019</link>
+<guid isPermaLink="false">10.1037/xge0002019</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Sean R. O'Bryan; Joshua J. Liddy; Joo-Hyun Song]]></dc:creator>
+<dc:identifier>doi:10.1037/xge0002019</dc:identifier>
 <description></description>
 </item>
 <item>

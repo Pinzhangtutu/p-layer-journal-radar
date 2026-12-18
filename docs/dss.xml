@@ -9,18 +9,9 @@
 <description>DSS — Elsevier · Latest in: Articles in Press · Subfield: is</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/dss.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 18 Dec 2026 04:58:57 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 12:28:48 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
-<item>
-<title>Distinguishing good from bad in federated learning: A novel data fraud detection method using prototype learning and variational autoencoder</title>
-<link>https://doi.org/10.1016/j.dss.2026.114703</link>
-<guid isPermaLink="false">10.1016/j.dss.2026.114703</guid>
-<pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Zongxiang Zhang; Chenghong Zhang; Gang Chen; Shuaiyong Xiao; Lihua Huang]]></dc:creator>
-<dc:identifier>doi:10.1016/j.dss.2026.114703</dc:identifier>
-<description></description>
-</item>
 <item>
 <title>When predict-and-prescribe with deep learning becomes fragile: Evidence from spot-and-futures procurement</title>
 <link>https://doi.org/10.1016/j.dss.2026.114817</link>
@@ -127,6 +118,15 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Wen-Lung Shiau; Chia-Hsing Shih; Israr Qureshi; Ye Yuan; Ching-I Teng]]></dc:creator>
 <dc:identifier>doi:10.1016/j.dss.2026.114764</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Influencers as human decision cues: Explaining social shopping continuance through expectation confirmation and social influence</title>
+<link>https://doi.org/10.1016/j.dss.2026.114820</link>
+<guid isPermaLink="false">10.1016/j.dss.2026.114820</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Annie Pei-I Yu; Yu-Li Hung; Shin-Yuan Hung; Lan-Hsin Chung]]></dc:creator>
+<dc:identifier>doi:10.1016/j.dss.2026.114820</dc:identifier>
 <description></description>
 </item>
 <item>

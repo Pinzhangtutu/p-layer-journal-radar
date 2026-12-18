@@ -9,7 +9,7 @@
 <description>JR — Elsevier · Latest in: Articles in Press · Subfield: marketing</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/jr.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 18 Dec 2026 04:58:57 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 12:28:48 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -234,6 +234,15 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Marleen Hermans; Els Breugelmans; Felix Lehmkuhle; Manfred Krafft; Mirja Kroschke; Murali Mantrala]]></dc:creator>
 <dc:identifier>doi:10.1016/j.jretai.2026.03.005</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>The hidden cost of newsletters: unsubscription effects on sales</title>
+<link>https://doi.org/10.1016/j.jretai.2026.12.002</link>
+<guid isPermaLink="false">10.1016/j.jretai.2026.12.002</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Edlira Shehu; Gülen Sarial-Abi; Aulona Ulqinaku]]></dc:creator>
+<dc:identifier>doi:10.1016/j.jretai.2026.12.002</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -619,14 +628,6 @@
 <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Hua Fang; Khloé Qi Kang; Jennifer A. Yule; Ben Marder; Rob Angell]]></dc:creator>
 <dc:identifier>doi:10.1016/j.jretai.2025.04.010</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>FM ii: Copyright/ ID Statement</title>
-<link>https://doi.org/10.1016/s0022-4359(26)00056-4</link>
-<guid isPermaLink="false">10.1016/s0022-4359(26)00056-4</guid>
-<pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
-<dc:identifier>doi:10.1016/s0022-4359(26)00056-4</dc:identifier>
 <description></description>
 </item>
 </channel>
