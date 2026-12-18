@@ -9,18 +9,9 @@
 <description>Cognition — Elsevier · Latest in: Articles in Press · Subfield: psychology</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/cognition.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 18 Dec 2026 12:28:48 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 21:51:09 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
-<item>
-<title>Toddlers use “if”, rather than “when”, to talk about mere possibilities</title>
-<link>https://doi.org/10.1016/j.cognition.2026.106775</link>
-<guid isPermaLink="false">10.1016/j.cognition.2026.106775</guid>
-<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Yanwan Zhu; Roman Feiman]]></dc:creator>
-<dc:identifier>doi:10.1016/j.cognition.2026.106775</dc:identifier>
-<description></description>
-</item>
 <item>
 <title>Does inference feel like perception? Metacognitive evaluation in event completion</title>
 <link>https://doi.org/10.1016/j.cognition.2026.106793</link>
@@ -28,6 +19,15 @@
 <pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Simge Hamaloğlu; Markus Huff; Frank Papenmeier; Nadia Said]]></dc:creator>
 <dc:identifier>doi:10.1016/j.cognition.2026.106793</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Toddlers use “if”, rather than “when”, to talk about mere possibilities</title>
+<link>https://doi.org/10.1016/j.cognition.2026.106775</link>
+<guid isPermaLink="false">10.1016/j.cognition.2026.106775</guid>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Yanwan Zhu; Roman Feiman]]></dc:creator>
+<dc:identifier>doi:10.1016/j.cognition.2026.106775</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -64,6 +64,15 @@
 <pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Qianqian Wan; Nathalie Moriarty; Shea E. Duarte; Simona Ghetti; Joy J. Geng]]></dc:creator>
 <dc:identifier>doi:10.1016/j.cognition.2026.106808</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Auditory language control in bilingual speech comprehension: Evidence from switching in language-cued selective listening</title>
+<link>https://doi.org/10.1016/j.cognition.2026.106810</link>
+<guid isPermaLink="false">10.1016/j.cognition.2026.106810</guid>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Luigi Falanga; Andrea M. Philipp; Denise N. Stephan; Iring Koch]]></dc:creator>
+<dc:identifier>doi:10.1016/j.cognition.2026.106810</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -121,6 +130,15 @@
 <description></description>
 </item>
 <item>
+<title>Working- and long-term memory target templates converge to produce coactive guidance of attention during visual search</title>
+<link>https://doi.org/10.1016/j.cognition.2026.106747</link>
+<guid isPermaLink="false">10.1016/j.cognition.2026.106747</guid>
+<pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Brett Bahle; Zexuan Niu; Jeremy Strueder; Andrew Hollingworth]]></dc:creator>
+<dc:identifier>doi:10.1016/j.cognition.2026.106747</dc:identifier>
+<description></description>
+</item>
+<item>
 <title>Unpacking the dynamics of cross-situational word learning strategies through trial-by-trial analysis: effects of word frequency distribution and learning context</title>
 <link>https://doi.org/10.1016/j.cognition.2026.106754</link>
 <guid isPermaLink="false">10.1016/j.cognition.2026.106754</guid>
@@ -145,15 +163,6 @@
 <pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Nathan K. Mathews; Senne Braem; Eliana Vassena; A. Ross Otto]]></dc:creator>
 <dc:identifier>doi:10.1016/j.cognition.2026.106783</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Working- and long-term memory target templates converge to produce coactive guidance of attention during visual search</title>
-<link>https://doi.org/10.1016/j.cognition.2026.106747</link>
-<guid isPermaLink="false">10.1016/j.cognition.2026.106747</guid>
-<pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Brett Bahle; Zexuan Niu; Jeremy Strueder; Andrew Hollingworth]]></dc:creator>
-<dc:identifier>doi:10.1016/j.cognition.2026.106747</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -283,6 +292,15 @@
 <description></description>
 </item>
 <item>
+<title>Testing a secondary motor integration account of confidence computation</title>
+<link>https://doi.org/10.1016/j.cognition.2026.106779</link>
+<guid isPermaLink="false">10.1016/j.cognition.2026.106779</guid>
+<pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Axel Garnier-Allain; Vincent de Gardelle; Thibault Gajdos Preuss; Mathieu Servant]]></dc:creator>
+<dc:identifier>doi:10.1016/j.cognition.2026.106779</dc:identifier>
+<description></description>
+</item>
+<item>
 <title>Repetition increases belief in implausible statements more than for plausible statements</title>
 <link>https://doi.org/10.1016/j.cognition.2026.106780</link>
 <guid isPermaLink="false">10.1016/j.cognition.2026.106780</guid>
@@ -298,15 +316,6 @@
 <pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Kai Ishida; Hiroshi Nittono]]></dc:creator>
 <dc:identifier>doi:10.1016/j.cognition.2026.106786</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Testing a secondary motor integration account of confidence computation</title>
-<link>https://doi.org/10.1016/j.cognition.2026.106779</link>
-<guid isPermaLink="false">10.1016/j.cognition.2026.106779</guid>
-<pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Axel Garnier-Allain; Vincent de Gardelle; Thibault Gajdos Preuss; Mathieu Servant]]></dc:creator>
-<dc:identifier>doi:10.1016/j.cognition.2026.106779</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -382,12 +391,12 @@
 <description></description>
 </item>
 <item>
-<title>Metarepresentation and the puzzle of desire-attribution</title>
-<link>https://doi.org/10.1016/j.cognition.2026.106781</link>
-<guid isPermaLink="false">10.1016/j.cognition.2026.106781</guid>
+<title>Cognition outstanding reviewer awards - 2026</title>
+<link>https://doi.org/10.1016/j.cognition.2026.106799</link>
+<guid isPermaLink="false">10.1016/j.cognition.2026.106799</guid>
 <pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Evan Westra; Gavin Robert Foster]]></dc:creator>
-<dc:identifier>doi:10.1016/j.cognition.2026.106781</dc:identifier>
+<dc:creator><![CDATA[Ian Dobbins; Ori Friedman; Katrien Segaert; Johan Wagemans]]></dc:creator>
+<dc:identifier>doi:10.1016/j.cognition.2026.106799</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -400,21 +409,21 @@
 <description></description>
 </item>
 <item>
+<title>Metarepresentation and the puzzle of desire-attribution</title>
+<link>https://doi.org/10.1016/j.cognition.2026.106781</link>
+<guid isPermaLink="false">10.1016/j.cognition.2026.106781</guid>
+<pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Evan Westra; Gavin Robert Foster]]></dc:creator>
+<dc:identifier>doi:10.1016/j.cognition.2026.106781</dc:identifier>
+<description></description>
+</item>
+<item>
 <title>When looking away means looking inward: contextual interpretation of gaze aversions determines their attentional value</title>
 <link>https://doi.org/10.1016/j.cognition.2026.106771</link>
 <guid isPermaLink="false">10.1016/j.cognition.2026.106771</guid>
 <pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Amit Zehngut; Shlomit Yuval-Greenberg]]></dc:creator>
 <dc:identifier>doi:10.1016/j.cognition.2026.106771</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Cognition outstanding reviewer awards - 2026</title>
-<link>https://doi.org/10.1016/j.cognition.2026.106799</link>
-<guid isPermaLink="false">10.1016/j.cognition.2026.106799</guid>
-<pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Ian Dobbins; Ori Friedman; Katrien Segaert; Johan Wagemans]]></dc:creator>
-<dc:identifier>doi:10.1016/j.cognition.2026.106799</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -535,21 +544,21 @@
 <description></description>
 </item>
 <item>
-<title>The cost of “what might have been”: false memories for counterfactual actions</title>
-<link>https://doi.org/10.1016/j.cognition.2026.106701</link>
-<guid isPermaLink="false">10.1016/j.cognition.2026.106701</guid>
-<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Silvia Seghezzi; Maia Juliet Armstrong; Patrick Haggard]]></dc:creator>
-<dc:identifier>doi:10.1016/j.cognition.2026.106701</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>The objecthood of visual working memory representations influences their interaction with attention</title>
 <link>https://doi.org/10.1016/j.cognition.2026.106727</link>
 <guid isPermaLink="false">10.1016/j.cognition.2026.106727</guid>
 <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Litian Chen; Jiewei Zheng; Mengjiao Xu; Ping Zhu; Yingtao Fu; Mowei Shen; Hui Chen]]></dc:creator>
 <dc:identifier>doi:10.1016/j.cognition.2026.106727</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>The cost of “what might have been”: false memories for counterfactual actions</title>
+<link>https://doi.org/10.1016/j.cognition.2026.106701</link>
+<guid isPermaLink="false">10.1016/j.cognition.2026.106701</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Silvia Seghezzi; Maia Juliet Armstrong; Patrick Haggard]]></dc:creator>
+<dc:identifier>doi:10.1016/j.cognition.2026.106701</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -595,15 +604,6 @@
 <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Xiangqi Luo; Minhong Zhu; Zhenjiang Cui; J.S.H. Taylor; Huafeng Tang; Zhiyun Dai; Xuliang Zhang; Yuxin Liu; Dorothy Z. Gao; Serena Yu-Xi Shi; Zaizhu Han]]></dc:creator>
 <dc:identifier>doi:10.1016/j.cognition.2026.106695</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Joint processing of arrow direction and number magnitude strengthens Spatial-Numerical Associations: evidence from a modified flanker task</title>
-<link>https://doi.org/10.1016/j.cognition.2026.106719</link>
-<guid isPermaLink="false">10.1016/j.cognition.2026.106719</guid>
-<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Valter Prpic; Stefano Pileggi; Federico D'Atri; Mauro Murgia; Carlo Fantoni; Dražen Domijan]]></dc:creator>
-<dc:identifier>doi:10.1016/j.cognition.2026.106719</dc:identifier>
 <description></description>
 </item>
 </channel>

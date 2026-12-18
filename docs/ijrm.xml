@@ -9,7 +9,7 @@
 <description>IJRM — Elsevier / EMAC · Latest in: Articles in Press · Subfield: marketing</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/ijrm.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 18 Dec 2026 12:28:48 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 21:51:09 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -103,21 +103,21 @@
 <description></description>
 </item>
 <item>
-<title>Forward-looking disclosure of customer metrics in IPO prospectuses: stock market reactions and long-term profitability</title>
-<link>https://doi.org/10.1016/j.ijresmar.2025.10.007</link>
-<guid isPermaLink="false">10.1016/j.ijresmar.2025.10.007</guid>
-<pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Simeng Han; Emanuel Bayer; Bernd Skiera; Agnish Ghatak]]></dc:creator>
-<dc:identifier>doi:10.1016/j.ijresmar.2025.10.007</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Unveiling consumer preferences: a theory-based multimodal deep learning architecture for explainable recommendation</title>
 <link>https://doi.org/10.1016/j.ijresmar.2026.01.007</link>
 <guid isPermaLink="false">10.1016/j.ijresmar.2026.01.007</guid>
 <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Xinyu Liu; Yang Qian; Yezheng Liu; Jennifer Shang; Yuanchun Jiang; Yidong Chai]]></dc:creator>
 <dc:identifier>doi:10.1016/j.ijresmar.2026.01.007</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Forward-looking disclosure of customer metrics in IPO prospectuses: stock market reactions and long-term profitability</title>
+<link>https://doi.org/10.1016/j.ijresmar.2025.10.007</link>
+<guid isPermaLink="false">10.1016/j.ijresmar.2025.10.007</guid>
+<pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Simeng Han; Emanuel Bayer; Bernd Skiera; Agnish Ghatak]]></dc:creator>
+<dc:identifier>doi:10.1016/j.ijresmar.2025.10.007</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -139,15 +139,6 @@
 <description></description>
 </item>
 <item>
-<title>Is the Pareto a principle? A longitudinal exploration of inequality in category-level consumer spending</title>
-<link>https://doi.org/10.1016/j.ijresmar.2026.09.003</link>
-<guid isPermaLink="false">10.1016/j.ijresmar.2026.09.003</guid>
-<pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Barak Libai; Michael Haenlein; Sarah Gelper]]></dc:creator>
-<dc:identifier>doi:10.1016/j.ijresmar.2026.09.003</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>The impact of ambient air quality on consumer demand in the multi-channel setting: a movie industry case</title>
 <link>https://doi.org/10.1016/j.ijresmar.2025.09.003</link>
 <guid isPermaLink="false">10.1016/j.ijresmar.2025.09.003</guid>
@@ -163,6 +154,15 @@
 <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Radek Karpienko; Vijay Ganesh Hariharan; Thomas Reutterer; Nuno Camacho; Stefan Stremersch]]></dc:creator>
 <dc:identifier>doi:10.1016/j.ijresmar.2026.09.004</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Is the Pareto a principle? A longitudinal exploration of inequality in category-level consumer spending</title>
+<link>https://doi.org/10.1016/j.ijresmar.2026.09.003</link>
+<guid isPermaLink="false">10.1016/j.ijresmar.2026.09.003</guid>
+<pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Barak Libai; Michael Haenlein; Sarah Gelper]]></dc:creator>
+<dc:identifier>doi:10.1016/j.ijresmar.2026.09.003</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -247,21 +247,21 @@
 <description></description>
 </item>
 <item>
-<title>The brand-equity implications of selling through hard discounters</title>
-<link>https://doi.org/10.1016/j.ijresmar.2026.01.005</link>
-<guid isPermaLink="false">10.1016/j.ijresmar.2026.01.005</guid>
-<pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Joep van der Plas; Inge Geyskens; Marnik G. Dekimpe]]></dc:creator>
-<dc:identifier>doi:10.1016/j.ijresmar.2026.01.005</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Donor migration to contractual relationships and the impact on charity income</title>
 <link>https://doi.org/10.1016/j.ijresmar.2025.12.004</link>
 <guid isPermaLink="false">10.1016/j.ijresmar.2025.12.004</guid>
 <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Nhat Quang Le; Bram Foubert; Kathleen Cleeren; Barbara Briers]]></dc:creator>
 <dc:identifier>doi:10.1016/j.ijresmar.2025.12.004</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>The brand-equity implications of selling through hard discounters</title>
+<link>https://doi.org/10.1016/j.ijresmar.2026.01.005</link>
+<guid isPermaLink="false">10.1016/j.ijresmar.2026.01.005</guid>
+<pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Joep van der Plas; Inge Geyskens; Marnik G. Dekimpe]]></dc:creator>
+<dc:identifier>doi:10.1016/j.ijresmar.2026.01.005</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -373,21 +373,21 @@
 <description></description>
 </item>
 <item>
-<title>AI appreciation effect: how contagious diseases influence medical AI adoption</title>
-<link>https://doi.org/10.1016/j.ijresmar.2026.03.001</link>
-<guid isPermaLink="false">10.1016/j.ijresmar.2026.03.001</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Ying Hu; Ying Ding]]></dc:creator>
-<dc:identifier>doi:10.1016/j.ijresmar.2026.03.001</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>The “sponsored content residue” in influencer marketing</title>
 <link>https://doi.org/10.1016/j.ijresmar.2026.02.001</link>
 <guid isPermaLink="false">10.1016/j.ijresmar.2026.02.001</guid>
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Han Zhang; Jichang Zhao]]></dc:creator>
 <dc:identifier>doi:10.1016/j.ijresmar.2026.02.001</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>AI appreciation effect: how contagious diseases influence medical AI adoption</title>
+<link>https://doi.org/10.1016/j.ijresmar.2026.03.001</link>
+<guid isPermaLink="false">10.1016/j.ijresmar.2026.03.001</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Ying Hu; Ying Ding]]></dc:creator>
+<dc:identifier>doi:10.1016/j.ijresmar.2026.03.001</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -454,21 +454,21 @@
 <description></description>
 </item>
 <item>
-<title>A consumption dimension-based approach to product perceived newness: concept, measurement, and validation</title>
-<link>https://doi.org/10.1016/j.ijresmar.2026.02.002</link>
-<guid isPermaLink="false">10.1016/j.ijresmar.2026.02.002</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Claire-Lise Ackermann; Blandine Hetet; Imène Belboula]]></dc:creator>
-<dc:identifier>doi:10.1016/j.ijresmar.2026.02.002</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Spatial captivity: When consumers dislike or like feeling constrained by material surroundings in service settings</title>
 <link>https://doi.org/10.1016/j.ijresmar.2026.03.005</link>
 <guid isPermaLink="false">10.1016/j.ijresmar.2026.03.005</guid>
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Martin P. Fritze; André Marchand; Thorsten Hennig-Thurau; Stéphanie Feiereisen; Vince Mitchell]]></dc:creator>
 <dc:identifier>doi:10.1016/j.ijresmar.2026.03.005</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>A consumption dimension-based approach to product perceived newness: concept, measurement, and validation</title>
+<link>https://doi.org/10.1016/j.ijresmar.2026.02.002</link>
+<guid isPermaLink="false">10.1016/j.ijresmar.2026.02.002</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Claire-Lise Ackermann; Blandine Hetet; Imène Belboula]]></dc:creator>
+<dc:identifier>doi:10.1016/j.ijresmar.2026.02.002</dc:identifier>
 <description></description>
 </item>
 <item>

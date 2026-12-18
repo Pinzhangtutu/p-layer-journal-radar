@@ -9,7 +9,7 @@
 <description>IM — Elsevier · Latest in: Articles in Press · Subfield: is</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/im.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 18 Dec 2026 12:28:48 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 21:51:09 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -127,6 +127,15 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Yang Liu; Junming Zeng; Shan Liu; Lu Han]]></dc:creator>
 <dc:identifier>doi:10.1016/j.im.2026.104418</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>How identity construction shapes users’ compliance intention with medical chatbots: The role of schema consistency</title>
+<link>https://doi.org/10.1016/j.im.2026.104488</link>
+<guid isPermaLink="false">10.1016/j.im.2026.104488</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Kaichao Wang; Shanshan Guo; Jiang hui; Suli Wang]]></dc:creator>
+<dc:identifier>doi:10.1016/j.im.2026.104488</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -289,15 +298,6 @@
 <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Eunjung Lee; Yang Wang; Huimin Zhao]]></dc:creator>
 <dc:identifier>doi:10.1016/j.im.2026.104409</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Beyond speculation: Explaining the intention to use cryptocurrency</title>
-<link>https://doi.org/10.1016/j.im.2026.104410</link>
-<guid isPermaLink="false">10.1016/j.im.2026.104410</guid>
-<pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Pouyan Esmaeilzadeh; Karlene Cousins; Hemang Subramanian; Arun Rai]]></dc:creator>
-<dc:identifier>doi:10.1016/j.im.2026.104410</dc:identifier>
 <description></description>
 </item>
 <item>
