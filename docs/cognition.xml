@@ -9,7 +9,7 @@
 <description>Cognition — Elsevier · Latest in: Articles in Press · Subfield: psychology</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/cognition.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 19 Dec 2026 04:50:38 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 11:51:58 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -130,15 +130,6 @@
 <description></description>
 </item>
 <item>
-<title>Working- and long-term memory target templates converge to produce coactive guidance of attention during visual search</title>
-<link>https://doi.org/10.1016/j.cognition.2026.106747</link>
-<guid isPermaLink="false">10.1016/j.cognition.2026.106747</guid>
-<pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Brett Bahle; Zexuan Niu; Jeremy Strueder; Andrew Hollingworth]]></dc:creator>
-<dc:identifier>doi:10.1016/j.cognition.2026.106747</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Unpacking the dynamics of cross-situational word learning strategies through trial-by-trial analysis: effects of word frequency distribution and learning context</title>
 <link>https://doi.org/10.1016/j.cognition.2026.106754</link>
 <guid isPermaLink="false">10.1016/j.cognition.2026.106754</guid>
@@ -163,6 +154,15 @@
 <pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Nathan K. Mathews; Senne Braem; Eliana Vassena; A. Ross Otto]]></dc:creator>
 <dc:identifier>doi:10.1016/j.cognition.2026.106783</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Working- and long-term memory target templates converge to produce coactive guidance of attention during visual search</title>
+<link>https://doi.org/10.1016/j.cognition.2026.106747</link>
+<guid isPermaLink="false">10.1016/j.cognition.2026.106747</guid>
+<pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Brett Bahle; Zexuan Niu; Jeremy Strueder; Andrew Hollingworth]]></dc:creator>
+<dc:identifier>doi:10.1016/j.cognition.2026.106747</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -292,6 +292,15 @@
 <description></description>
 </item>
 <item>
+<title>Testing a secondary motor integration account of confidence computation</title>
+<link>https://doi.org/10.1016/j.cognition.2026.106779</link>
+<guid isPermaLink="false">10.1016/j.cognition.2026.106779</guid>
+<pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Axel Garnier-Allain; Vincent de Gardelle; Thibault Gajdos Preuss; Mathieu Servant]]></dc:creator>
+<dc:identifier>doi:10.1016/j.cognition.2026.106779</dc:identifier>
+<description></description>
+</item>
+<item>
 <title>Repetition increases belief in implausible statements more than for plausible statements</title>
 <link>https://doi.org/10.1016/j.cognition.2026.106780</link>
 <guid isPermaLink="false">10.1016/j.cognition.2026.106780</guid>
@@ -307,15 +316,6 @@
 <pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Kai Ishida; Hiroshi Nittono]]></dc:creator>
 <dc:identifier>doi:10.1016/j.cognition.2026.106786</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Testing a secondary motor integration account of confidence computation</title>
-<link>https://doi.org/10.1016/j.cognition.2026.106779</link>
-<guid isPermaLink="false">10.1016/j.cognition.2026.106779</guid>
-<pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Axel Garnier-Allain; Vincent de Gardelle; Thibault Gajdos Preuss; Mathieu Servant]]></dc:creator>
-<dc:identifier>doi:10.1016/j.cognition.2026.106779</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -391,12 +391,12 @@
 <description></description>
 </item>
 <item>
-<title>Cognition outstanding reviewer awards - 2026</title>
-<link>https://doi.org/10.1016/j.cognition.2026.106799</link>
-<guid isPermaLink="false">10.1016/j.cognition.2026.106799</guid>
+<title>Metarepresentation and the puzzle of desire-attribution</title>
+<link>https://doi.org/10.1016/j.cognition.2026.106781</link>
+<guid isPermaLink="false">10.1016/j.cognition.2026.106781</guid>
 <pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Ian Dobbins; Ori Friedman; Katrien Segaert; Johan Wagemans]]></dc:creator>
-<dc:identifier>doi:10.1016/j.cognition.2026.106799</dc:identifier>
+<dc:creator><![CDATA[Evan Westra; Gavin Robert Foster]]></dc:creator>
+<dc:identifier>doi:10.1016/j.cognition.2026.106781</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -409,21 +409,21 @@
 <description></description>
 </item>
 <item>
-<title>Metarepresentation and the puzzle of desire-attribution</title>
-<link>https://doi.org/10.1016/j.cognition.2026.106781</link>
-<guid isPermaLink="false">10.1016/j.cognition.2026.106781</guid>
-<pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Evan Westra; Gavin Robert Foster]]></dc:creator>
-<dc:identifier>doi:10.1016/j.cognition.2026.106781</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>When looking away means looking inward: contextual interpretation of gaze aversions determines their attentional value</title>
 <link>https://doi.org/10.1016/j.cognition.2026.106771</link>
 <guid isPermaLink="false">10.1016/j.cognition.2026.106771</guid>
 <pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Amit Zehngut; Shlomit Yuval-Greenberg]]></dc:creator>
 <dc:identifier>doi:10.1016/j.cognition.2026.106771</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Cognition outstanding reviewer awards - 2026</title>
+<link>https://doi.org/10.1016/j.cognition.2026.106799</link>
+<guid isPermaLink="false">10.1016/j.cognition.2026.106799</guid>
+<pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Ian Dobbins; Ori Friedman; Katrien Segaert; Johan Wagemans]]></dc:creator>
+<dc:identifier>doi:10.1016/j.cognition.2026.106799</dc:identifier>
 <description></description>
 </item>
 <item>
