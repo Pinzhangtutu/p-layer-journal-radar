@@ -9,7 +9,7 @@
 <description>GOM — SAGE · Latest in: OnlineFirst · Subfield: ob</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/gom.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 19 Dec 2026 16:54:09 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 21:08:28 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -171,19 +171,19 @@
 <content:encoded><![CDATA[This commentary builds on Schertler et al.’s (2026) study of inclusion in remote work settings by developing a leader-employee training framework aimed at improving inclusivity in remote contexts. It proposes that leaders receive training that develops capabilities for creating and signaling inclusive virtual environments, while employees receive training that develops the complementary capabilities to interpret, respond to, and reinforce inclusionary cues. The commentary further outlines how training can target belongingness and authenticity at both the leader- and employee-level. Importantly, it positions the leader-employee training framework within an organizational training system that incorporates a training needs assessment, sound instructional design principles, assessments of learning and transfer, and evaluations of whether training actually leads to improvements in remote work inclusivity over time. Guidance is also offered for remedying issues with training transfer.]]></content:encoded>
 </item>
 <item>
-<title>Publisher’s Note</title>
-<link>https://doi.org/10.1177/10596011261467710</link>
-<guid isPermaLink="false">10.1177/10596011261467710</guid>
-<pubDate>Tue, 14 Jul 2026 00:00:00 +0000</pubDate>
-<dc:identifier>doi:10.1177/10596011261467710</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Retraction</title>
 <link>https://doi.org/10.1177/10596011261465651</link>
 <guid isPermaLink="false">10.1177/10596011261465651</guid>
 <pubDate>Tue, 14 Jul 2026 00:00:00 +0000</pubDate>
 <dc:identifier>doi:10.1177/10596011261465651</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Publisher’s Note</title>
+<link>https://doi.org/10.1177/10596011261467710</link>
+<guid isPermaLink="false">10.1177/10596011261467710</guid>
+<pubDate>Tue, 14 Jul 2026 00:00:00 +0000</pubDate>
+<dc:identifier>doi:10.1177/10596011261467710</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -463,6 +463,16 @@
 <description></description>
 </item>
 <item>
+<title>Commentary on Percival Carter and Obenauer (2025): Clarifying Boundaries, Harm and Accountability in Responding to Workplace Discrimination</title>
+<link>https://doi.org/10.1177/10596011261520277</link>
+<guid isPermaLink="false">10.1177/10596011261520277</guid>
+<pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Dennis Omondi Otieno]]></dc:creator>
+<dc:identifier>doi:10.1177/10596011261520277</dc:identifier>
+<description><![CDATA[Workplace discrimination remains a persistent organisational challenge despite decades of regulatory and managerial intervention, which raises questions about why it endures in organisations that recognise it and address it formally. Percival Carter and Obenauer (2025) respond by shifting attention from implementing solutions to identifying problems, and they adapt root cause analysis, threat modelling and bug bounties from healthcare and cybersecurity to uncover the root causes of discrimination. This commentary credits this diagnostic reframing, which moves organisational responses beyond legal compliance, and develops the framework by addressing three theoretical issues. The first concerns the boundaries of the construct, which the commentary clarifies by grounding discrimination in shared status beliefs so that it includes harms such as lookism while remaining tied to patterned disadvantage. The second concerns the justification for action, which the commentary grounds in harm to employees, using the authors’ own healthcare model to change what justifies the triggers for root cause analysis. The third concerns the role of power after identification, which the commentary addresses by extending the authors’ safeguards through independent review, published responses and board referral, so that identified discrimination leads to accountable organisational action. The commentary closes with directions for research and practice.]]></description>
+<content:encoded><![CDATA[Workplace discrimination remains a persistent organisational challenge despite decades of regulatory and managerial intervention, which raises questions about why it endures in organisations that recognise it and address it formally. Percival Carter and Obenauer (2025) respond by shifting attention from implementing solutions to identifying problems, and they adapt root cause analysis, threat modelling and bug bounties from healthcare and cybersecurity to uncover the root causes of discrimination. This commentary credits this diagnostic reframing, which moves organisational responses beyond legal compliance, and develops the framework by addressing three theoretical issues. The first concerns the boundaries of the construct, which the commentary clarifies by grounding discrimination in shared status beliefs so that it includes harms such as lookism while remaining tied to patterned disadvantage. The second concerns the justification for action, which the commentary grounds in harm to employees, using the authors’ own healthcare model to change what justifies the triggers for root cause analysis. The third concerns the role of power after identification, which the commentary addresses by extending the authors’ safeguards through independent review, published responses and board referral, so that identified discrimination leads to accountable organisational action. The commentary closes with directions for research and practice.]]></content:encoded>
+</item>
+<item>
 <title>Commentary on “Voice Echoes: A Critical Review and Future Research Agenda on the Consequences of Employee Voice for Voicers, Their Co-Workers, and Managers”</title>
 <link>https://doi.org/10.1177/10596011261516493</link>
 <guid isPermaLink="false">10.1177/10596011261516493</guid>
@@ -616,15 +626,6 @@
 <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Patrick J. Flynn; Christina B. Hymer; Sherry M. B. Thatcher; Haoying (Howie) Xu; Kenneth G. Brown; Marcus M. Butts; Theresa M. Glomb; Kristen M. Shockley]]></dc:creator>
 <dc:identifier>doi:10.1177/10596011261498902</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Calling the Time of Death on Academia: An Obituary and An Autopsy</title>
-<link>https://doi.org/10.1177/10596011261431423</link>
-<guid isPermaLink="false">10.1177/10596011261431423</guid>
-<pubDate>Mon, 02 Mar 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Yannick Griep; Kevin S. Cruz]]></dc:creator>
-<dc:identifier>doi:10.1177/10596011261431423</dc:identifier>
 <description></description>
 </item>
 <item>
