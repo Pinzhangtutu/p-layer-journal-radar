@@ -9,7 +9,7 @@
 <description>JBE — Springer · Latest in: Online First · Subfield: management</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/jbe.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 23 Dec 2026 05:50:53 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 13:39:44 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -164,30 +164,12 @@
 <description></description>
 </item>
 <item>
-<title>Review of Is Your Work Worth It? How To Think About Meaningful Work by Christopher Wong Michaelson and Jennifer Tosti-Kharas</title>
-<link>https://doi.org/10.1007/s10551-026-06515-1</link>
-<guid isPermaLink="false">10.1007/s10551-026-06515-1</guid>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Marta Rocchi]]></dc:creator>
-<dc:identifier>doi:10.1007/s10551-026-06515-1</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>How Employees React to Unreasonable Tasks? The Role of Employees’ Attributions and Leadership Styles</title>
 <link>https://doi.org/10.1007/s10551-026-06492-5</link>
 <guid isPermaLink="false">10.1007/s10551-026-06492-5</guid>
 <pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Tangli Ding; He Peng]]></dc:creator>
 <dc:identifier>doi:10.1007/s10551-026-06492-5</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>CEO Religiosity and Corporate Philanthropy: Navigating Institutional Pressures</title>
-<link>https://doi.org/10.1007/s10551-026-06505-3</link>
-<guid isPermaLink="false">10.1007/s10551-026-06505-3</guid>
-<pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Anni Chen; Yue Wang; Weiguo Zhong]]></dc:creator>
-<dc:identifier>doi:10.1007/s10551-026-06505-3</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -224,15 +206,6 @@
 <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Jared Nai; Grace Ching Chi Ho; Yamon Min Ye; Daniel Z. Mack; Abhijeet K. Vadera]]></dc:creator>
 <dc:identifier>doi:10.1007/s10551-026-06498-z</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Corporate Social Responsibility in Negative Marketing Events: The Overlooked Role of Normative Ethics</title>
-<link>https://doi.org/10.1007/s10551-026-06501-7</link>
-<guid isPermaLink="false">10.1007/s10551-026-06501-7</guid>
-<pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Naghmeh Sheibani Moghadam; Joëlle Vanhamme]]></dc:creator>
-<dc:identifier>doi:10.1007/s10551-026-06501-7</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -437,21 +410,21 @@
 <content:encoded><![CDATA[Abstract As global supply chains are pressured to decarbonise and address Scope 3 emissions, understanding how supply chain actors interpret and respond to decarbonisation tools such as carbon offsets and green investments has become critical. This study employs a controlled experimental design to examine how message framing and decision context influence supply chain actors’ willingness to allocate resources towards carbon offsets and green investments. Participants were given a less risky decarbonisation lever often used in supply chains, a carbon-offset allocation task, and a riskier more transformative supply chain lever, a green investment task, and were randomly assigned to either an optimistic, pessimistic or a neutral tone communication framing. The results indicate that optimistic framing increased allocations to carbon offsets significantly more when the offset task was encountered first than when it came second. This sequencing effect is theoretically important: the initial task establishes the reference point through which later sustainability choices are interpreted, demonstrating that ethical meaning is constructed sequentially rather than in isolation. Under optimistic framing, participants who completed the offset task first subsequently invested more in the green option, providing evidence of path dependency and a moral spillover process in which an early prosocial act increases the likelihood of further sustainable behaviour. We contribute to sustainable supply chain management and behavioural ethics by showing that framing and task sequencing jointly shape moral motivation and perceived legitimacy in sustainability management decisions. The study concludes by outlining implications for supplier engagement and sustainability communication in ethically complex procurement environments.]]></content:encoded>
 </item>
 <item>
-<title>When Capability Outruns Responsibility: A Computational Study of AI Advisory, Executive Misconduct, and Organizational Oversight</title>
-<link>https://doi.org/10.1007/s10551-026-06546-8</link>
-<guid isPermaLink="false">10.1007/s10551-026-06546-8</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Han Li; Na Zhao]]></dc:creator>
-<dc:identifier>doi:10.1007/s10551-026-06546-8</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Just Enough and the Ethics of Triple Reciprocity in Indigenous Ecopreneurship: The Collective Calibration of Sufficiency as a Foundation for Alternative Organizing</title>
 <link>https://doi.org/10.1007/s10551-026-06530-2</link>
 <guid isPermaLink="false">10.1007/s10551-026-06530-2</guid>
 <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Simona Grande; Francesca Ricciardi]]></dc:creator>
 <dc:identifier>doi:10.1007/s10551-026-06530-2</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>When Capability Outruns Responsibility: A Computational Study of AI Advisory, Executive Misconduct, and Organizational Oversight</title>
+<link>https://doi.org/10.1007/s10551-026-06546-8</link>
+<guid isPermaLink="false">10.1007/s10551-026-06546-8</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Han Li; Na Zhao]]></dc:creator>
+<dc:identifier>doi:10.1007/s10551-026-06546-8</dc:identifier>
 <description></description>
 </item>
 <item>

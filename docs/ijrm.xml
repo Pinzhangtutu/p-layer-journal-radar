@@ -9,7 +9,7 @@
 <description>IJRM — Elsevier / EMAC · Latest in: Articles in Press · Subfield: marketing</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/ijrm.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 23 Dec 2026 05:50:53 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 13:39:44 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -19,6 +19,24 @@
 <pubDate>Wed, 01 Jul 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Minghao Li; Bo Huang; Ruizhi Yuan; Ruolan Chen]]></dc:creator>
 <dc:identifier>doi:10.1016/j.ijresmar.2026.07.001</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Incentivizing inequality: how platform rewards exacerbate review disparities</title>
+<link>https://doi.org/10.1016/j.ijresmar.2026.07.004</link>
+<guid isPermaLink="false">10.1016/j.ijresmar.2026.07.004</guid>
+<pubDate>Wed, 01 Jul 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Yue Qian; Xinyue Zhou; Yacheng Sun]]></dc:creator>
+<dc:identifier>doi:10.1016/j.ijresmar.2026.07.004</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>The power of sponsorship announcements: Drivers of brand strength and stock market returns</title>
+<link>https://doi.org/10.1016/j.ijresmar.2026.07.003</link>
+<guid isPermaLink="false">10.1016/j.ijresmar.2026.07.003</guid>
+<pubDate>Wed, 01 Jul 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Samuel Stäbler; Reinhard Grohs; Aukje Wijnen]]></dc:creator>
+<dc:identifier>doi:10.1016/j.ijresmar.2026.07.003</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -67,6 +85,15 @@
 <description></description>
 </item>
 <item>
+<title>Signatures and de-objectification: How asking individual producers to sign their work increases work performance and work satisfaction</title>
+<link>https://doi.org/10.1016/j.ijresmar.2025.09.002</link>
+<guid isPermaLink="false">10.1016/j.ijresmar.2025.09.002</guid>
+<pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Ulrike Kaiser; Benedikt Schnurr; Christoph Fuchs; Martin Schreier; Stijn M.J. van Osselaer]]></dc:creator>
+<dc:identifier>doi:10.1016/j.ijresmar.2025.09.002</dc:identifier>
+<description></description>
+</item>
+<item>
 <title>Getting the pace right: Performance of budget allocation heuristics in online advertising</title>
 <link>https://doi.org/10.1016/j.ijresmar.2025.09.006</link>
 <guid isPermaLink="false">10.1016/j.ijresmar.2025.09.006</guid>
@@ -76,21 +103,21 @@
 <description></description>
 </item>
 <item>
-<title>Forward-looking disclosure of customer metrics in IPO prospectuses: stock market reactions and long-term profitability</title>
-<link>https://doi.org/10.1016/j.ijresmar.2025.10.007</link>
-<guid isPermaLink="false">10.1016/j.ijresmar.2025.10.007</guid>
-<pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Simeng Han; Emanuel Bayer; Bernd Skiera; Agnish Ghatak]]></dc:creator>
-<dc:identifier>doi:10.1016/j.ijresmar.2025.10.007</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Unveiling consumer preferences: a theory-based multimodal deep learning architecture for explainable recommendation</title>
 <link>https://doi.org/10.1016/j.ijresmar.2026.01.007</link>
 <guid isPermaLink="false">10.1016/j.ijresmar.2026.01.007</guid>
 <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Xinyu Liu; Yang Qian; Yezheng Liu; Jennifer Shang; Yuanchun Jiang; Yidong Chai]]></dc:creator>
 <dc:identifier>doi:10.1016/j.ijresmar.2026.01.007</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Forward-looking disclosure of customer metrics in IPO prospectuses: stock market reactions and long-term profitability</title>
+<link>https://doi.org/10.1016/j.ijresmar.2025.10.007</link>
+<guid isPermaLink="false">10.1016/j.ijresmar.2025.10.007</guid>
+<pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Simeng Han; Emanuel Bayer; Bernd Skiera; Agnish Ghatak]]></dc:creator>
+<dc:identifier>doi:10.1016/j.ijresmar.2025.10.007</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -112,15 +139,6 @@
 <description></description>
 </item>
 <item>
-<title>Is the Pareto a principle? A longitudinal exploration of inequality in category-level consumer spending</title>
-<link>https://doi.org/10.1016/j.ijresmar.2026.09.003</link>
-<guid isPermaLink="false">10.1016/j.ijresmar.2026.09.003</guid>
-<pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Barak Libai; Michael Haenlein; Sarah Gelper]]></dc:creator>
-<dc:identifier>doi:10.1016/j.ijresmar.2026.09.003</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>The impact of ambient air quality on consumer demand in the multi-channel setting: a movie industry case</title>
 <link>https://doi.org/10.1016/j.ijresmar.2025.09.003</link>
 <guid isPermaLink="false">10.1016/j.ijresmar.2025.09.003</guid>
@@ -136,6 +154,15 @@
 <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Radek Karpienko; Vijay Ganesh Hariharan; Thomas Reutterer; Nuno Camacho; Stefan Stremersch]]></dc:creator>
 <dc:identifier>doi:10.1016/j.ijresmar.2026.09.004</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Is the Pareto a principle? A longitudinal exploration of inequality in category-level consumer spending</title>
+<link>https://doi.org/10.1016/j.ijresmar.2026.09.003</link>
+<guid isPermaLink="false">10.1016/j.ijresmar.2026.09.003</guid>
+<pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Barak Libai; Michael Haenlein; Sarah Gelper]]></dc:creator>
+<dc:identifier>doi:10.1016/j.ijresmar.2026.09.003</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -310,6 +337,24 @@
 <description></description>
 </item>
 <item>
+<title>Gender dynamics theory: setting an agenda for relevant marketing research</title>
+<link>https://doi.org/10.1016/j.ijresmar.2026.11.004</link>
+<guid isPermaLink="false">10.1016/j.ijresmar.2026.11.004</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Susan Dobscha; Andrea Prothero; Linda Tuncay Zayer]]></dc:creator>
+<dc:identifier>doi:10.1016/j.ijresmar.2026.11.004</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Same, same, but funny: Alleviating consumer concerns about copycatting through self-deprecating humor</title>
+<link>https://doi.org/10.1016/j.ijresmar.2026.11.006</link>
+<guid isPermaLink="false">10.1016/j.ijresmar.2026.11.006</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Seongun Jeon; Femke van Horen; Michail D. Kokkoris]]></dc:creator>
+<dc:identifier>doi:10.1016/j.ijresmar.2026.11.006</dc:identifier>
+<description></description>
+</item>
+<item>
 <title>Recycling rivalry: social identity appeals increase recycling when combined with intergroup comparison</title>
 <link>https://doi.org/10.1016/j.ijresmar.2026.12.001</link>
 <guid isPermaLink="false">10.1016/j.ijresmar.2026.12.001</guid>
@@ -328,21 +373,21 @@
 <description></description>
 </item>
 <item>
-<title>AI appreciation effect: how contagious diseases influence medical AI adoption</title>
-<link>https://doi.org/10.1016/j.ijresmar.2026.03.001</link>
-<guid isPermaLink="false">10.1016/j.ijresmar.2026.03.001</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Ying Hu; Ying Ding]]></dc:creator>
-<dc:identifier>doi:10.1016/j.ijresmar.2026.03.001</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>The “sponsored content residue” in influencer marketing</title>
 <link>https://doi.org/10.1016/j.ijresmar.2026.02.001</link>
 <guid isPermaLink="false">10.1016/j.ijresmar.2026.02.001</guid>
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Han Zhang; Jichang Zhao]]></dc:creator>
 <dc:identifier>doi:10.1016/j.ijresmar.2026.02.001</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>AI appreciation effect: how contagious diseases influence medical AI adoption</title>
+<link>https://doi.org/10.1016/j.ijresmar.2026.03.001</link>
+<guid isPermaLink="false">10.1016/j.ijresmar.2026.03.001</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Ying Hu; Ying Ding]]></dc:creator>
+<dc:identifier>doi:10.1016/j.ijresmar.2026.03.001</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -424,6 +469,15 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Martin P. Fritze; André Marchand; Thorsten Hennig-Thurau; Stéphanie Feiereisen; Vince Mitchell]]></dc:creator>
 <dc:identifier>doi:10.1016/j.ijresmar.2026.03.005</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Diagnosing image-ad success: An interpretable and scalable framework for liking, sharing, and memorability</title>
+<link>https://doi.org/10.1016/j.ijresmar.2026.09.009</link>
+<guid isPermaLink="false">10.1016/j.ijresmar.2026.09.009</guid>
+<pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Ulf Böckenholt; Kunpeng Zhang]]></dc:creator>
+<dc:identifier>doi:10.1016/j.ijresmar.2026.09.009</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -544,12 +598,12 @@
 <description></description>
 </item>
 <item>
-<title>Character over consistency: telling tales of marketing’s ‘She-Monsters’</title>
-<link>https://doi.org/10.1016/j.ijresmar.2025.07.006</link>
-<guid isPermaLink="false">10.1016/j.ijresmar.2025.07.006</guid>
+<title>Simple or complex logos? The impact of logo complexity on brand luxuriousness perception</title>
+<link>https://doi.org/10.1016/j.ijresmar.2025.04.007</link>
+<guid isPermaLink="false">10.1016/j.ijresmar.2025.04.007</guid>
 <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Rachel Ashman; Stephen Brown; Anthony Patterson]]></dc:creator>
-<dc:identifier>doi:10.1016/j.ijresmar.2025.07.006</dc:identifier>
+<dc:creator><![CDATA[Qing Tang; Xun (Irene) Huang; Kuangjie Zhang]]></dc:creator>
+<dc:identifier>doi:10.1016/j.ijresmar.2025.04.007</dc:identifier>
 <description></description>
 </item>
 </channel>
