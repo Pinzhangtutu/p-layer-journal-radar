@@ -9,11 +9,11 @@
 <description>JEEA — Oxford · Latest in: Advance · Subfield: economics</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/jeea.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 23 Dec 2026 13:39:44 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 22:51:06 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
-<title>Matching on Gender and Sexual Orientation,</title>
+<title>Matching on Gender and Sexual Orientation</title>
 <link>https://doi.org/10.1093/jeea/jvag071</link>
 <guid isPermaLink="false">10.1093/jeea/jvag071</guid>
 <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
@@ -31,6 +31,16 @@
 <dc:identifier>doi:10.1093/jeea/jvag076</dc:identifier>
 <description><![CDATA[Abstract Using Austrian and Danish administrative data, we examine the effects of parenthood on mental health equality. Parenthood imposes a greater long-run mental health burden on mothers than on fathers: the relative increase in mothers’ antidepressant prescriptions due to parenthood exceeds that of fathers by 97.6 percentage points (Austria) and 41.1 percentage points (Denmark). These parenthood penalties in mental health mainly reflect the demands of having and raising children rather than biology, relationship breakdown, or non-employment. Supporting this interpretation, we show that adoptive mothers encounter substantial penalties and also that employed, cohabiting mothers account for most of the increase in prescriptions. Given our results, one may call for interventions such as longer parental leave. However, additional quasi-experimental evidence demonstrates that such extensions increase rather than reduce the prevalence of mental health problems among mothers and thereby widen inequality.]]></description>
 <content:encoded><![CDATA[Abstract Using Austrian and Danish administrative data, we examine the effects of parenthood on mental health equality. Parenthood imposes a greater long-run mental health burden on mothers than on fathers: the relative increase in mothers’ antidepressant prescriptions due to parenthood exceeds that of fathers by 97.6 percentage points (Austria) and 41.1 percentage points (Denmark). These parenthood penalties in mental health mainly reflect the demands of having and raising children rather than biology, relationship breakdown, or non-employment. Supporting this interpretation, we show that adoptive mothers encounter substantial penalties and also that employed, cohabiting mothers account for most of the increase in prescriptions. Given our results, one may call for interventions such as longer parental leave. However, additional quasi-experimental evidence demonstrates that such extensions increase rather than reduce the prevalence of mental health problems among mothers and thereby widen inequality.]]></content:encoded>
+</item>
+<item>
+<title>Microfinance can Raise Incomes: Evidence from a Randomized Controlled Trial in China</title>
+<link>https://doi.org/10.1093/jeea/jvag086</link>
+<guid isPermaLink="false">10.1093/jeea/jvag086</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Shu Cai; Albert Park; Sangui Wang]]></dc:creator>
+<dc:identifier>doi:10.1093/jeea/jvag086</dc:identifier>
+<description><![CDATA[Abstract This study investigates the impact of a large-scale government-led microcredit program in China using a randomized controlled trial. We find that access to microcredit significantly raises incomes and reduces poverty by enabling investment in self-employment and facilitating wage employment through migration. Cross-country and within-China analyses show that labor and financial market conditions play a critical role in shaping the effects of microcredit. These results underscore the importance of context-sensitive program design over a one-size-fits-all microfinance model.]]></description>
+<content:encoded><![CDATA[Abstract This study investigates the impact of a large-scale government-led microcredit program in China using a randomized controlled trial. We find that access to microcredit significantly raises incomes and reduces poverty by enabling investment in self-employment and facilitating wage employment through migration. Cross-country and within-China analyses show that labor and financial market conditions play a critical role in shaping the effects of microcredit. These results underscore the importance of context-sensitive program design over a one-size-fits-all microfinance model.]]></content:encoded>
 </item>
 <item>
 <title>The Role of Firms and Job Mobility in the Assimilation of Immigrants: Former Soviet Union Jews in Israel 1990–2019</title>
@@ -243,14 +253,14 @@
 <content:encoded><![CDATA[Abstract This paper develops a novel method to estimate inequality within a country based on what the country imports. If preferences are non-homothetic, rich and poor individuals of a country have different consumption profiles. Imports can thus inform about the income distribution in a country. The global availability of trade data allows us to estimate inequality using a single transparent and comparable method for a large sample of countries over time. Compared to conventional data, we feature an especially good coverage of developing countries. We provide a number of robustness checks and cross-validation exercises that show the good performance of our method.]]></content:encoded>
 </item>
 <item>
-<title>Pork, Infrastructure and Growth: Evidence from the Italian Railway Expansion,</title>
+<title>Pork, Infrastructure and Growth: Evidence from the Italian Railway Expansion</title>
 <link>https://doi.org/10.1093/jeea/jvag067</link>
 <guid isPermaLink="false">10.1093/jeea/jvag067</guid>
 <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Roberto Bonfatti; Giovanni Facchini; Alexander Tarasov; Gian Luca Tedeschi; Cecilia Testa]]></dc:creator>
 <dc:identifier>doi:10.1093/jeea/jvag067</dc:identifier>
-<description><![CDATA[Abstract We study the political economy of transport infrastructure placement and its long-term impact, exploiting quasi-random variation in political factors. Using unique data from XIX-century Italy and deploying a regression discontinuity design, we focus on close races to show that towns in marginal districts supporting winning candidates were more likely to be reached by a railway. Using alignment with the government as a natural instrument for infrastructure placement, we then show that over the following century, services - rather than manufacturing - grew faster in connected municipalities. Our results also indicate that political allegiances likely helped towns with lower growth prospects.]]></description>
-<content:encoded><![CDATA[Abstract We study the political economy of transport infrastructure placement and its long-term impact, exploiting quasi-random variation in political factors. Using unique data from XIX-century Italy and deploying a regression discontinuity design, we focus on close races to show that towns in marginal districts supporting winning candidates were more likely to be reached by a railway. Using alignment with the government as a natural instrument for infrastructure placement, we then show that over the following century, services - rather than manufacturing - grew faster in connected municipalities. Our results also indicate that political allegiances likely helped towns with lower growth prospects.]]></content:encoded>
+<description><![CDATA[Abstract We study the political economy of transport infrastructure placement and its long-term impact, exploiting quasi-random variation in political factors. Using unique data from XIX-century Italy and deploying a regression discontinuity design, we focus on close races to show that towns in marginal districts supporting winning candidates were more likely to be reached by a railway. Using alignment with the government as a natural instrument for infrastructure placement, we then show that over the following century, services—rather than manufacturing—grew faster in connected municipalities. Our results also indicate that political allegiances likely helped towns with lower growth prospects.]]></description>
+<content:encoded><![CDATA[Abstract We study the political economy of transport infrastructure placement and its long-term impact, exploiting quasi-random variation in political factors. Using unique data from XIX-century Italy and deploying a regression discontinuity design, we focus on close races to show that towns in marginal districts supporting winning candidates were more likely to be reached by a railway. Using alignment with the government as a natural instrument for infrastructure placement, we then show that over the following century, services—rather than manufacturing—grew faster in connected municipalities. Our results also indicate that political allegiances likely helped towns with lower growth prospects.]]></content:encoded>
 </item>
 <item>
 <title>Firms’ Inflation Expectations in a Monetary Union</title>
@@ -631,16 +641,6 @@
 <dc:identifier>doi:10.1093/jeea/jvag043</dc:identifier>
 <description><![CDATA[Abstract Taxes on capital gains are deferred until realization whereas dividends are taxed upon accrual. This often makes dividends tax-disadvantaged relative to share repurchases, which leads to the payout puzzle: why do firms pay dividends? This paper demonstrates that tax deferment can also provide a solution to this puzzle: if shareholders with an accrued capital gain and a non-zero investment horizon demand a premium to sell equity—as compensation for accelerated realizations (and taxation)—then dividends can become tax efficient. This mechanism is appealing because it can explain dividend payments without appealing to asymmetric information, incomplete contracting, repurchase constraints, and/or irrationality.]]></description>
 <content:encoded><![CDATA[Abstract Taxes on capital gains are deferred until realization whereas dividends are taxed upon accrual. This often makes dividends tax-disadvantaged relative to share repurchases, which leads to the payout puzzle: why do firms pay dividends? This paper demonstrates that tax deferment can also provide a solution to this puzzle: if shareholders with an accrued capital gain and a non-zero investment horizon demand a premium to sell equity—as compensation for accelerated realizations (and taxation)—then dividends can become tax efficient. This mechanism is appealing because it can explain dividend payments without appealing to asymmetric information, incomplete contracting, repurchase constraints, and/or irrationality.]]></content:encoded>
-</item>
-<item>
-<title>Political Interdependence: Evidence from Emigrant Voter Turnout in 1,267 Elections Worldwide</title>
-<link>https://doi.org/10.1093/jeea/jvag014</link>
-<guid isPermaLink="false">10.1093/jeea/jvag014</guid>
-<pubDate>Fri, 20 Mar 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Laurence Go; Nicolas Fliess; Eva Østergaard-Nielsen]]></dc:creator>
-<dc:identifier>doi:10.1093/jeea/jvag014</dc:identifier>
-<description><![CDATA[Abstract We document political interdependence driven by international migration. To examine whether elections in residence countries impact emigrant turnout in homeland elections, we assemble a novel dataset covering 1,267 elections across 43 origin countries and 217 residence countries. Exploiting the quasi-random timing of elections between countries, we find that emigrant turnout increases by 7 percentage points in homeland elections held after residence country elections, compared to those held before. This is consistent with a model of salience where exposure to competitive residence country elections and expanded media coverage increases interest in the political process and drives emigrants to participate in their homeland elections.]]></description>
-<content:encoded><![CDATA[Abstract We document political interdependence driven by international migration. To examine whether elections in residence countries impact emigrant turnout in homeland elections, we assemble a novel dataset covering 1,267 elections across 43 origin countries and 217 residence countries. Exploiting the quasi-random timing of elections between countries, we find that emigrant turnout increases by 7 percentage points in homeland elections held after residence country elections, compared to those held before. This is consistent with a model of salience where exposure to competitive residence country elections and expanded media coverage increases interest in the political process and drives emigrants to participate in their homeland elections.]]></content:encoded>
 </item>
 <item>
 <title>Geographic Integration and Firm Exports: Evidence from China,</title>

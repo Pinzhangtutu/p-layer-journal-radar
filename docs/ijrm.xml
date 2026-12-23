@@ -9,7 +9,7 @@
 <description>IJRM — Elsevier / EMAC · Latest in: Articles in Press · Subfield: marketing</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/ijrm.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 23 Dec 2026 13:39:44 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 22:51:06 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -247,21 +247,21 @@
 <description></description>
 </item>
 <item>
-<title>The brand-equity implications of selling through hard discounters</title>
-<link>https://doi.org/10.1016/j.ijresmar.2026.01.005</link>
-<guid isPermaLink="false">10.1016/j.ijresmar.2026.01.005</guid>
-<pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Joep van der Plas; Inge Geyskens; Marnik G. Dekimpe]]></dc:creator>
-<dc:identifier>doi:10.1016/j.ijresmar.2026.01.005</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Donor migration to contractual relationships and the impact on charity income</title>
 <link>https://doi.org/10.1016/j.ijresmar.2025.12.004</link>
 <guid isPermaLink="false">10.1016/j.ijresmar.2025.12.004</guid>
 <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Nhat Quang Le; Bram Foubert; Kathleen Cleeren; Barbara Briers]]></dc:creator>
 <dc:identifier>doi:10.1016/j.ijresmar.2025.12.004</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>The brand-equity implications of selling through hard discounters</title>
+<link>https://doi.org/10.1016/j.ijresmar.2026.01.005</link>
+<guid isPermaLink="false">10.1016/j.ijresmar.2026.01.005</guid>
+<pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Joep van der Plas; Inge Geyskens; Marnik G. Dekimpe]]></dc:creator>
+<dc:identifier>doi:10.1016/j.ijresmar.2026.01.005</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -454,21 +454,21 @@
 <description></description>
 </item>
 <item>
-<title>A consumption dimension-based approach to product perceived newness: concept, measurement, and validation</title>
-<link>https://doi.org/10.1016/j.ijresmar.2026.02.002</link>
-<guid isPermaLink="false">10.1016/j.ijresmar.2026.02.002</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Claire-Lise Ackermann; Blandine Hetet; Imène Belboula]]></dc:creator>
-<dc:identifier>doi:10.1016/j.ijresmar.2026.02.002</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Spatial captivity: When consumers dislike or like feeling constrained by material surroundings in service settings</title>
 <link>https://doi.org/10.1016/j.ijresmar.2026.03.005</link>
 <guid isPermaLink="false">10.1016/j.ijresmar.2026.03.005</guid>
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Martin P. Fritze; André Marchand; Thorsten Hennig-Thurau; Stéphanie Feiereisen; Vince Mitchell]]></dc:creator>
 <dc:identifier>doi:10.1016/j.ijresmar.2026.03.005</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>A consumption dimension-based approach to product perceived newness: concept, measurement, and validation</title>
+<link>https://doi.org/10.1016/j.ijresmar.2026.02.002</link>
+<guid isPermaLink="false">10.1016/j.ijresmar.2026.02.002</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Claire-Lise Ackermann; Blandine Hetet; Imène Belboula]]></dc:creator>
+<dc:identifier>doi:10.1016/j.ijresmar.2026.02.002</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -598,12 +598,12 @@
 <description></description>
 </item>
 <item>
-<title>Simple or complex logos? The impact of logo complexity on brand luxuriousness perception</title>
-<link>https://doi.org/10.1016/j.ijresmar.2025.04.007</link>
-<guid isPermaLink="false">10.1016/j.ijresmar.2025.04.007</guid>
+<title>Character over consistency: telling tales of marketing’s ‘She-Monsters’</title>
+<link>https://doi.org/10.1016/j.ijresmar.2025.07.006</link>
+<guid isPermaLink="false">10.1016/j.ijresmar.2025.07.006</guid>
 <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Qing Tang; Xun (Irene) Huang; Kuangjie Zhang]]></dc:creator>
-<dc:identifier>doi:10.1016/j.ijresmar.2025.04.007</dc:identifier>
+<dc:creator><![CDATA[Rachel Ashman; Stephen Brown; Anthony Patterson]]></dc:creator>
+<dc:identifier>doi:10.1016/j.ijresmar.2025.07.006</dc:identifier>
 <description></description>
 </item>
 </channel>

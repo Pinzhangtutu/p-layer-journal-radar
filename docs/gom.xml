@@ -9,7 +9,7 @@
 <description>GOM — SAGE · Latest in: OnlineFirst · Subfield: ob</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/gom.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 23 Dec 2026 13:39:44 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 22:51:06 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -40,6 +40,25 @@
 <dc:identifier>doi:10.1177/10596011261495365</dc:identifier>
 <description><![CDATA[Remote and hybrid work challenges leadership in knowledge-intensive organizations to find new ways to maintain workers’ organizational identification when traditional structures that support leader sensegiving—such as the office—have lost much of their resonance. We suggest that leaders vary in their understandings of and desire to tightly control the organization’s boundaries as characterized under so-called “open-system” perspectives of organization, and we use this variance to articulate different leadership approaches to leveraging organizational identity to maintain employee-organization connections. We theorize a new, open-system approach that leaders may use to shift their view of remote and hybrid work from risk to benefit and propose how this leadership may build organizational identification in ways that ultimately enhance creativity and innovation. However, these advantages come with tradeoffs: leaders will be less able to blueprint in advance the value workers will create and may be less able to detect counterproductive behaviors. Our framework suggests many new directions for research aimed at understanding leadership of remote and hybrid work in knowledge-intensive organizations.]]></description>
 <content:encoded><![CDATA[Remote and hybrid work challenges leadership in knowledge-intensive organizations to find new ways to maintain workers’ organizational identification when traditional structures that support leader sensegiving—such as the office—have lost much of their resonance. We suggest that leaders vary in their understandings of and desire to tightly control the organization’s boundaries as characterized under so-called “open-system” perspectives of organization, and we use this variance to articulate different leadership approaches to leveraging organizational identity to maintain employee-organization connections. We theorize a new, open-system approach that leaders may use to shift their view of remote and hybrid work from risk to benefit and propose how this leadership may build organizational identification in ways that ultimately enhance creativity and innovation. However, these advantages come with tradeoffs: leaders will be less able to blueprint in advance the value workers will create and may be less able to detect counterproductive behaviors. Our framework suggests many new directions for research aimed at understanding leadership of remote and hybrid work in knowledge-intensive organizations.]]></content:encoded>
+</item>
+<item>
+<title>Review Type Innovation or Proliferation? A Commentary on Alvesson and Sandberg’s (2020) Problematizing Review</title>
+<link>https://doi.org/10.1177/10596011261515723</link>
+<guid isPermaLink="false">10.1177/10596011261515723</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Bart De Jong; Zeki Simsek; Sven Kunisch]]></dc:creator>
+<dc:identifier>doi:10.1177/10596011261515723</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Feedback Legitimacy: Scale Development and Analysis of Its Influence on Employees’ Feedback-Seeking Behavior</title>
+<link>https://doi.org/10.1177/10596011261517392</link>
+<guid isPermaLink="false">10.1177/10596011261517392</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Akvilė Bouwens; Sabrine El Baroudi; Sergey Gorbatov; Svetlana N. Khapova; Wenjing Cai]]></dc:creator>
+<dc:identifier>doi:10.1177/10596011261517392</dc:identifier>
+<description><![CDATA[Individuals’ comfort in seeking feedback is shaped by whether this behavior is collectively perceived as appropriate within an organization, or its legitimacy. However, research on feedback culture and the feedback environment does not address these perceptions of feedback appropriateness in an organizational context and how they shape feedback seeking. The scarcity of validated measures has further limited knowledge development on this topic. We have addressed this gap using two studies on seven samples (N = 2,264). In Study 1, we developed a scale to measure perceptions of feedback legitimacy in organizations. In Study 2, we used supervisor–employee dyads and the integrated self-motives framework to test a parallel mediation model linking feedback legitimacy to two feedback-seeking strategies (feedback monitoring and inquiry) through perceived feedback value and cost. We found that feedback legitimacy shapes feedback monitoring and inquiry through distinct pathways. Specifically, greater feedback legitimacy was associated with greater feedback inquiry through lower perceived costs of seeking feedback, whereas it was associated with lower feedback monitoring through lower perceived value of feedback. We discuss our findings using the scarcity principle and the Goldilocks effect and describe new research opportunities offered by this new measure.]]></description>
+<content:encoded><![CDATA[Individuals’ comfort in seeking feedback is shaped by whether this behavior is collectively perceived as appropriate within an organization, or its legitimacy. However, research on feedback culture and the feedback environment does not address these perceptions of feedback appropriateness in an organizational context and how they shape feedback seeking. The scarcity of validated measures has further limited knowledge development on this topic. We have addressed this gap using two studies on seven samples (N = 2,264). In Study 1, we developed a scale to measure perceptions of feedback legitimacy in organizations. In Study 2, we used supervisor–employee dyads and the integrated self-motives framework to test a parallel mediation model linking feedback legitimacy to two feedback-seeking strategies (feedback monitoring and inquiry) through perceived feedback value and cost. We found that feedback legitimacy shapes feedback monitoring and inquiry through distinct pathways. Specifically, greater feedback legitimacy was associated with greater feedback inquiry through lower perceived costs of seeking feedback, whereas it was associated with lower feedback monitoring through lower perceived value of feedback. We discuss our findings using the scarcity principle and the Goldilocks effect and describe new research opportunities offered by this new measure.]]></content:encoded>
 </item>
 <item>
 <title>The Lonely Leader: How Organizational Power Distance and Need to Belong Shape Leader Loneliness</title>
@@ -389,15 +408,6 @@
 <description></description>
 </item>
 <item>
-<title>A Commentary on Sackett et al. (2025): The Mediating Mechanism of Incubator Resources</title>
-<link>https://doi.org/10.1177/10596011261433090</link>
-<guid isPermaLink="false">10.1177/10596011261433090</guid>
-<pubDate>Thu, 05 Mar 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Seth M. Butler]]></dc:creator>
-<dc:identifier>doi:10.1177/10596011261433090</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>More than (Complex) Words: Bridging the Vocabulary Gap Between Questionnaires in I-O and Management and “Workers”: A Comment on</title>
 <link>https://doi.org/10.1177/10596011261492443</link>
 <guid isPermaLink="false">10.1177/10596011261492443</guid>
@@ -480,16 +490,6 @@
 <dc:creator><![CDATA[Yidan Xiong; Xi Wen (Carys) Chan; Sudong Shang; Adrian Wilkinson]]></dc:creator>
 <dc:identifier>doi:10.1177/10596011261516493</dc:identifier>
 <description></description>
-</item>
-<item>
-<title>Mediation as Moral Reconstruction: Internal Reframing in Workplace Conflict</title>
-<link>https://doi.org/10.1177/10596011261432435</link>
-<guid isPermaLink="false">10.1177/10596011261432435</guid>
-<pubDate>Sat, 07 Mar 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Ignasi Capdevila; Brendan Schütte]]></dc:creator>
-<dc:identifier>doi:10.1177/10596011261432435</dc:identifier>
-<description><![CDATA[This article investigates how parties in workplace mediation transform their perceptions of self and other during conflict. Drawing on extensive qualitative data from workplace mediation cases and participant interviews, the study uncovers a process of internal reframing initiated by moments of narrative surprise and emotional dissonance. Central to this transformation is the evolution of what we term “virtue stance” — the shifting moral orientation individuals hold toward themselves and their counterparts. Rather than viewing conflict transformation as primarily driven by external facilitation, the findings show that sustainable change emerges from participants’ own internal negotiation of moral meaning and relational identity. By illuminating these subtle psychological and moral dynamics, the study offers a new perspective on how genuine reconciliation and renewed cooperation can unfold in organizational contexts.]]></description>
-<content:encoded><![CDATA[This article investigates how parties in workplace mediation transform their perceptions of self and other during conflict. Drawing on extensive qualitative data from workplace mediation cases and participant interviews, the study uncovers a process of internal reframing initiated by moments of narrative surprise and emotional dissonance. Central to this transformation is the evolution of what we term “virtue stance” — the shifting moral orientation individuals hold toward themselves and their counterparts. Rather than viewing conflict transformation as primarily driven by external facilitation, the findings show that sustainable change emerges from participants’ own internal negotiation of moral meaning and relational identity. By illuminating these subtle psychological and moral dynamics, the study offers a new perspective on how genuine reconciliation and renewed cooperation can unfold in organizational contexts.]]></content:encoded>
 </item>
 <item>
 <title>The AI Efficiency Trap: Multi-Level Temporal Recalibration as a Governance Capability</title>
