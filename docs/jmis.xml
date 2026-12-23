@@ -9,7 +9,7 @@
 <description>JMIS — Taylor &amp; Francis · Latest in: Online First · Subfield: is</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/jmis.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 22 Dec 2026 22:57:42 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 05:50:53 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -18,24 +18,6 @@
 <guid isPermaLink="false">10.1080/07421222.2026.2714828</guid>
 <pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate>
 <dc:identifier>doi:10.1080/07421222.2026.2714828</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Hate Speech Detection on Online News Platforms: A Deep-Learning Approach Based on Agenda-Setting Theory</title>
-<link>https://doi.org/10.1080/07421222.2025.2520173</link>
-<guid isPermaLink="false">10.1080/07421222.2025.2520173</guid>
-<pubDate>Thu, 03 Jul 2025 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Seong-Su Kim; Seongbeom Kim; Hee-Woong Kim]]></dc:creator>
-<dc:identifier>doi:10.1080/07421222.2025.2520173</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Risk of Cyberattacks Arising from Strategic Alliances with Big Tech</title>
-<link>https://doi.org/10.1080/07421222.2025.2520176</link>
-<guid isPermaLink="false">10.1080/07421222.2025.2520176</guid>
-<pubDate>Thu, 03 Jul 2025 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Jong Seok Lee]]></dc:creator>
-<dc:identifier>doi:10.1080/07421222.2025.2520176</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -174,15 +156,6 @@
 <description></description>
 </item>
 <item>
-<title>Leveraging Large Language Models for Hate Speech Detection: Multi-Agent, Information-Theoretic Prompt Learning for Enhancing Contextual Understanding</title>
-<link>https://doi.org/10.1080/07421222.2025.2561383</link>
-<guid isPermaLink="false">10.1080/07421222.2025.2561383</guid>
-<pubDate>Thu, 02 Oct 2025 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Kyuhan Lee; Sudha Ram]]></dc:creator>
-<dc:identifier>doi:10.1080/07421222.2025.2561383</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Generative Blockchain: Transforming Blockchain from Transaction Recording to Transaction Generation through Proof-of-Merit</title>
 <link>https://doi.org/10.1080/07421222.2025.2561386</link>
 <guid isPermaLink="false">10.1080/07421222.2025.2561386</guid>
@@ -192,12 +165,12 @@
 <description></description>
 </item>
 <item>
-<title>From Resistance to Retention: Passive Innovation Resistance and Post-Adoption Usage of Digital Services</title>
-<link>https://doi.org/10.1080/07421222.2025.2561389</link>
-<guid isPermaLink="false">10.1080/07421222.2025.2561389</guid>
+<title>Leveraging Large Language Models for Hate Speech Detection: Multi-Agent, Information-Theoretic Prompt Learning for Enhancing Contextual Understanding</title>
+<link>https://doi.org/10.1080/07421222.2025.2561383</link>
+<guid isPermaLink="false">10.1080/07421222.2025.2561383</guid>
 <pubDate>Thu, 02 Oct 2025 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Mario Schaarschmidt; Sven Heidenreich; Matthias Bertram]]></dc:creator>
-<dc:identifier>doi:10.1080/07421222.2025.2561389</dc:identifier>
+<dc:creator><![CDATA[Kyuhan Lee; Sudha Ram]]></dc:creator>
+<dc:identifier>doi:10.1080/07421222.2025.2561383</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -279,15 +252,6 @@
 <pubDate>Fri, 03 Jul 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Hamed Qahri-Saremi; Nima Kordzadeh; Ofir Turel]]></dc:creator>
 <dc:identifier>doi:10.1080/07421222.2026.2692281</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>How Reflection Enhances Task Factuality in the Use of Large Language Models</title>
-<link>https://doi.org/10.1080/07421222.2026.2692283</link>
-<guid isPermaLink="false">10.1080/07421222.2026.2692283</guid>
-<pubDate>Fri, 03 Jul 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Monideepa Tarafdar; Martin Adam; Long The Nguyen]]></dc:creator>
-<dc:identifier>doi:10.1080/07421222.2026.2692283</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -414,15 +378,6 @@
 <pubDate>Fri, 02 Oct 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Cade Dacosta; Benjamin M. Ampel; Matthew J. Hashim; Hsinchun Chen]]></dc:creator>
 <dc:identifier>doi:10.1080/07421222.2026.2736931</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Impact of Problem Specification Structuredness on Crowdsourcing Contests</title>
-<link>https://doi.org/10.1080/07421222.2026.2736940</link>
-<guid isPermaLink="false">10.1080/07421222.2026.2736940</guid>
-<pubDate>Fri, 02 Oct 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Kai Ye; Tat Koon Koh]]></dc:creator>
-<dc:identifier>doi:10.1080/07421222.2026.2736940</dc:identifier>
 <description></description>
 </item>
 <item>
