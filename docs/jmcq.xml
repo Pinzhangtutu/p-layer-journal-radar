@@ -9,7 +9,7 @@
 <description>JMCQ — SAGE · Latest in: OnlineFirst · Subfield: communication</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/jmcq.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 24 Dec 2026 05:53:44 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 13:46:24 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -301,6 +301,26 @@
 <dc:identifier>doi:10.1177/10776990261495869</dc:identifier>
 <description><![CDATA[This study examines how news media in different countries imagine the world and what accounts for cross-national similarity in these mediated worldviews. We introduce Country-based Issue Ownership Networks (CIONs), which conceptualize world imagination as associations between countries and issues in international news coverage. Drawing on 4,471,278 news articles from 42 countries, we construct two-mode country–issue networks and reveal their relational structure. We find a shared global foundation and three distinct communities of worldview. Economic interdependence is the dominant predictor of CION similarity, suggesting that cross-national world imagination is shaped primarily by a material logic.]]></description>
 <content:encoded><![CDATA[This study examines how news media in different countries imagine the world and what accounts for cross-national similarity in these mediated worldviews. We introduce Country-based Issue Ownership Networks (CIONs), which conceptualize world imagination as associations between countries and issues in international news coverage. Drawing on 4,471,278 news articles from 42 countries, we construct two-mode country–issue networks and reveal their relational structure. We find a shared global foundation and three distinct communities of worldview. Economic interdependence is the dominant predictor of CION similarity, suggesting that cross-national world imagination is shaped primarily by a material logic.]]></content:encoded>
+</item>
+<item>
+<title>Machine Heuristics in AI-Authored News: How Message Presentation Format and Fear of AI Shape Credibility</title>
+<link>https://doi.org/10.1177/10776990261514033</link>
+<guid isPermaLink="false">10.1177/10776990261514033</guid>
+<pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Tsai-Wei Ling; Chen-Chao Tao; Kwan Min Lee]]></dc:creator>
+<dc:identifier>doi:10.1177/10776990261514033</dc:identifier>
+<description><![CDATA[This study examines how fear of AI and message presentation format (gist vs. verbatim) interact with varying levels of AI involvement in authorship, including fully AI-written, AI-supervised by a human, human-supported by AI, and fully human-written content, to shape credibility perceptions. Results from an online experiment show that higher AI involvement combined with gist-formatted news strengthens positive machine heuristic, particularly among individuals with greater fear of AI, thereby increasing perceived credibility. These findings suggest that fear of AI does not inevitably lead to skepticism. Instead, audience perceptions and presentation formats play a crucial role in shaping credibility in AI-involved journalism.]]></description>
+<content:encoded><![CDATA[This study examines how fear of AI and message presentation format (gist vs. verbatim) interact with varying levels of AI involvement in authorship, including fully AI-written, AI-supervised by a human, human-supported by AI, and fully human-written content, to shape credibility perceptions. Results from an online experiment show that higher AI involvement combined with gist-formatted news strengthens positive machine heuristic, particularly among individuals with greater fear of AI, thereby increasing perceived credibility. These findings suggest that fear of AI does not inevitably lead to skepticism. Instead, audience perceptions and presentation formats play a crucial role in shaping credibility in AI-involved journalism.]]></content:encoded>
+</item>
+<item>
+<title>Journalists as Audience-Oriented Actors: How Opinion Perceptions Relate to Newsworthiness Judgments and Vox-Pop Selection in Climate Reporting</title>
+<link>https://doi.org/10.1177/10776990261507992</link>
+<guid isPermaLink="false">10.1177/10776990261507992</guid>
+<pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Fabian Prochazka]]></dc:creator>
+<dc:identifier>doi:10.1177/10776990261507992</dc:identifier>
+<description><![CDATA[This study examines how journalists’ perceptions of public, audience and peer opinion on climate change relate to news decisions. I surveyed 422 German journalists and embedded a news decision task. Journalists read a story about a ficticious climate policy, rated its newsworthiness and imagined writing an article about it, for which they could select supportive versus opposing vox pops. Neither journalists’ own opinion nor their perceptions of public and audience opinion are associated with perceived newsworthiness. Vox-pop selection follows journalists’ own opinion and perceptions of audience opinion, but own opinion only matters when journalists see their position aligned with the audience majority. Perceived peer opinion relates to neither decision.]]></description>
+<content:encoded><![CDATA[This study examines how journalists’ perceptions of public, audience and peer opinion on climate change relate to news decisions. I surveyed 422 German journalists and embedded a news decision task. Journalists read a story about a ficticious climate policy, rated its newsworthiness and imagined writing an article about it, for which they could select supportive versus opposing vox pops. Neither journalists’ own opinion nor their perceptions of public and audience opinion are associated with perceived newsworthiness. Vox-pop selection follows journalists’ own opinion and perceptions of audience opinion, but own opinion only matters when journalists see their position aligned with the audience majority. Perceived peer opinion relates to neither decision.]]></content:encoded>
 </item>
 <item>
 <title>Dependence or Interdependence? A Folk-Theories Perspective on Journalists’ and Activists’ Mutual Perceptions</title>

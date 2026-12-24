@@ -9,18 +9,9 @@
 <description>IM — Elsevier · Latest in: Articles in Press · Subfield: is</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/im.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 24 Dec 2026 05:53:44 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 13:46:24 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
-<item>
-<title>The sooner the better? Timing effects on managerial responses to negative online reviews</title>
-<link>https://doi.org/10.1016/j.im.2026.104433</link>
-<guid isPermaLink="false">10.1016/j.im.2026.104433</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Morgan X. Yang; Irina Y. Yu; Kevin J. Zeng; Wenting Feng]]></dc:creator>
-<dc:identifier>doi:10.1016/j.im.2026.104433</dc:identifier>
-<description></description>
-</item>
 <item>
 <title>Breaking the spiral of silence in social media: The interplay between opinion climates and hardcore user identity</title>
 <link>https://doi.org/10.1016/j.im.2026.104430</link>
@@ -28,6 +19,15 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Wanghao Dong; Weijun Wang; Wenjing Zhong; Yu Tong; Wei Wang; Chunmei Gan]]></dc:creator>
 <dc:identifier>doi:10.1016/j.im.2026.104430</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>The sooner the better? Timing effects on managerial responses to negative online reviews</title>
+<link>https://doi.org/10.1016/j.im.2026.104433</link>
+<guid isPermaLink="false">10.1016/j.im.2026.104433</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Morgan X. Yang; Irina Y. Yu; Kevin J. Zeng; Wenting Feng]]></dc:creator>
+<dc:identifier>doi:10.1016/j.im.2026.104433</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -127,15 +127,6 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Yang Liu; Junming Zeng; Shan Liu; Lu Han]]></dc:creator>
 <dc:identifier>doi:10.1016/j.im.2026.104418</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>How identity construction shapes users’ compliance intention with medical chatbots: The role of schema consistency</title>
-<link>https://doi.org/10.1016/j.im.2026.104488</link>
-<guid isPermaLink="false">10.1016/j.im.2026.104488</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Kaichao Wang; Shanshan Guo; Jiang hui; Suli Wang]]></dc:creator>
-<dc:identifier>doi:10.1016/j.im.2026.104488</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -352,6 +343,15 @@
 <pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Kevin Kim; Eric Bachura; Philip Menard; Merrill Warkentin]]></dc:creator>
 <dc:identifier>doi:10.1016/j.im.2026.104487</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>How identity construction shapes users’ compliance intention with medical chatbots: The role of schema consistency</title>
+<link>https://doi.org/10.1016/j.im.2026.104488</link>
+<guid isPermaLink="false">10.1016/j.im.2026.104488</guid>
+<pubDate>Mon, 01 Mar 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Kaichao Wang; Hui Jiang; Shanshan Guo; Suli Wang]]></dc:creator>
+<dc:identifier>doi:10.1016/j.im.2026.104488</dc:identifier>
 <description></description>
 </item>
 <item>
