@@ -9,18 +9,9 @@
 <description>DSS — Elsevier · Latest in: Articles in Press · Subfield: is</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/dss.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 23 Dec 2026 22:51:06 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 05:53:44 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
-<item>
-<title>When predict-and-prescribe with deep learning becomes fragile: Evidence from spot-and-futures procurement</title>
-<link>https://doi.org/10.1016/j.dss.2026.114817</link>
-<guid isPermaLink="false">10.1016/j.dss.2026.114817</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Yen-Chun Chou; Howard Hao-Chun Chuang; Pin-Chia Chen; Pa-Chieh Hsiao]]></dc:creator>
-<dc:identifier>doi:10.1016/j.dss.2026.114817</dc:identifier>
-<description></description>
-</item>
 <item>
 <title>Too alike to thrive? Personality and functionality similarity in virtual teams</title>
 <link>https://doi.org/10.1016/j.dss.2026.114775</link>
@@ -433,6 +424,15 @@
 <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Zhongyi Wang; Eric W.T. Ngai; Zhang Wen; Yuhang Tian; Sihan Li]]></dc:creator>
 <dc:identifier>doi:10.1016/j.dss.2026.114754</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>When predict-and-prescribe with deep learning becomes fragile: Evidence from spot-and-futures procurement</title>
+<link>https://doi.org/10.1016/j.dss.2026.114817</link>
+<guid isPermaLink="false">10.1016/j.dss.2026.114817</guid>
+<pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Yen-Chun Chou; Howard Hao-Chun Chuang; Pin-Chia Chen; Pa-Chieh Hsiao]]></dc:creator>
+<dc:identifier>doi:10.1016/j.dss.2026.114817</dc:identifier>
 <description></description>
 </item>
 <item>

@@ -9,7 +9,7 @@
 <description>SocialForces — Oxford · Latest in: Advance · Subfield: sociology</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/socialforces.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 23 Dec 2026 22:51:06 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 05:53:44 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -386,6 +386,16 @@
 <description></description>
 </item>
 <item>
+<title>Cumulative disadvantage and single-parent poverty</title>
+<link>https://doi.org/10.1093/sf/soag176</link>
+<guid isPermaLink="false">10.1093/sf/soag176</guid>
+<pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Roxana-Diana Burciu; Zachary Parolin]]></dc:creator>
+<dc:identifier>doi:10.1093/sf/soag176</dc:identifier>
+<description><![CDATA[Abstract Studies of single-parent poverty generally focus on poverty only after parenthood occurs. In contrast, this study revisits the sources of single-parent poverty through the lens of cumulative disadvantages (CD) that stem from individuals’ family incomes and county poverty rates during childhood. Conceptually, we extend the study of CD with application to single-parent poverty, viewing single parenthood as one mechanism of a broader CD process that connects childhood and adult poverty. Using life-course data from the restricted-access Panel Study of Income Dynamics, we confirm that childhood poverty and county poverty have additive effects on the likelihood of adult poverty, in part channeled through single parenthood. We then introduce a decomposition framework that dissects single-parent poverty into pre-parenthood and post-parenthood conditions. Pre-parenthood disadvantages account for eighty-one percent of the single-parent poverty rate and sixty-three percent of the single parents’ increased likelihood of poverty relative to two-parent families; in contrast, the event of becoming a single parent accounts for a much smaller share of single parents’ poverty. We conclude that evaluations of single-parent poverty not viewed through the lens of CD are bound to conflate post-parenthood disadvantages with the primary source of single-parents’ high poverty: adverse childhood conditions associated with strong selection into single parenthood.]]></description>
+<content:encoded><![CDATA[Abstract Studies of single-parent poverty generally focus on poverty only after parenthood occurs. In contrast, this study revisits the sources of single-parent poverty through the lens of cumulative disadvantages (CD) that stem from individuals’ family incomes and county poverty rates during childhood. Conceptually, we extend the study of CD with application to single-parent poverty, viewing single parenthood as one mechanism of a broader CD process that connects childhood and adult poverty. Using life-course data from the restricted-access Panel Study of Income Dynamics, we confirm that childhood poverty and county poverty have additive effects on the likelihood of adult poverty, in part channeled through single parenthood. We then introduce a decomposition framework that dissects single-parent poverty into pre-parenthood and post-parenthood conditions. Pre-parenthood disadvantages account for eighty-one percent of the single-parent poverty rate and sixty-three percent of the single parents’ increased likelihood of poverty relative to two-parent families; in contrast, the event of becoming a single parent accounts for a much smaller share of single parents’ poverty. We conclude that evaluations of single-parent poverty not viewed through the lens of CD are bound to conflate post-parenthood disadvantages with the primary source of single-parents’ high poverty: adverse childhood conditions associated with strong selection into single parenthood.]]></content:encoded>
+</item>
+<item>
 <title>Review of “Dribbling Divides: Football, Islam, and Identity”</title>
 <link>https://doi.org/10.1093/sf/soag164</link>
 <guid isPermaLink="false">10.1093/sf/soag164</guid>
@@ -480,15 +490,6 @@
 <dc:identifier>doi:10.1093/sf/soag109</dc:identifier>
 <description><![CDATA[Abstract This article asks why states adopt comprehensive national disaster laws. Rather than treating legislation as an automatic response to hazard exposure, we conceptualize disaster-law adoption as a process of structural resonance: regional diffusion pressures become consequential when they align with domestic governance needs and administrative capacity. Using a new country-year dataset of first adoptions across 204 states and territories from 1960 to 2025, we estimate Cox proportional hazards models with multiple imputation. Recent hazard exposure predicts adoption only in simpler specifications and loses significance once diffusion and state-structure variables are introduced. Regional adoption share strongly accelerates first adoption. Decentralization and government accountability are also associated with earlier enactment, and regional diffusion is amplified in more decentralized polities. The findings show that disaster legalization is not simply a functional response to risk. It is a sociological process in which external legal templates gain force where domestic authority is fragmented and the demand for administrative coordination is high.]]></description>
 <content:encoded><![CDATA[Abstract This article asks why states adopt comprehensive national disaster laws. Rather than treating legislation as an automatic response to hazard exposure, we conceptualize disaster-law adoption as a process of structural resonance: regional diffusion pressures become consequential when they align with domestic governance needs and administrative capacity. Using a new country-year dataset of first adoptions across 204 states and territories from 1960 to 2025, we estimate Cox proportional hazards models with multiple imputation. Recent hazard exposure predicts adoption only in simpler specifications and loses significance once diffusion and state-structure variables are introduced. Regional adoption share strongly accelerates first adoption. Decentralization and government accountability are also associated with earlier enactment, and regional diffusion is amplified in more decentralized polities. The findings show that disaster legalization is not simply a functional response to risk. It is a sociological process in which external legal templates gain force where domestic authority is fragmented and the demand for administrative coordination is high.]]></content:encoded>
-</item>
-<item>
-<title>Review of “Whispers in the Pews: Evangelical Uniformity in a Divided America”</title>
-<link>https://doi.org/10.1093/sf/soag106</link>
-<guid isPermaLink="false">10.1093/sf/soag106</guid>
-<pubDate>Mon, 17 Aug 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Jesse Smith]]></dc:creator>
-<dc:identifier>doi:10.1093/sf/soag106</dc:identifier>
-<description></description>
 </item>
 <item>
 <title>New Latinx destinations, adolescent friendship, and substance use: how migrant expansion inspires network revitalization</title>
