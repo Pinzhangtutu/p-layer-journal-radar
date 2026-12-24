@@ -9,7 +9,7 @@
 <description>LI — Elsevier · Latest in: Articles in Press · Subfield: education</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/li.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 24 Dec 2026 13:46:24 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 22:46:53 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -229,21 +229,21 @@
 <description></description>
 </item>
 <item>
-<title>Learners’ Emotion Regulation Strategies and Perceptions of Their Effectiveness to Influence Emotions and Perceived Performance During Team-Based Medical Simulations</title>
-<link>https://doi.org/10.1016/j.learninstruc.2026.102516</link>
-<guid isPermaLink="false">10.1016/j.learninstruc.2026.102516</guid>
-<pubDate>Thu, 01 Apr 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Keerat Grewal; Sayed Azher; Matthew Moreno; Reinhard Pekrun; Jeffrey Wiseman; Susanne Lajoie; Ning-Zi Sun; Ryan Brydges; Allyson Hadwin; Gerald M. Fried; Elene Khalil; Tianying Sun; Jason M. Harley]]></dc:creator>
-<dc:identifier>doi:10.1016/j.learninstruc.2026.102516</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Cognitive Task Performance Benefits of the Pomodoro Technique: Stronger Effects for Lower Early Performers</title>
 <link>https://doi.org/10.1016/j.learninstruc.2026.102518</link>
 <guid isPermaLink="false">10.1016/j.learninstruc.2026.102518</guid>
 <pubDate>Thu, 01 Apr 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Jung Ae Park; Min Hae Song; Jooyong Park]]></dc:creator>
 <dc:identifier>doi:10.1016/j.learninstruc.2026.102518</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Learners’ Emotion Regulation Strategies and Perceptions of Their Effectiveness to Influence Emotions and Perceived Performance During Team-Based Medical Simulations</title>
+<link>https://doi.org/10.1016/j.learninstruc.2026.102516</link>
+<guid isPermaLink="false">10.1016/j.learninstruc.2026.102516</guid>
+<pubDate>Thu, 01 Apr 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Keerat Grewal; Sayed Azher; Matthew Moreno; Reinhard Pekrun; Jeffrey Wiseman; Susanne Lajoie; Ning-Zi Sun; Ryan Brydges; Allyson Hadwin; Gerald M. Fried; Elene Khalil; Tianying Sun; Jason M. Harley]]></dc:creator>
+<dc:identifier>doi:10.1016/j.learninstruc.2026.102516</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -301,15 +301,6 @@
 <description></description>
 </item>
 <item>
-<title>Can elementary schools compensate for disparities across Europe?</title>
-<link>https://doi.org/10.1016/j.learninstruc.2026.102458</link>
-<guid isPermaLink="false">10.1016/j.learninstruc.2026.102458</guid>
-<pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Thomas Brüggemann; Ulrich Ludewig; Jakob Schwerter; Nele McElvany; Philipp Doebler]]></dc:creator>
-<dc:identifier>doi:10.1016/j.learninstruc.2026.102458</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Happy or redundant? Retrieval practice enhances lasting learning in non-interactive teaching for low-quality explanations</title>
 <link>https://doi.org/10.1016/j.learninstruc.2026.102462</link>
 <guid isPermaLink="false">10.1016/j.learninstruc.2026.102462</guid>
@@ -325,6 +316,15 @@
 <pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Yayun Gong; Junyu Huang; Lei Bao; Haidong Li; Junmin Liu; Peng Jing; Jianwen Xiong; Xiaoyu Tang]]></dc:creator>
 <dc:identifier>doi:10.1016/j.learninstruc.2026.102475</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Can elementary schools compensate for disparities across Europe?</title>
+<link>https://doi.org/10.1016/j.learninstruc.2026.102458</link>
+<guid isPermaLink="false">10.1016/j.learninstruc.2026.102458</guid>
+<pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Thomas Brüggemann; Ulrich Ludewig; Jakob Schwerter; Nele McElvany; Philipp Doebler]]></dc:creator>
+<dc:identifier>doi:10.1016/j.learninstruc.2026.102458</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -490,12 +490,12 @@
 <description></description>
 </item>
 <item>
-<title>Do you need to add (con)text to the equation? Subject-related, linguistic, and contextual factors in competence-oriented assessment</title>
-<link>https://doi.org/10.1016/j.learninstruc.2026.102464</link>
-<guid isPermaLink="false">10.1016/j.learninstruc.2026.102464</guid>
+<title>Key arithmetic word problems to assess children's understanding</title>
+<link>https://doi.org/10.1016/j.learninstruc.2026.102502</link>
+<guid isPermaLink="false">10.1016/j.learninstruc.2026.102502</guid>
 <pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Dominik Leiss; Timo Ehmke; Lena Heine]]></dc:creator>
-<dc:identifier>doi:10.1016/j.learninstruc.2026.102464</dc:identifier>
+<dc:creator><![CDATA[Jeanne Bagnoud; Emmanuel Sander]]></dc:creator>
+<dc:identifier>doi:10.1016/j.learninstruc.2026.102502</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -508,12 +508,12 @@
 <description></description>
 </item>
 <item>
-<title>Key arithmetic word problems to assess children's understanding</title>
-<link>https://doi.org/10.1016/j.learninstruc.2026.102502</link>
-<guid isPermaLink="false">10.1016/j.learninstruc.2026.102502</guid>
+<title>From growth mindset to social-emotional skills in early and mid-adolescence: A educational-cultural examination of an integrated mind-body-behavior framework</title>
+<link>https://doi.org/10.1016/j.learninstruc.2026.102498</link>
+<guid isPermaLink="false">10.1016/j.learninstruc.2026.102498</guid>
 <pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Jeanne Bagnoud; Emmanuel Sander]]></dc:creator>
-<dc:identifier>doi:10.1016/j.learninstruc.2026.102502</dc:identifier>
+<dc:creator><![CDATA[Tong Zhou; Yi Liao; Xiaoyu Cheng; Liwei Liu; Wei Chen]]></dc:creator>
+<dc:identifier>doi:10.1016/j.learninstruc.2026.102498</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -526,12 +526,12 @@
 <description></description>
 </item>
 <item>
-<title>From growth mindset to social-emotional skills in early and mid-adolescence: A educational-cultural examination of an integrated mind-body-behavior framework</title>
-<link>https://doi.org/10.1016/j.learninstruc.2026.102498</link>
-<guid isPermaLink="false">10.1016/j.learninstruc.2026.102498</guid>
+<title>Do you need to add (con)text to the equation? Subject-related, linguistic, and contextual factors in competence-oriented assessment</title>
+<link>https://doi.org/10.1016/j.learninstruc.2026.102464</link>
+<guid isPermaLink="false">10.1016/j.learninstruc.2026.102464</guid>
 <pubDate>Mon, 01 Feb 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Tong Zhou; Yi Liao; Xiaoyu Cheng; Liwei Liu; Wei Chen]]></dc:creator>
-<dc:identifier>doi:10.1016/j.learninstruc.2026.102498</dc:identifier>
+<dc:creator><![CDATA[Dominik Leiss; Timo Ehmke; Lena Heine]]></dc:creator>
+<dc:identifier>doi:10.1016/j.learninstruc.2026.102464</dc:identifier>
 <description></description>
 </item>
 <item>

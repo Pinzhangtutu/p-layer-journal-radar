@@ -9,7 +9,7 @@
 <description>JEEA — Oxford · Latest in: Advance · Subfield: economics</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/jeea.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 24 Dec 2026 13:46:24 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 22:46:53 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -173,16 +173,6 @@
 <content:encoded><![CDATA[Abstract How does the credible announcement of an unconventional monetary policy intervention affect bank lending standards during crises? We use a major central bank announcement, the “whatever it takes” speech of the European Central Bank President that boosted the capital of banks, as a natural experiment. We compare changes in lending standards of subsidiaries of euro area versus other banks in a third country, Mexico. The speech reversed a prior trend of euro area banks augmenting their risk-taking via loan growth, lending rates, and credit risk. Our findings show that policies that amount to capitalization can reduce risk-taking in times of stress, adding a new dimension to the bank capital channel.]]></content:encoded>
 </item>
 <item>
-<title>What Drives Overstay? The Case of Afghan Asylum Seekers in Germany</title>
-<link>https://doi.org/10.1093/jeea/jvag012</link>
-<guid isPermaLink="false">10.1093/jeea/jvag012</guid>
-<pubDate>Tue, 24 Mar 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Romuald Méango; François Poinas]]></dc:creator>
-<dc:identifier>doi:10.1093/jeea/jvag012</dc:identifier>
-<description><![CDATA[Abstract The paper is structured around three main contributions. First, it takes advantage of a unique survey on Afghan asylum seekers in Germany to provide novel descriptive insights into asylum seekers’ beliefs about their outcomes and the associated intention to overstay. Second, it estimates asylum seekers’ perceived ex ante returns on overstaying and option values of regularisation, deportation, and experimentation. Third, it assesses and rejects the cost-effectiveness argument for assisted voluntary return policies. Instead, it estimates a sizeable willingness-to-pay of asylum seekers for investments that would guarantee their regularisation.]]></description>
-<content:encoded><![CDATA[Abstract The paper is structured around three main contributions. First, it takes advantage of a unique survey on Afghan asylum seekers in Germany to provide novel descriptive insights into asylum seekers’ beliefs about their outcomes and the associated intention to overstay. Second, it estimates asylum seekers’ perceived ex ante returns on overstaying and option values of regularisation, deportation, and experimentation. Third, it assesses and rejects the cost-effectiveness argument for assisted voluntary return policies. Instead, it estimates a sizeable willingness-to-pay of asylum seekers for investments that would guarantee their regularisation.]]></content:encoded>
-</item>
-<item>
 <title>Unrest, Layoffs, and Productivity at a Bangladeshi Sweater Factory</title>
 <link>https://doi.org/10.1093/jeea/jvag017</link>
 <guid isPermaLink="false">10.1093/jeea/jvag017</guid>
@@ -291,6 +281,16 @@
 <dc:identifier>doi:10.1093/jeea/jvag060</dc:identifier>
 <description><![CDATA[Abstract This paper investigates the extent to which an immigration shock to a region propagates through supply chains. Using the unexpected arrival of Syrian refugees, who are densely concentrated in border regions of Turkey, we estimate how firms across the country are affected in terms of sales, employment, and wages. We also examine the impact of the shock on interprovincial trade, focusing on trade volume and network formation. The results reveal positive spillover effects of immigration for firms with pre-existing links to Syrian refugee-hosting regions through upstream and downstream supply chain connections. Furthermore, we find evidence that the shock expands inter-provincial trade and contributes to the formation of new firm-to-firm linkages between provinces. Finally, we show that traditional spatial approaches that compare regions with differing migration rates may conflate cross-province propagation with the direct effect of migrants; in our setting, this conflation overstates direct effects on sales and employment at both the firm and regional levels of aggregation and masks a negative direct wage effect at the firm level.]]></description>
 <content:encoded><![CDATA[Abstract This paper investigates the extent to which an immigration shock to a region propagates through supply chains. Using the unexpected arrival of Syrian refugees, who are densely concentrated in border regions of Turkey, we estimate how firms across the country are affected in terms of sales, employment, and wages. We also examine the impact of the shock on interprovincial trade, focusing on trade volume and network formation. The results reveal positive spillover effects of immigration for firms with pre-existing links to Syrian refugee-hosting regions through upstream and downstream supply chain connections. Furthermore, we find evidence that the shock expands inter-provincial trade and contributes to the formation of new firm-to-firm linkages between provinces. Finally, we show that traditional spatial approaches that compare regions with differing migration rates may conflate cross-province propagation with the direct effect of migrants; in our setting, this conflation overstates direct effects on sales and employment at both the firm and regional levels of aggregation and masks a negative direct wage effect at the firm level.]]></content:encoded>
+</item>
+<item>
+<title>On the Decision-Relevance of Subjective Beliefs,</title>
+<link>https://doi.org/10.1093/jeea/jvag088</link>
+<guid isPermaLink="false">10.1093/jeea/jvag088</guid>
+<pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Jeffrey Yang]]></dc:creator>
+<dc:identifier>doi:10.1093/jeea/jvag088</dc:identifier>
+<description><![CDATA[Abstract While a large literature documents that subjective expectations predict many economic decisions, the quantitative magnitude of these relationships is often attenuated relative to theoretical predictions. This paper evaluates one explanation for these patterns: that individuals may be uncertain over how to translate expectations into decisions. In an investment experiment, higher uncertainty over the belief-action map produces a more attenuated relationship between beliefs and decisions, weakens behavioral responses to information, and reduces information acquisition. I further show that reducing this uncertainty using an easy-to-deploy intervention increases subjects’ responsiveness to their beliefs.]]></description>
+<content:encoded><![CDATA[Abstract While a large literature documents that subjective expectations predict many economic decisions, the quantitative magnitude of these relationships is often attenuated relative to theoretical predictions. This paper evaluates one explanation for these patterns: that individuals may be uncertain over how to translate expectations into decisions. In an investment experiment, higher uncertainty over the belief-action map produces a more attenuated relationship between beliefs and decisions, weakens behavioral responses to information, and reduces information acquisition. I further show that reducing this uncertainty using an easy-to-deploy intervention increases subjects’ responsiveness to their beliefs.]]></content:encoded>
 </item>
 <item>
 <title>“Immigration, Search and Redistribution: A Quantitative Assessment of Native Welfare” A Reply</title>
