@@ -9,7 +9,7 @@
 <description>AJS — University of Chicago Press · Latest in: Online First · Subfield: sociology</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/ajs.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 25 Dec 2026 13:35:40 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 22:46:46 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -208,21 +208,21 @@
 <description></description>
 </item>
 <item>
-<title>&lt;i&gt;Biomedical Innovation in Fertility Care: Evidence Challenges, Commercialization, and the Market for Hope&lt;/i&gt;</title>
-<link>https://doi.org/10.1086/742915</link>
-<guid isPermaLink="false">10.1086/742915</guid>
-<pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Alya Guseva]]></dc:creator>
-<dc:identifier>doi:10.1086/742915</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>&lt;i&gt;The Residential Is Racial: A Perceptual History of Mass Homeownership&lt;/i&gt;</title>
 <link>https://doi.org/10.1086/743181</link>
 <guid isPermaLink="false">10.1086/743181</guid>
 <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Debbie Becher]]></dc:creator>
 <dc:identifier>doi:10.1086/743181</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>&lt;i&gt;Biomedical Innovation in Fertility Care: Evidence Challenges, Commercialization, and the Market for Hope&lt;/i&gt;</title>
+<link>https://doi.org/10.1086/742915</link>
+<guid isPermaLink="false">10.1086/742915</guid>
+<pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Alya Guseva]]></dc:creator>
+<dc:identifier>doi:10.1086/742915</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -288,15 +288,6 @@
 <description></description>
 </item>
 <item>
-<title>&lt;i&gt;Caring for Caregivers: Filipina Migrant Workers and Community Building During Crisis&lt;/i&gt;</title>
-<link>https://doi.org/10.1086/743169</link>
-<guid isPermaLink="false">10.1086/743169</guid>
-<pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Yasmin Y. Ortiga]]></dc:creator>
-<dc:identifier>doi:10.1086/743169</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Skill Diversification Beyond High-Paying Jobs</title>
 <link>https://doi.org/10.1086/741725</link>
 <guid isPermaLink="false">10.1086/741725</guid>
@@ -312,6 +303,15 @@
 <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Emmanuel Didier]]></dc:creator>
 <dc:identifier>doi:10.1086/743165</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>&lt;i&gt;Caring for Caregivers: Filipina Migrant Workers and Community Building During Crisis&lt;/i&gt;</title>
+<link>https://doi.org/10.1086/743169</link>
+<guid isPermaLink="false">10.1086/743169</guid>
+<pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Yasmin Y. Ortiga]]></dc:creator>
+<dc:identifier>doi:10.1086/743169</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -421,21 +421,21 @@
 <description></description>
 </item>
 <item>
-<title>&lt;i&gt;Trial by Treatment: Punishing Illness in an Age of Criminal Justice Reform&lt;/i&gt;</title>
-<link>https://doi.org/10.1086/744086</link>
-<guid isPermaLink="false">10.1086/744086</guid>
-<pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Alex V. Barnard]]></dc:creator>
-<dc:identifier>doi:10.1086/744086</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>From Suites to Streets: Professional Expertise and the Organizational Pursuit of Social and Systemic Integration</title>
 <link>https://doi.org/10.1086/743819</link>
 <guid isPermaLink="false">10.1086/743819</guid>
 <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Christof Brandtner; Krystal Laryea]]></dc:creator>
 <dc:identifier>doi:10.1086/743819</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>&lt;i&gt;Trial by Treatment: Punishing Illness in an Age of Criminal Justice Reform&lt;/i&gt;</title>
+<link>https://doi.org/10.1086/744086</link>
+<guid isPermaLink="false">10.1086/744086</guid>
+<pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Alex V. Barnard]]></dc:creator>
+<dc:identifier>doi:10.1086/744086</dc:identifier>
 <description></description>
 </item>
 <item>

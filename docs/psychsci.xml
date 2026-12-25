@@ -9,7 +9,7 @@
 <description>PsychSci — SAGE · Latest in: OnlineFirst · Subfield: psychology</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/psychsci.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 25 Dec 2026 13:35:40 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 22:46:46 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -263,16 +263,6 @@
 <content:encoded><![CDATA[People increasingly turn to large-language models (LLMs) for emotional support. Understanding how AI support differs from human support is crucial for evaluating its practical consequences. We focused on a highly researched emotion-regulation strategy, cognitive reappraisal , which alleviates negative emotions through reinterpretation. We compared trained humans (adult Prolific users from the United Kingdom or the United States) and GPT-4 in their reappraisal ability with vignettes (Study 1, N = 868) and in real-time interactions (Study 2, N = 386). GPT-4 was consistently rated as more effective, empathic, and novel by objective raters and recipients of the reappraisals. Incentivizing humans increased time spent on the reappraisals but did not close the gap (Study 3, N = 1,477). Labeling reappraisals as AI reduced participants’ evaluation of their effectiveness, though GPT-4 was still considered more effective (Study 4, N = 496). Language analysis revealed differences in vocabulary associated with quality, suggesting that specific language use is what drives AI superiority.]]></content:encoded>
 </item>
 <item>
-<title>Confounds Protocols: Collecting and Analyzing Participant Explanations to Identify Confounds (and Sometimes Mechanisms)</title>
-<link>https://doi.org/10.1177/09567976261506952</link>
-<guid isPermaLink="false">10.1177/09567976261506952</guid>
-<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Daniel Banki; Uri Simonsohn]]></dc:creator>
-<dc:identifier>doi:10.1177/09567976261506952</dc:identifier>
-<description><![CDATA[To protect against unexpected confounds, we propose collecting participant explanations in psychology experiments by default. We introduce the Confounds Protocols , a five-step procedure for collecting and analyzing such data. We demonstrate their value by replicating three well-known studies that had already sparked published debate. In each example, participant explanations allowed us to discover something new and fundamental, be it confounds or mechanisms, about these mature paradigms.]]></description>
-<content:encoded><![CDATA[To protect against unexpected confounds, we propose collecting participant explanations in psychology experiments by default. We introduce the Confounds Protocols , a five-step procedure for collecting and analyzing such data. We demonstrate their value by replicating three well-known studies that had already sparked published debate. In each example, participant explanations allowed us to discover something new and fundamental, be it confounds or mechanisms, about these mature paradigms.]]></content:encoded>
-</item>
-<item>
 <title>Why Is a Raven Like a Writing Desk? The Interplay of Visual and Semantic Characteristics of Animacy in Object Perception</title>
 <link>https://doi.org/10.1177/09567976261511007</link>
 <guid isPermaLink="false">10.1177/09567976261511007</guid>
@@ -281,6 +271,16 @@
 <dc:identifier>doi:10.1177/09567976261511007</dc:identifier>
 <description><![CDATA[Semantics and visual qualities are inherently entangled, as semantically related objects often look similar. We examined what happens when visual appearance and semantic category conflict: What happens when an object looks like something it is not? We tested object discrimination and classification for stimuli differing in actual versus apparent animacy (being vs. looking animate or inanimate). Stimuli were sampled from an object space derived from deep neural-network representations, which allowed systematic variation in visual appearance while holding semantic category constant. Across four studies (Study 1: 70 adults in Iceland, M age = 25 years, SD = 8 years; Study 2: 43 adults in Iceland, M age = 24 years, SD = 4 years; Study 3: 59 adults in Iceland, M age = 44 years, SD = 15 years; Study 4: 64 adults in Iceland, M age = 35 years, SD = 10 years), we modeled visual-object-perception performance as a function of visual and semantic congruency. We found that when people distinguish objects, the weighting of visual and semantic information depends on location in object space along an animate-inanimate dimension, specifically on whether appearance conflicts with an object’s meaning. We discuss how such cue conflict can reveal the differential weighting of visual and semantic information on object discrimination and classification.]]></description>
 <content:encoded><![CDATA[Semantics and visual qualities are inherently entangled, as semantically related objects often look similar. We examined what happens when visual appearance and semantic category conflict: What happens when an object looks like something it is not? We tested object discrimination and classification for stimuli differing in actual versus apparent animacy (being vs. looking animate or inanimate). Stimuli were sampled from an object space derived from deep neural-network representations, which allowed systematic variation in visual appearance while holding semantic category constant. Across four studies (Study 1: 70 adults in Iceland, M age = 25 years, SD = 8 years; Study 2: 43 adults in Iceland, M age = 24 years, SD = 4 years; Study 3: 59 adults in Iceland, M age = 44 years, SD = 15 years; Study 4: 64 adults in Iceland, M age = 35 years, SD = 10 years), we modeled visual-object-perception performance as a function of visual and semantic congruency. We found that when people distinguish objects, the weighting of visual and semantic information depends on location in object space along an animate-inanimate dimension, specifically on whether appearance conflicts with an object’s meaning. We discuss how such cue conflict can reveal the differential weighting of visual and semantic information on object discrimination and classification.]]></content:encoded>
+</item>
+<item>
+<title>Confounds Protocols: Collecting and Analyzing Participant Explanations to Identify Confounds (and Sometimes Mechanisms)</title>
+<link>https://doi.org/10.1177/09567976261506952</link>
+<guid isPermaLink="false">10.1177/09567976261506952</guid>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Daniel Banki; Uri Simonsohn]]></dc:creator>
+<dc:identifier>doi:10.1177/09567976261506952</dc:identifier>
+<description><![CDATA[To protect against unexpected confounds, we propose collecting participant explanations in psychology experiments by default. We introduce the Confounds Protocols , a five-step procedure for collecting and analyzing such data. We demonstrate their value by replicating three well-known studies that had already sparked published debate. In each example, participant explanations allowed us to discover something new and fundamental, be it confounds or mechanisms, about these mature paradigms.]]></description>
+<content:encoded><![CDATA[To protect against unexpected confounds, we propose collecting participant explanations in psychology experiments by default. We introduce the Confounds Protocols , a five-step procedure for collecting and analyzing such data. We demonstrate their value by replicating three well-known studies that had already sparked published debate. In each example, participant explanations allowed us to discover something new and fundamental, be it confounds or mechanisms, about these mature paradigms.]]></content:encoded>
 </item>
 <item>
 <title>Humans adaptively delay planning using cognitive maps</title>
