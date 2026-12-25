@@ -9,7 +9,7 @@
 <description>PsychBulletin — APA · Latest in: OnlineFirst · Subfield: psychology</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/psychbulletin.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 25 Dec 2026 05:44:16 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 13:35:40 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -112,6 +112,15 @@
 <description></description>
 </item>
 <item>
+<title>A social cascades model of addiction: Examining effects of psychological interventions on social and substance use outcomes via meta-analytic review.</title>
+<link>https://doi.org/10.1037/bul0000533</link>
+<guid isPermaLink="false">10.1037/bul0000533</guid>
+<pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Jiaxu Han; Catharine E. Fairbairn; Camille Lansang]]></dc:creator>
+<dc:identifier>doi:10.1037/bul0000533</dc:identifier>
+<description></description>
+</item>
+<item>
 <title>Supplemental Material for A Social Cascades Model of Addiction: Examining Effects of Psychological Interventions on Social and Substance Use Outcomes via Meta-Analytic Review</title>
 <link>https://doi.org/10.1037/bul0000533.supp</link>
 <guid isPermaLink="false">10.1037/bul0000533.supp</guid>
@@ -169,19 +178,19 @@
 <description></description>
 </item>
 <item>
-<title>Supplemental Material for A Systematic Review and Meta-Analysis of Partial Correlations Between Caregiver Cognitive Stimulation in Early Childhood and Child Development</title>
-<link>https://doi.org/10.1037/bul0000532.supp</link>
-<guid isPermaLink="false">10.1037/bul0000532.supp</guid>
-<pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
-<dc:identifier>doi:10.1037/bul0000532.supp</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Supplemental Material for Relationships Between Cognition and Daily Functioning in Adults With Bipolar Disorder: A Systematic Review and Multilevel Meta-Analysis</title>
 <link>https://doi.org/10.1037/bul0000509.supp</link>
 <guid isPermaLink="false">10.1037/bul0000509.supp</guid>
 <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
 <dc:identifier>doi:10.1037/bul0000509.supp</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Supplemental Material for A Systematic Review and Meta-Analysis of Partial Correlations Between Caregiver Cognitive Stimulation in Early Childhood and Child Development</title>
+<link>https://doi.org/10.1037/bul0000532.supp</link>
+<guid isPermaLink="false">10.1037/bul0000532.supp</guid>
+<pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
+<dc:identifier>doi:10.1037/bul0000532.supp</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -388,6 +397,15 @@
 <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Sarah C. Jessup; Bunmi O. Olatunji]]></dc:creator>
 <dc:identifier>doi:10.1037/bul0000539</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>On the crucial role of community support for transparent research syntheses.</title>
+<link>https://doi.org/10.1037/bul0000536</link>
+<guid isPermaLink="false">10.1037/bul0000536</guid>
+<pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Blair T. Johnson]]></dc:creator>
+<dc:identifier>doi:10.1037/bul0000536</dc:identifier>
 <description></description>
 </item>
 <item>
