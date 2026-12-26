@@ -9,7 +9,7 @@
 <description>DSS — Elsevier · Latest in: Articles in Press · Subfield: is</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/dss.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 26 Dec 2026 12:54:53 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 21:42:59 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -40,21 +40,21 @@
 <description></description>
 </item>
 <item>
-<title>The rise of AI-enabled new product ideation: End of innovation crowdsourcing?</title>
-<link>https://doi.org/10.1016/j.dss.2026.114774</link>
-<guid isPermaLink="false">10.1016/j.dss.2026.114774</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Heeseung Lee; Likoebe Maruping]]></dc:creator>
-<dc:identifier>doi:10.1016/j.dss.2026.114774</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Human-led or AI-led? How AI role configuration influences human engagement on knowledge-intensive gig platforms</title>
 <link>https://doi.org/10.1016/j.dss.2026.114781</link>
 <guid isPermaLink="false">10.1016/j.dss.2026.114781</guid>
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Xicheng Yin; Jiachen Wang; Guoyin Jiang]]></dc:creator>
 <dc:identifier>doi:10.1016/j.dss.2026.114781</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>The rise of AI-enabled new product ideation: End of innovation crowdsourcing?</title>
+<link>https://doi.org/10.1016/j.dss.2026.114774</link>
+<guid isPermaLink="false">10.1016/j.dss.2026.114774</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Heeseung Lee; Likoebe Maruping]]></dc:creator>
+<dc:identifier>doi:10.1016/j.dss.2026.114774</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -193,6 +193,15 @@
 <description></description>
 </item>
 <item>
+<title>Addressing collective turnover among IT professionals: Does knowledge diversity matter and can leaders' network positioning help?</title>
+<link>https://doi.org/10.1016/j.dss.2026.114821</link>
+<guid isPermaLink="false">10.1016/j.dss.2026.114821</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Xin Wei; Wei He; Hengshu Zhu; Hui Xiong]]></dc:creator>
+<dc:identifier>doi:10.1016/j.dss.2026.114821</dc:identifier>
+<description></description>
+</item>
+<item>
 <title>Designing humanoid agents for economic decision-making with LLMs: A framework based on cognitive architecture and dual-process theory</title>
 <link>https://doi.org/10.1016/j.dss.2026.114761</link>
 <guid isPermaLink="false">10.1016/j.dss.2026.114761</guid>
@@ -208,6 +217,15 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Kanlun Wang; Zhe Fu; Wangjiaxuan Xin; Kevin Hanson; Lina Zhou]]></dc:creator>
 <dc:identifier>doi:10.1016/j.dss.2026.114750</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Escaping the cocoon: Leverage evidence-based fear appeals to promote acceptance of diverse content</title>
+<link>https://doi.org/10.1016/j.dss.2026.114823</link>
+<guid isPermaLink="false">10.1016/j.dss.2026.114823</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Rui Wang; Guangxu Wang; Shuyi Fang; Qinjian Yuan; David Jingjun Xu]]></dc:creator>
+<dc:identifier>doi:10.1016/j.dss.2026.114823</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -316,15 +334,6 @@
 <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Yan Liu; Wuyue Shangguan; Xi Chen; Alvin Chung Man Leung]]></dc:creator>
 <dc:identifier>doi:10.1016/j.dss.2026.114736</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>A multimodal transfer learning framework for cross-project knowledge transfer to predict operation risk of complicated engineering machinery</title>
-<link>https://doi.org/10.1016/j.dss.2026.114738</link>
-<guid isPermaLink="false">10.1016/j.dss.2026.114738</guid>
-<pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Jin Xu; Xin Chen; Huiqi Zhao; Xin Li]]></dc:creator>
-<dc:identifier>doi:10.1016/j.dss.2026.114738</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -589,21 +598,21 @@
 <description></description>
 </item>
 <item>
-<title>Realizing the value of people analytics: How and when it improves performance</title>
-<link>https://doi.org/10.1016/j.dss.2026.114801</link>
-<guid isPermaLink="false">10.1016/j.dss.2026.114801</guid>
-<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[A.Mohammed Abubakar; Ofir Turel]]></dc:creator>
-<dc:identifier>doi:10.1016/j.dss.2026.114801</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Coping with envy on social network sites: Cognitive dissonance and personality differences</title>
 <link>https://doi.org/10.1016/j.dss.2026.114785</link>
 <guid isPermaLink="false">10.1016/j.dss.2026.114785</guid>
 <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Qian Wang; Xixi Li; Jose Benitez]]></dc:creator>
 <dc:identifier>doi:10.1016/j.dss.2026.114785</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Realizing the value of people analytics: How and when it improves performance</title>
+<link>https://doi.org/10.1016/j.dss.2026.114801</link>
+<guid isPermaLink="false">10.1016/j.dss.2026.114801</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[A.Mohammed Abubakar; Ofir Turel]]></dc:creator>
+<dc:identifier>doi:10.1016/j.dss.2026.114801</dc:identifier>
 <description></description>
 </item>
 </channel>
