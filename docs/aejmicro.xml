@@ -9,7 +9,7 @@
 <description>AEJMicro — AEA · Latest in: Forthcoming · Subfield: economics</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/aejmicro.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 26 Dec 2026 05:39:46 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 12:54:53 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -357,16 +357,6 @@
 <content:encoded><![CDATA[A monopolistic seller possesses an inventory containing distinct products, each consumer wishes to buy a single product, and the seller can steer consumers' choices. We fully characterize the producer-consumer surplus pairs induced by market segmentation when the number of products is large. The same characterization holds if the seller cannot price discriminate. We also investigate the relationship between consumer surplus, social welfare, and consumer privacy. Along the Pareto frontier, points with greater consumer surplus can be reached by market segmentations that afford more privacy. (JEL D42, D83, L81)]]></content:encoded>
 </item>
 <item>
-<title>Optimal Trade Mechanisms with Adverse Selection and Inferential Naïvety</title>
-<link>https://doi.org/10.1257/mic.20230019</link>
-<guid isPermaLink="false">10.1257/mic.20230019</guid>
-<pubDate>Sat, 01 Nov 2025 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Takeshi Murooka; Takuro Yamashita]]></dc:creator>
-<dc:identifier>doi:10.1257/mic.20230019</dc:identifier>
-<description><![CDATA[We study an adverse selection environment in which a buyer's inferential ability is heterogeneous: A rational type correctly infers the value of the good from a seller's offer, whereas a naïve type is inattentive to the correlation between the seller's private information and the offer. We characterize the optimal menu mechanism that maximizes the seller's profits or trade surplus. Notably, no matter how severe the adverse selection is, all types of buyers trade. We then provide conditions under which the menu mechanism is optimal among all general mechanisms. A consumer protection policy limiting the naïve buyer's loss is also investigated. (JEL D18, D82, D86, D91)]]></description>
-<content:encoded><![CDATA[We study an adverse selection environment in which a buyer's inferential ability is heterogeneous: A rational type correctly infers the value of the good from a seller's offer, whereas a naïve type is inattentive to the correlation between the seller's private information and the offer. We characterize the optimal menu mechanism that maximizes the seller's profits or trade surplus. Notably, no matter how severe the adverse selection is, all types of buyers trade. We then provide conditions under which the menu mechanism is optimal among all general mechanisms. A consumer protection policy limiting the naïve buyer's loss is also investigated. (JEL D18, D82, D86, D91)]]></content:encoded>
-</item>
-<item>
 <title>Does Public Competition Crowd Out Private Investment? Evidence from Municipal Provision of Internet Access</title>
 <link>https://doi.org/10.1257/mic.20210110</link>
 <guid isPermaLink="false">10.1257/mic.20210110</guid>
@@ -473,16 +463,6 @@
 <dc:identifier>doi:10.1257/mic.20240219</dc:identifier>
 <description><![CDATA[We analyze oligopolistic competition in which firms use contracts contingent on what buyers purchase from their rivals. We present a new mechanism through which a dominant firm, by using these contracts, can gain more from exploiting its rivals than from foreclosing them. This exploitation is achieved by requiring buyers to source at least a certain share of their total requirements from the dominant firm, though less than 100 percent. By optimally designing these contracts, the dominant firm can earn as much as it would if it were to acquire the rivals' specific technological and marketing capabilities at no cost. (JEL D43, D82, D86, K21, L14, M31)]]></description>
 <content:encoded><![CDATA[We analyze oligopolistic competition in which firms use contracts contingent on what buyers purchase from their rivals. We present a new mechanism through which a dominant firm, by using these contracts, can gain more from exploiting its rivals than from foreclosing them. This exploitation is achieved by requiring buyers to source at least a certain share of their total requirements from the dominant firm, though less than 100 percent. By optimally designing these contracts, the dominant firm can earn as much as it would if it were to acquire the rivals' specific technological and marketing capabilities at no cost. (JEL D43, D82, D86, K21, L14, M31)]]></content:encoded>
-</item>
-<item>
-<title>Rational Misspecification: Framework and Applications</title>
-<link>https://doi.org/10.1257/mic.20250251</link>
-<guid isPermaLink="false">10.1257/mic.20250251</guid>
-<pubDate>Sat, 01 Aug 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Ran Eilat; Kfir Eliaz]]></dc:creator>
-<dc:identifier>doi:10.1257/mic.20250251</dc:identifier>
-<description><![CDATA[This paper proposes a framework for assessing whether misspecified decision-makers would be willing to pay for information that can potentially make them less misspecified. We introduce a prior-free approach, based on “constrained” maximal regret, to derive an upper bound on the subjective assessment of potential gains from acquiring a more accurate model. The constraint stems from the information currently available to the decision-maker. We apply our approach to three prominent models of misspecified beliefs: coarse expectations, causal misperceptions, and sampling equilibria. (JEL D83, D84, D91)]]></description>
-<content:encoded><![CDATA[This paper proposes a framework for assessing whether misspecified decision-makers would be willing to pay for information that can potentially make them less misspecified. We introduce a prior-free approach, based on “constrained” maximal regret, to derive an upper bound on the subjective assessment of potential gains from acquiring a more accurate model. The constraint stems from the information currently available to the decision-maker. We apply our approach to three prominent models of misspecified beliefs: coarse expectations, causal misperceptions, and sampling equilibria. (JEL D83, D84, D91)]]></content:encoded>
 </item>
 <item>
 <title>Collusion by Exclusion in Public Procurement</title>
