@@ -9,7 +9,7 @@
 <description>REStud — Oxford · Latest in: Advance · Subfield: economics</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/restud.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 28 Dec 2026 05:59:16 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 16:16:47 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -61,6 +61,16 @@
 <dc:identifier>doi:10.1093/restud/rdag132</dc:identifier>
 <description><![CDATA[Abstract Monetary policy is typically understood to affect employment through labour demand, with the role of labour supply receiving less consideration. We estimate the response of labour market flows to high-frequency changes in interest rates around FOMC announcements and Fed Chair speeches, and find that a contractionary monetary policy shock leads to a significant increase in labour supply: workers reduce the rate at which they quit jobs to nonemployment, and non-employed individuals increase their job-seeking behaviour. These effects are quantitatively important: holding supply-driven labour market flows constant, the decline in employment from a contractionary monetary policy shock would be twice as large. To interpret our findings, we estimate a heterogeneous agent model with frictional labour markets and an active extensive margin of labour supply. The model rationalizes existing estimates of modest labour supply responses to idiosyncratic transfers with our new evidence of a large labour supply response to an aggregate shock.]]></description>
 <content:encoded><![CDATA[Abstract Monetary policy is typically understood to affect employment through labour demand, with the role of labour supply receiving less consideration. We estimate the response of labour market flows to high-frequency changes in interest rates around FOMC announcements and Fed Chair speeches, and find that a contractionary monetary policy shock leads to a significant increase in labour supply: workers reduce the rate at which they quit jobs to nonemployment, and non-employed individuals increase their job-seeking behaviour. These effects are quantitatively important: holding supply-driven labour market flows constant, the decline in employment from a contractionary monetary policy shock would be twice as large. To interpret our findings, we estimate a heterogeneous agent model with frictional labour markets and an active extensive margin of labour supply. The model rationalizes existing estimates of modest labour supply responses to idiosyncratic transfers with our new evidence of a large labour supply response to an aggregate shock.]]></content:encoded>
+</item>
+<item>
+<title>Inflation and Real Activity over the Business Cycle</title>
+<link>https://doi.org/10.1093/restud/rdag140</link>
+<guid isPermaLink="false">10.1093/restud/rdag140</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Francesco Bianchi; Giovanni Nicoló; Dongho Song]]></dc:creator>
+<dc:identifier>doi:10.1093/restud/rdag140</dc:identifier>
+<description><![CDATA[Abstract We study the relation between inflation and real activity over the business cycle. We employ a Trend-Cycle VAR to control for low-frequency movements in inflation, unemployment, and growth that are pervasive in the post-WWII period. We show that cyclical fluctuations of inflation are related to cyclical movements in real activity and unemployment, in line with what is implied by the New Keynesian framework. We then discuss the reasons for which our results relying on a Trend-Cycle VAR differ from the findings of previous studies based on VAR analysis. We explain empirically and theoretically how to reconcile these differences.]]></description>
+<content:encoded><![CDATA[Abstract We study the relation between inflation and real activity over the business cycle. We employ a Trend-Cycle VAR to control for low-frequency movements in inflation, unemployment, and growth that are pervasive in the post-WWII period. We show that cyclical fluctuations of inflation are related to cyclical movements in real activity and unemployment, in line with what is implied by the New Keynesian framework. We then discuss the reasons for which our results relying on a Trend-Cycle VAR differ from the findings of previous studies based on VAR analysis. We explain empirically and theoretically how to reconcile these differences.]]></content:encoded>
 </item>
 <item>
 <title>When Should We (Not) Interpret Linear IV Estimands as LATE?</title>
@@ -521,6 +531,16 @@
 <dc:identifier>doi:10.1093/restud/rdag119</dc:identifier>
 <description><![CDATA[Abstract We investigate a dynamic oligopoly model with two phases: a normal phase where an essential input is available, and a disruption phase where firms must rely on inventories. Disruptions create an overcutting pricing incentive arising from the option to forgo sales and monopolize the market once rivals stock out. This monopoly option causes the price to jump to a supracompetitive level at the advent of the disruption and to remain above the competitive price path throughout. Price caps raise welfare, but reduce inventory investment. Government reserves reduce prices and raise buffer stocks, as do reserve mandates when financially feasible.]]></description>
 <content:encoded><![CDATA[Abstract We investigate a dynamic oligopoly model with two phases: a normal phase where an essential input is available, and a disruption phase where firms must rely on inventories. Disruptions create an overcutting pricing incentive arising from the option to forgo sales and monopolize the market once rivals stock out. This monopoly option causes the price to jump to a supracompetitive level at the advent of the disruption and to remain above the competitive price path throughout. Price caps raise welfare, but reduce inventory investment. Government reserves reduce prices and raise buffer stocks, as do reserve mandates when financially feasible.]]></content:encoded>
+</item>
+<item>
+<title>Affective Polarization, Media Outlets, and Opinion Dynamics</title>
+<link>https://doi.org/10.1093/restud/rdag095</link>
+<guid isPermaLink="false">10.1093/restud/rdag095</guid>
+<pubDate>Mon, 24 Aug 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Sebastiano Della Lena; Luca Paolo Merlino; Yves Zenou]]></dc:creator>
+<dc:identifier>doi:10.1093/restud/rdag095</dc:identifier>
+<description><![CDATA[Abstract We study opinion dynamics in a social network consisting of two groups. Agents update their opinions by conforming to members of their own group while rejecting the views of the opposing group (affective polarization), and by listening to a media outlet that may provide biased information. We characterize the long-run opinions and identify when affective polarization and media bias lead to ideological polarization, persistent disagreement, or failures of learning. We also derive when information interventions or censorship improve the accuracy of average opinions and reduce disagreement, and when they backfire: better information helps only under specific media bias configurations and when directed to the agents we identify as most effective at propagating it through the network.]]></description>
+<content:encoded><![CDATA[Abstract We study opinion dynamics in a social network consisting of two groups. Agents update their opinions by conforming to members of their own group while rejecting the views of the opposing group (affective polarization), and by listening to a media outlet that may provide biased information. We characterize the long-run opinions and identify when affective polarization and media bias lead to ideological polarization, persistent disagreement, or failures of learning. We also derive when information interventions or censorship improve the accuracy of average opinions and reduce disagreement, and when they backfire: better information helps only under specific media bias configurations and when directed to the agents we identify as most effective at propagating it through the network.]]></content:encoded>
 </item>
 <item>
 <title>Limits of Disclosure in Search Markets</title>

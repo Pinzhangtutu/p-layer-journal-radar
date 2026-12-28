@@ -9,7 +9,7 @@
 <description>ASQ — SAGE · Latest in: OnlineFirst · Subfield: management</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/asq.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 28 Dec 2026 05:59:16 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 16:16:47 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -316,15 +316,6 @@
 <description></description>
 </item>
 <item>
-<title>Baruch Fischhoff. Bounded Disciplines and Unbounded Problems: A Vision for Management Science FischhoffBaruch. Bounded Disciplines and Unbounded Problems: A Vision for Management Science. Oxford University Press, 2025. 192 pp. $35, hardcover.</title>
-<link>https://doi.org/10.1177/00018392251380222</link>
-<guid isPermaLink="false">10.1177/00018392251380222</guid>
-<pubDate>Sat, 13 Sep 2025 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Alan D. Meyer]]></dc:creator>
-<dc:identifier>doi:10.1177/00018392251380222</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>The Politicization of Wage Setting</title>
 <link>https://doi.org/10.1177/00018392261453818</link>
 <guid isPermaLink="false">10.1177/00018392261453818</guid>
@@ -390,6 +381,16 @@
 <dc:identifier>doi:10.1177/00018392261477694</dc:identifier>
 <description><![CDATA[In nascent industries, uncertainty about which regulatory agency has jurisdiction is often a major challenge for pioneering ventures. Yet, much of the literature on new ventures’ nonmarket strategy takes for granted the existence of a designated regulator. How do ventures manage regulatory jurisdictional uncertainty? We conduct an inductive, multi-case research study on how entrepreneurial organizations pioneering the nascent cell-cultivated-meat industry navigated such uncertainty in the United States between 2015 and 2019. Drawing on extensive semi-structured interviews and archival data, we uncover stratagems and processes that organizations employ across three phases of regulatory jurisdictional uncertainty: jurisdictional void, contestation, and convergence. Our resulting theoretical framework distinguishes two overarching strategies— complementary and oppositional —and unpacks their underlying mechanisms, theorizing how they enable organizations to influence jurisdictional uncertainty. Our study uniquely elucidates the rich dynamics among the disparate actors that compose nascent technology-enabled industries: new ventures, nonprofits, incumbents, investors, and regulators. More broadly, it provides a fresh perspective on how entrepreneurial organizations shape the regulatory architecture of the industries they are striving to create.]]></description>
 <content:encoded><![CDATA[In nascent industries, uncertainty about which regulatory agency has jurisdiction is often a major challenge for pioneering ventures. Yet, much of the literature on new ventures’ nonmarket strategy takes for granted the existence of a designated regulator. How do ventures manage regulatory jurisdictional uncertainty? We conduct an inductive, multi-case research study on how entrepreneurial organizations pioneering the nascent cell-cultivated-meat industry navigated such uncertainty in the United States between 2015 and 2019. Drawing on extensive semi-structured interviews and archival data, we uncover stratagems and processes that organizations employ across three phases of regulatory jurisdictional uncertainty: jurisdictional void, contestation, and convergence. Our resulting theoretical framework distinguishes two overarching strategies— complementary and oppositional —and unpacks their underlying mechanisms, theorizing how they enable organizations to influence jurisdictional uncertainty. Our study uniquely elucidates the rich dynamics among the disparate actors that compose nascent technology-enabled industries: new ventures, nonprofits, incumbents, investors, and regulators. More broadly, it provides a fresh perspective on how entrepreneurial organizations shape the regulatory architecture of the industries they are striving to create.]]></content:encoded>
+</item>
+<item>
+<title>Caveat Emptor: A Theory of False Signaling to Explain Technology Padding in Frontier-Technology Acquisitions</title>
+<link>https://doi.org/10.1177/00018392261509131</link>
+<guid isPermaLink="false">10.1177/00018392261509131</guid>
+<pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Yang Liu; Gautam Ahuja]]></dc:creator>
+<dc:identifier>doi:10.1177/00018392261509131</dc:identifier>
+<description><![CDATA[Firms seeking to be acquired sometimes file patent applications in the pre-acquisition period in order to pad their technology profile and appear as more-attractive targets. To explain the motivations for technology padding, its practice, and its consequences, we draw on Spence’s canonical job market signaling model and build a theory of false signaling in frontier-technology acquisitions. Studying a dataset of U.S. patent applications, we find more evidence of technology padding in frontier-technology acquisitions than in mature-technology settings. Although Spence’s key condition for a separating equilibrium is not met in our research setting and the signal should not be credible or actionable, targets consistently engage in such patenting and acquirers consistently claim patents pending as key assets acquired. Using several Spencian assumptions violated in the frontier-technology research setting, our model systematically predicts the lower likelihood that such pre-acquisition patent applications are granted, relative to patents filed by the target in other periods or by comparable firms. We discuss the implications of these findings for firms and markets, including mispricing and resource misallocation, along with their social costs.]]></description>
+<content:encoded><![CDATA[Firms seeking to be acquired sometimes file patent applications in the pre-acquisition period in order to pad their technology profile and appear as more-attractive targets. To explain the motivations for technology padding, its practice, and its consequences, we draw on Spence’s canonical job market signaling model and build a theory of false signaling in frontier-technology acquisitions. Studying a dataset of U.S. patent applications, we find more evidence of technology padding in frontier-technology acquisitions than in mature-technology settings. Although Spence’s key condition for a separating equilibrium is not met in our research setting and the signal should not be credible or actionable, targets consistently engage in such patenting and acquirers consistently claim patents pending as key assets acquired. Using several Spencian assumptions violated in the frontier-technology research setting, our model systematically predicts the lower likelihood that such pre-acquisition patent applications are granted, relative to patents filed by the target in other periods or by comparable firms. We discuss the implications of these findings for firms and markets, including mispricing and resource misallocation, along with their social costs.]]></content:encoded>
 </item>
 <item>
 <title>Reputation on the Line: How the Third-Party Dilemma Shapes Trust in High-Risk Work</title>
