@@ -9,19 +9,9 @@
 <description>MS — INFORMS · Latest in: Articles in Advance · Subfield: marketing</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/ms.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 28 Dec 2026 16:16:47 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 01:47:41 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
-<item>
-<title>Brand-Neutral Content Marketing and Endogenous Search Prominence</title>
-<link>https://doi.org/10.1287/mksc.2023.0558</link>
-<guid isPermaLink="false">10.1287/mksc.2023.0558</guid>
-<pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Michelle Y. Lu]]></dc:creator>
-<dc:identifier>doi:10.1287/mksc.2023.0558</dc:identifier>
-<description><![CDATA[Brand-neutral content marketing attracts consumers by addressing category-level needs without directly promoting the brand. Although this may position a firm as consumers’ first point of inquiry, it leaves consumers only partially informed about brand fit. Rivals can exploit this gap by providing brand-specific information. Using a game-theoretic framework, we examine when content marketing generates endogenous search prominence and how the resulting search dynamics shape competitive communication strategies. We show that content marketing can provide a counterintuitive competitive edge: by shaping the information structure of consumer search, it influences rival pricing incentives, giving rise to asymmetric communication equilibria sustained by an information–exploitation tradeoff that governs profit allocation between the prominent gatekeeper and the non-prominent follower. When prices cannot be credibly committed, exploitation permanently dominates and content marketing becomes the unique equilibrium strategy. Brand strength and appeal breadth further determine which firm adopts content marketing.]]></description>
-<content:encoded><![CDATA[Brand-neutral content marketing attracts consumers by addressing category-level needs without directly promoting the brand. Although this may position a firm as consumers’ first point of inquiry, it leaves consumers only partially informed about brand fit. Rivals can exploit this gap by providing brand-specific information. Using a game-theoretic framework, we examine when content marketing generates endogenous search prominence and how the resulting search dynamics shape competitive communication strategies. We show that content marketing can provide a counterintuitive competitive edge: by shaping the information structure of consumer search, it influences rival pricing incentives, giving rise to asymmetric communication equilibria sustained by an information–exploitation tradeoff that governs profit allocation between the prominent gatekeeper and the non-prominent follower. When prices cannot be credibly committed, exploitation permanently dominates and content marketing becomes the unique equilibrium strategy. Brand strength and appeal breadth further determine which firm adopts content marketing.]]></content:encoded>
-</item>
 <item>
 <title>The Effects of Search Interface on Consumer Preferences: Evidence from a Randomized Experiment</title>
 <link>https://doi.org/10.1287/mksc.2025.0261</link>
@@ -391,16 +381,6 @@
 <content:encoded><![CDATA[Premium adoption in mHealth.]]></content:encoded>
 </item>
 <item>
-<title>Entrepreneurs and Investors: Funding-Induced Distortions in Lean Start-up Product Experiments and Innovation</title>
-<link>https://doi.org/10.1287/mksc.2023.0309</link>
-<guid isPermaLink="false">10.1287/mksc.2023.0309</guid>
-<pubDate>Sun, 01 Mar 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[K. Sudhir; Onesun Steve Yoo; Zihao Zhou]]></dc:creator>
-<dc:identifier>doi:10.1287/mksc.2023.0309</dc:identifier>
-<description><![CDATA[Information asymmetry between investors and entrepreneurs brings about distortions to product experimentations and inefficiencies to innovation outcomes, which are exacerbated by investors’ stereotypes on entrepreneurs.]]></description>
-<content:encoded><![CDATA[Information asymmetry between investors and entrepreneurs brings about distortions to product experimentations and inefficiencies to innovation outcomes, which are exacerbated by investors’ stereotypes on entrepreneurs.]]></content:encoded>
-</item>
-<item>
 <title>Novelty in Content Creation: Experimental Results Using Deep Learning–Based Image Recognition on a Large Social Network</title>
 <link>https://doi.org/10.1287/mksc.2023.0547</link>
 <guid isPermaLink="false">10.1287/mksc.2023.0547</guid>
@@ -409,6 +389,16 @@
 <dc:identifier>doi:10.1287/mksc.2023.0547</dc:identifier>
 <description><![CDATA[Using a field experiment on a social network and machine learning methods, we investigate whether artists create more novel content after getting attention and recognition.]]></description>
 <content:encoded><![CDATA[Using a field experiment on a social network and machine learning methods, we investigate whether artists create more novel content after getting attention and recognition.]]></content:encoded>
+</item>
+<item>
+<title>Entrepreneurs and Investors: Funding-Induced Distortions in Lean Start-up Product Experiments and Innovation</title>
+<link>https://doi.org/10.1287/mksc.2023.0309</link>
+<guid isPermaLink="false">10.1287/mksc.2023.0309</guid>
+<pubDate>Sun, 01 Mar 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[K. Sudhir; Onesun Steve Yoo; Zihao Zhou]]></dc:creator>
+<dc:identifier>doi:10.1287/mksc.2023.0309</dc:identifier>
+<description><![CDATA[Information asymmetry between investors and entrepreneurs brings about distortions to product experimentations and inefficiencies to innovation outcomes, which are exacerbated by investors’ stereotypes on entrepreneurs.]]></description>
+<content:encoded><![CDATA[Information asymmetry between investors and entrepreneurs brings about distortions to product experimentations and inefficiencies to innovation outcomes, which are exacerbated by investors’ stereotypes on entrepreneurs.]]></content:encoded>
 </item>
 <item>
 <title>A Deep-DiD Method to Estimate Heterogeneous Treatment Effects: Application to Content Creator Selection</title>
@@ -427,6 +417,16 @@
 <pubDate>Sun, 01 Mar 2026 00:00:00 +0000</pubDate>
 <dc:identifier>doi:10.1287/mksc.2026.servawards.v45.n2</dc:identifier>
 <description></description>
+</item>
+<item>
+<title>Brand-Neutral Content Marketing and Endogenous Search Prominence</title>
+<link>https://doi.org/10.1287/mksc.2023.0558</link>
+<guid isPermaLink="false">10.1287/mksc.2023.0558</guid>
+<pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Michelle Y. Lu]]></dc:creator>
+<dc:identifier>doi:10.1287/mksc.2023.0558</dc:identifier>
+<description><![CDATA[Brand-neutral content marketing can make a firm consumers’ first search destination, even as rivals use brand-specific information to compete for those consumers. This study shows how consumer information needs and rival pricing jointly determine the value of this early position and firms’ incentives to adopt content marketing.]]></description>
+<content:encoded><![CDATA[Brand-neutral content marketing can make a firm consumers’ first search destination, even as rivals use brand-specific information to compete for those consumers. This study shows how consumer information needs and rival pricing jointly determine the value of this early position and firms’ incentives to adopt content marketing.]]></content:encoded>
 </item>
 <item>
 <title>The Identification of the Dynamic Discrete-Choice Model with Stockpiling</title>
