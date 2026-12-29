@@ -9,7 +9,7 @@
 <description>AEJMicro — AEA · Latest in: Forthcoming · Subfield: economics</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/aejmicro.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 29 Dec 2026 01:47:41 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 14:59:14 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -139,6 +139,16 @@
 <dc:identifier>doi:10.1257/mic.20240211</dc:identifier>
 <description><![CDATA[This paper studies the determinants of electoral campaign attacks. We first propose a model to examine the main factors that influence candidates' decisions to attack. Our theoretical analysis yields a number of predictions that we test using information from “right of reply” lawsuits filed in Brazil. Our empirical analysis exploits a regression discontinuity design based on virtual ties between second- and third-place candidates to show that candidates with an electoral advantage are more likely to receive an attack. We then exploit another discontinuity to show that the patterns of campaign attacks differ significantly under single- and dual-ballot plurality systems. (JEL D72, D74, K16)]]></description>
 <content:encoded><![CDATA[This paper studies the determinants of electoral campaign attacks. We first propose a model to examine the main factors that influence candidates' decisions to attack. Our theoretical analysis yields a number of predictions that we test using information from “right of reply” lawsuits filed in Brazil. Our empirical analysis exploits a regression discontinuity design based on virtual ties between second- and third-place candidates to show that candidates with an electoral advantage are more likely to receive an attack. We then exploit another discontinuity to show that the patterns of campaign attacks differ significantly under single- and dual-ballot plurality systems. (JEL D72, D74, K16)]]></content:encoded>
+</item>
+<item>
+<title>Symmetric Equilibrium in Pre-auction Investment</title>
+<link>https://doi.org/10.1257/mic.20250013</link>
+<guid isPermaLink="false">10.1257/mic.20250013</guid>
+<pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Daniel Quint; Fuhito Kojima]]></dc:creator>
+<dc:identifier>doi:10.1257/mic.20250013</dc:identifier>
+<description><![CDATA[We characterize the symmetric equilibria of a pre-auction game of investment in an internet ad auction environment. For a wide class of auction formats, we show a symmetric equilibrium exists for the pre-auction investment game, is essentially unique, and is the same for all auction formats in the class. We give sufficient conditions for the symmetric equilibrium to be in pure strategies and to achieve the efficient level of investment. Finally, we show comparative statics results with respect to a variety of parameters. (JEL D44, D82)]]></description>
+<content:encoded><![CDATA[We characterize the symmetric equilibria of a pre-auction game of investment in an internet ad auction environment. For a wide class of auction formats, we show a symmetric equilibrium exists for the pre-auction investment game, is essentially unique, and is the same for all auction formats in the class. We give sufficient conditions for the symmetric equilibrium to be in pure strategies and to achieve the efficient level of investment. Finally, we show comparative statics results with respect to a variety of parameters. (JEL D44, D82)]]></content:encoded>
 </item>
 <item>
 <title>Innovation and Competition on a Rugged Technological Landscape</title>
@@ -583,6 +593,26 @@
 <dc:identifier>doi:10.1257/mic.20230285</dc:identifier>
 <description><![CDATA[A group of agents with ex ante independent and identically uncertain quality compete for a prize, awarded by a principal. Agents may possess evidence about the quality of those they share a social connection with (neighbors), and themselves. In one equilibrium, adversarial disclosure of evidence leads the principal to statistically discriminate between agents based on their number of neighbors (degree). We identify parameter values for which an agent’s ex ante winning probability is monotone in degree. All equilibria that satisfy some robustness criteria lie between this adversarial disclosure equilibrium and a less informative one that features no snitching and no discrimination. (JEL D82, D83, D85, Z13)]]></description>
 <content:encoded><![CDATA[A group of agents with ex ante independent and identically uncertain quality compete for a prize, awarded by a principal. Agents may possess evidence about the quality of those they share a social connection with (neighbors), and themselves. In one equilibrium, adversarial disclosure of evidence leads the principal to statistically discriminate between agents based on their number of neighbors (degree). We identify parameter values for which an agent’s ex ante winning probability is monotone in degree. All equilibria that satisfy some robustness criteria lie between this adversarial disclosure equilibrium and a less informative one that features no snitching and no discrimination. (JEL D82, D83, D85, Z13)]]></content:encoded>
+</item>
+<item>
+<title>On Taking a Skewed Risk More than Once</title>
+<link>https://doi.org/10.1257/mic.20230279</link>
+<guid isPermaLink="false">10.1257/mic.20230279</guid>
+<pubDate>Fri, 01 May 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Sebastian Ebert Ebert; Mats Köster]]></dc:creator>
+<dc:identifier>doi:10.1257/mic.20230279</dc:identifier>
+<description><![CDATA[Penny-picking refers to the often-observed phenomenon of repeatedly taking negatively skewed risks and seems directly at odds with evidence on (positive-)skewness-seeking as observed in static settings. We show that penny-picking may not only occur despite skewness-seeking, but—seemingly paradoxically—because of skewness-seeking. With sufficient time available, risks with arbitrary negative skewness can be gambled in such a way that, overall, skewness is positive. Therefore, classical behavioral theories like prospect theory straightforwardly explain penny-picking. More generally, we show that the versatile dynamics of skewness reconcile apparent preference reversals concerning the avoidance and acceptance of (skewed and non-skewed) risks. (JEL D81, D91, G11, G41)]]></description>
+<content:encoded><![CDATA[Penny-picking refers to the often-observed phenomenon of repeatedly taking negatively skewed risks and seems directly at odds with evidence on (positive-)skewness-seeking as observed in static settings. We show that penny-picking may not only occur despite skewness-seeking, but—seemingly paradoxically—because of skewness-seeking. With sufficient time available, risks with arbitrary negative skewness can be gambled in such a way that, overall, skewness is positive. Therefore, classical behavioral theories like prospect theory straightforwardly explain penny-picking. More generally, we show that the versatile dynamics of skewness reconcile apparent preference reversals concerning the avoidance and acceptance of (skewed and non-skewed) risks. (JEL D81, D91, G11, G41)]]></content:encoded>
+</item>
+<item>
+<title>Dynamic Preference “Reversals” and Time Inconsistency</title>
+<link>https://doi.org/10.1257/mic.20230120</link>
+<guid isPermaLink="false">10.1257/mic.20230120</guid>
+<pubDate>Fri, 01 May 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Philipp Strack; Dmitry Taubinsky]]></dc:creator>
+<dc:identifier>doi:10.1257/mic.20230120</dc:identifier>
+<description><![CDATA[We study the possibility of identifying time-inconsistent preferences in empirical designs where preferences are elicited in advance at time 0 and then again at time 1, after the agent receives additional information. For single-peaked preferences, time consistency is rejected only when the time-1 ranking between a pair of alternatives is always the reverse of the time-0 ranking. We establish variations and generalizations of this result. Since such stark reversals are rarely observed, choice-revision designs require stronger identification assumptions than perhaps previously appreciated. But we show that time inconsistency is identifiable in environments where preferences over alternatives can be “priced out.” (JEL D11, D15, D83, D86)]]></description>
+<content:encoded><![CDATA[We study the possibility of identifying time-inconsistent preferences in empirical designs where preferences are elicited in advance at time 0 and then again at time 1, after the agent receives additional information. For single-peaked preferences, time consistency is rejected only when the time-1 ranking between a pair of alternatives is always the reverse of the time-0 ranking. We establish variations and generalizations of this result. Since such stark reversals are rarely observed, choice-revision designs require stronger identification assumptions than perhaps previously appreciated. But we show that time inconsistency is identifiable in environments where preferences over alternatives can be “priced out.” (JEL D11, D15, D83, D86)]]></content:encoded>
 </item>
 <item>
 <title>Opportunity Hunters: A Model of Competitive Sequential Inspections</title>
