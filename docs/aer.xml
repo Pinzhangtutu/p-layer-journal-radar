@@ -9,115 +9,9 @@
 <description>AER — AEA · Latest in: Forthcoming · Subfield: economics</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/aer.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 30 Dec 2026 06:00:38 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 14:05:57 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
-<item>
-<title>Monetary Policy without Commitment</title>
-<link>https://doi.org/10.1257/aer.20241925</link>
-<guid isPermaLink="false">10.1257/aer.20241925</guid>
-<pubDate>Wed, 01 Jul 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Hassan Afrouzi; Marina Halac; Kenneth Rogoff; Pierre Yared]]></dc:creator>
-<dc:identifier>doi:10.1257/aer.20241925</dc:identifier>
-<description><![CDATA[This paper studies the implications of central bank credibility for long-run inflation and inflation dynamics. We introduce central bank lack of commitment into a standard nonlinear New Keynesian economy with sticky-price monopolistically competitive firms. Inflation is driven by the interaction of lack of commitment and the economic environment. We show that long-run inflation increases following an unanticipated permanent increase in the labor wedge or decrease in the elasticity of substitution across varieties. In the transition, inflation overshoots and then gradually declines. Quantitatively, inflation overshooting is persistent, and the welfare loss from lack of commitment relative to inflation targeting is large. (JEL D43, E12, E23, E24, E31, E52, E58)]]></description>
-<content:encoded><![CDATA[This paper studies the implications of central bank credibility for long-run inflation and inflation dynamics. We introduce central bank lack of commitment into a standard nonlinear New Keynesian economy with sticky-price monopolistically competitive firms. Inflation is driven by the interaction of lack of commitment and the economic environment. We show that long-run inflation increases following an unanticipated permanent increase in the labor wedge or decrease in the elasticity of substitution across varieties. In the transition, inflation overshoots and then gradually declines. Quantitatively, inflation overshooting is persistent, and the welfare loss from lack of commitment relative to inflation targeting is large. (JEL D43, E12, E23, E24, E31, E52, E58)]]></content:encoded>
-</item>
-<item>
-<title>Germs in the Family: The Short- and Long-Term Consequences of Intrahousehold Disease Spread</title>
-<link>https://doi.org/10.1257/aer.20231521</link>
-<guid isPermaLink="false">10.1257/aer.20231521</guid>
-<pubDate>Wed, 01 Jul 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[N. Meltem Daysal; Hui Ding; Maya Rossin-Slater; Hannes Schwandt]]></dc:creator>
-<dc:identifier>doi:10.1257/aer.20231521</dc:identifier>
-<description><![CDATA[Preschool-aged children get sick frequently and spread disease to other family members. Despite the universality of this experience, there is limited causal evidence on the magnitudes and consequences of these externalities, especially for infant siblings with developing immune systems and brains. We show in Danish administrative data that during infancy, younger siblings have two to three times higher hospitalization rates for respiratory conditions than older siblings. We combine birth order and within-municipality variation in respiratory disease prevalence among young children, finding lasting differential impacts of early-life respiratory disease exposure on younger siblings' earnings, educational attainment, chronic respiratory health, and mental health-related outcomes. (JEL D13, D62, I12, J12, J13, J24, J31)]]></description>
-<content:encoded><![CDATA[Preschool-aged children get sick frequently and spread disease to other family members. Despite the universality of this experience, there is limited causal evidence on the magnitudes and consequences of these externalities, especially for infant siblings with developing immune systems and brains. We show in Danish administrative data that during infancy, younger siblings have two to three times higher hospitalization rates for respiratory conditions than older siblings. We combine birth order and within-municipality variation in respiratory disease prevalence among young children, finding lasting differential impacts of early-life respiratory disease exposure on younger siblings' earnings, educational attainment, chronic respiratory health, and mental health-related outcomes. (JEL D13, D62, I12, J12, J13, J24, J31)]]></content:encoded>
-</item>
-<item>
-<title>The Effect of High-Tech Clusters on the Productivity of Top Inventors: Comment</title>
-<link>https://doi.org/10.1257/aer.20231415</link>
-<guid isPermaLink="false">10.1257/aer.20231415</guid>
-<pubDate>Wed, 01 Jul 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Michael Wiebe]]></dc:creator>
-<dc:identifier>doi:10.1257/aer.20231415</dc:identifier>
-<description><![CDATA[Moretti (2021) reports a positive elasticity between technology cluster size and patenting, and uses an event study and instrumental variables regressions to justify a causal interpretation. The event study does not use the variation generated by inventors moving across cities, and the instrument is constructed incorrectly due to a coding error. I run a corrected event study and fix the coding error, and find null effects. The reported elasticity may not be causal. (JEL J24, L60, O31, O34, R32)]]></description>
-<content:encoded><![CDATA[Moretti (2021) reports a positive elasticity between technology cluster size and patenting, and uses an event study and instrumental variables regressions to justify a causal interpretation. The event study does not use the variation generated by inventors moving across cities, and the instrument is constructed incorrectly due to a coding error. I run a corrected event study and fix the coding error, and find null effects. The reported elasticity may not be causal. (JEL J24, L60, O31, O34, R32)]]></content:encoded>
-</item>
-<item>
-<title>Nobel Lecture: Creative Destruction and Economic Growth</title>
-<link>https://doi.org/10.1257/aer.116.7.2357</link>
-<guid isPermaLink="false">10.1257/aer.116.7.2357</guid>
-<pubDate>Wed, 01 Jul 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Peter Howitt]]></dc:creator>
-<dc:identifier>doi:10.1257/aer.116.7.2357</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Self-Fulfilling Fluctuations in HANK Economies</title>
-<link>https://doi.org/10.1257/aer.20240642</link>
-<guid isPermaLink="false">10.1257/aer.20240642</guid>
-<pubDate>Wed, 01 Jul 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Sushant Acharya; Jess Benhabib]]></dc:creator>
-<dc:identifier>doi:10.1257/aer.20240642</dc:identifier>
-<description><![CDATA[We show that in heterogeneous agent New Keynesian (HANK) economies with countercyclical risk, the natural interest rate is endogenous and co-moves with output, leaving the economy susceptible to self-fulfilling fluctuations. Unlike in representative agent New Keynesian models, the Taylor principle is not sufficient to guarantee uniqueness of equilibrium in HANK if risk is even mildly countercyclical: Multiple bounded equilibria exist, no matter how strongly monetary policy responds to changes in inflation. For an active monetary policy to eliminate self-fulfilling fluctuations, it must stabilize the endogenous natural rate fluctuations. Alternatively, a passive monetary and active fiscal regime can also eliminate equilibrium multiplicity. (JEL E12, E23, E31, E32, E43, E52, E62)]]></description>
-<content:encoded><![CDATA[We show that in heterogeneous agent New Keynesian (HANK) economies with countercyclical risk, the natural interest rate is endogenous and co-moves with output, leaving the economy susceptible to self-fulfilling fluctuations. Unlike in representative agent New Keynesian models, the Taylor principle is not sufficient to guarantee uniqueness of equilibrium in HANK if risk is even mildly countercyclical: Multiple bounded equilibria exist, no matter how strongly monetary policy responds to changes in inflation. For an active monetary policy to eliminate self-fulfilling fluctuations, it must stabilize the endogenous natural rate fluctuations. Alternatively, a passive monetary and active fiscal regime can also eliminate equilibrium multiplicity. (JEL E12, E23, E31, E32, E43, E52, E62)]]></content:encoded>
-</item>
-<item>
-<title>Market Opacity and Fragility: Why Liquidity Evaporates When It Is Most Needed</title>
-<link>https://doi.org/10.1257/aer.20231613</link>
-<guid isPermaLink="false">10.1257/aer.20231613</guid>
-<pubDate>Wed, 01 Jul 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Giovanni Cespa; Xavier Vives]]></dc:creator>
-<dc:identifier>doi:10.1257/aer.20231613</dc:identifier>
-<description><![CDATA[Lack of market transparency can impair the liquidity provision of nonstandard liquidity suppliers and make liquidity demand increasing in illiquidity. This can yield strategic complementarities and induce multiple equilibria. Then an initial dearth of liquidity may degenerate into a liquidity rout (as in a “flash crash”), and traders faced with the largest cost of trading are those trading more intensely at equilibrium. An increase in order flow transparency and/or in the mass of dealers who are in the market at all times has a positive impact on total welfare. (JEL G12, G14, G41)]]></description>
-<content:encoded><![CDATA[Lack of market transparency can impair the liquidity provision of nonstandard liquidity suppliers and make liquidity demand increasing in illiquidity. This can yield strategic complementarities and induce multiple equilibria. Then an initial dearth of liquidity may degenerate into a liquidity rout (as in a “flash crash”), and traders faced with the largest cost of trading are those trading more intensely at equilibrium. An increase in order flow transparency and/or in the mass of dealers who are in the market at all times has a positive impact on total welfare. (JEL G12, G14, G41)]]></content:encoded>
-</item>
-<item>
-<title>Nobel Lecture: The Past and Future of Innovation: Can Progress Be Sustained?</title>
-<link>https://doi.org/10.1257/aer.116.7.2299</link>
-<guid isPermaLink="false">10.1257/aer.116.7.2299</guid>
-<pubDate>Wed, 01 Jul 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Joel Mokyr]]></dc:creator>
-<dc:identifier>doi:10.1257/aer.116.7.2299</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>A Theory of Price Caps on Nonrenewable Resources</title>
-<link>https://doi.org/10.1257/aer.20250064</link>
-<guid isPermaLink="false">10.1257/aer.20250064</guid>
-<pubDate>Wed, 01 Jul 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Simon Johnson; Lukasz Rachel; Catherine Wolfram]]></dc:creator>
-<dc:identifier>doi:10.1257/aer.20250064</dc:identifier>
-<description><![CDATA[What is the optimal response of a resource exporter when a price cap is imposed on its main export? This paper develops a dynamic framework incorporating stochastic prices, financial frictions, and market power to study this novel tool of statecraft. With the right design, a price cap can incentivize increased extraction, stabilizing prices in the global market. But the stabilizing effects diminish when there is leakage outside the cap. Consequently, weak enforcement of the policy worsens the trade-off faced by the sanctioning policymaker. We provide a systematic approach to setting and enforcing an optimal cap level in these circumstances. (JEL F12, F14, F51, L71, P28, P33, Q35)]]></description>
-<content:encoded><![CDATA[What is the optimal response of a resource exporter when a price cap is imposed on its main export? This paper develops a dynamic framework incorporating stochastic prices, financial frictions, and market power to study this novel tool of statecraft. With the right design, a price cap can incentivize increased extraction, stabilizing prices in the global market. But the stabilizing effects diminish when there is leakage outside the cap. Consequently, weak enforcement of the policy worsens the trade-off faced by the sanctioning policymaker. We provide a systematic approach to setting and enforcing an optimal cap level in these circumstances. (JEL F12, F14, F51, L71, P28, P33, Q35)]]></content:encoded>
-</item>
-<item>
-<title>The Aggregate Costs of Uninsurable Business Risk</title>
-<link>https://doi.org/10.1257/aer.20230849</link>
-<guid isPermaLink="false">10.1257/aer.20230849</guid>
-<pubDate>Wed, 01 Jul 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Corina Boar; Denis Gorea; Virgiliu Midrigan]]></dc:creator>
-<dc:identifier>doi:10.1257/aer.20230849</dc:identifier>
-<description><![CDATA[We use firm-level data to document that private businesses experience large fluctuations in their profit shares. These are due to large, fat-tailed, and transitory changes in output that are not fully accompanied by changes in their inputs. We interpret this evidence using a model of entrepreneurial dynamics. Because firms can limit their exposure to risk by operating at a smaller scale, our model predicts large macroeconomic losses from uninsurable business risk, much larger than those stemming from credit constraints. While self-financing allows entrepreneurs to quickly overcome credit constraints, even wealthy entrepreneurs remain considerably exposed to risk. (JEL D33, E02, E44, G32, L25, L26)]]></description>
-<content:encoded><![CDATA[We use firm-level data to document that private businesses experience large fluctuations in their profit shares. These are due to large, fat-tailed, and transitory changes in output that are not fully accompanied by changes in their inputs. We interpret this evidence using a model of entrepreneurial dynamics. Because firms can limit their exposure to risk by operating at a smaller scale, our model predicts large macroeconomic losses from uninsurable business risk, much larger than those stemming from credit constraints. While self-financing allows entrepreneurs to quickly overcome credit constraints, even wealthy entrepreneurs remain considerably exposed to risk. (JEL D33, E02, E44, G32, L25, L26)]]></content:encoded>
-</item>
-<item>
-<title>A Welfare Analysis of Policies Impacting Climate Change</title>
-<link>https://doi.org/10.1257/aer.20250166</link>
-<guid isPermaLink="false">10.1257/aer.20250166</guid>
-<pubDate>Wed, 01 Jul 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Robert W. Hahn; Nathaniel Hendren; Robert D. Metcalfe; Ben Sprung-Keyser]]></dc:creator>
-<dc:identifier>doi:10.1257/aer.20250166</dc:identifier>
-<description><![CDATA[We study the welfare impacts of 96 climate-related tax and spending policies. We extend and apply the marginal value of public funds (MVPF) framework, most notably providing a new method for incorporating learning-by-doing spillovers. We find subsidies for the production of clean energy (such as wind production tax credits) have higher MVPFs than all other subsidies in our sample, including EV subsidies. Conservation nudges have large MVPFs when targeting regions with dirty grids. Fuel taxes and cap-and-trade policies are highly efficient means of raising revenue. We also construct traditional cost-per-ton estimates and compare and contrast the lessons they provide. (JEL D83, H23, H25, L62, Q42, Q54, Q58)]]></description>
-<content:encoded><![CDATA[We study the welfare impacts of 96 climate-related tax and spending policies. We extend and apply the marginal value of public funds (MVPF) framework, most notably providing a new method for incorporating learning-by-doing spillovers. We find subsidies for the production of clean energy (such as wind production tax credits) have higher MVPFs than all other subsidies in our sample, including EV subsidies. Conservation nudges have large MVPFs when targeting regions with dirty grids. Fuel taxes and cap-and-trade policies are highly efficient means of raising revenue. We also construct traditional cost-per-ton estimates and compare and contrast the lessons they provide. (JEL D83, H23, H25, L62, Q42, Q54, Q58)]]></content:encoded>
-</item>
-<item>
-<title>Front Matter</title>
-<link>https://doi.org/10.1257/aer.116.7.i</link>
-<guid isPermaLink="false">10.1257/aer.116.7.i</guid>
-<pubDate>Wed, 01 Jul 2026 00:00:00 +0000</pubDate>
-<dc:identifier>doi:10.1257/aer.116.7.i</dc:identifier>
-<description></description>
-</item>
 <item>
 <title>Manipulation-Robust Prediction</title>
 <link>https://doi.org/10.1257/aer.20241087</link>
@@ -677,6 +571,114 @@
 <dc:identifier>doi:10.1257/aer.20231696</dc:identifier>
 <description><![CDATA[We study how public sector workers balance their professional motivations with private economic concerns, focusing on police arrests. Arrests made near the end of an officer's shift typically require overtime work, and officers respond by reducing arrest frequency but increasing arrest quality. Days in which an officer works a second job after their police shift have higher opportunity cost, also reducing late-shift arrests. Combining our estimates in a dynamic model identifies officer preferences over workplace activity and overtime work. Our results indicate that officers' private costs of arrests have a first-order impact on the quantity and quality of enforcement. (JEL K42, J33, J45)]]></description>
 <content:encoded><![CDATA[We study how public sector workers balance their professional motivations with private economic concerns, focusing on police arrests. Arrests made near the end of an officer's shift typically require overtime work, and officers respond by reducing arrest frequency but increasing arrest quality. Days in which an officer works a second job after their police shift have higher opportunity cost, also reducing late-shift arrests. Combining our estimates in a dynamic model identifies officer preferences over workplace activity and overtime work. Our results indicate that officers' private costs of arrests have a first-order impact on the quantity and quality of enforcement. (JEL K42, J33, J45)]]></content:encoded>
+</item>
+<item>
+<title>Associative Networks in Decision-Making</title>
+<link>https://doi.org/10.1257/aer.20250578</link>
+<guid isPermaLink="false">10.1257/aer.20250578</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Jiangtao Li; Rui Tang; Mu Zhang]]></dc:creator>
+<dc:identifier>doi:10.1257/aer.20250578</dc:identifier>
+<description><![CDATA[We present a model of associative networks that captures how decision-makers expand their consideration set through mental associations between alternatives. Our model provides a tractable approach to study how associations shape choice when some alternatives are available and others are merely observable but unavailable. We characterize the model within a random attention framework and demonstrate unique identification of all parameters. This framework delivers a unified account of several prominent choice anomalies, including classic menu effects and their “phantom” counterparts. We illustrate how associative links serve as a strategic variable in applications such as branding, imitation, and platform design. (JEL D11, D21, D85, D91, M31, M37)]]></description>
+<content:encoded><![CDATA[We present a model of associative networks that captures how decision-makers expand their consideration set through mental associations between alternatives. Our model provides a tractable approach to study how associations shape choice when some alternatives are available and others are merely observable but unavailable. We characterize the model within a random attention framework and demonstrate unique identification of all parameters. This framework delivers a unified account of several prominent choice anomalies, including classic menu effects and their “phantom” counterparts. We illustrate how associative links serve as a strategic variable in applications such as branding, imitation, and platform design. (JEL D11, D21, D85, D91, M31, M37)]]></content:encoded>
+</item>
+<item>
+<title>Self-Selection and the Diminishing Returns of Research</title>
+<link>https://doi.org/10.1257/aer.20241592</link>
+<guid isPermaLink="false">10.1257/aer.20241592</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Lorenz K.F. Ekerdt; Kai-Jie Wu]]></dc:creator>
+<dc:identifier>doi:10.1257/aer.20241592</dc:identifier>
+<description><![CDATA[We argue that a substantial portion of the downward historical trend in US research productivity is a composition effect resulting from self-selection in researcher ability and the dramatic expansion of the research sector. Estimating a Roy-like model of researcher supply using 1960 – 2021 US microdata, we find that this composition effect has lowered average researcher ability by between 37 and 53 percent, depending on specification. Adjusting for efficiency units attenuates the decline in researcher productivity by the same proportion, implying significant upward revisions in long-run growth predicted by a broad class of growth models. (JEL I23, J22, J24, O31, O47)]]></description>
+<content:encoded><![CDATA[We argue that a substantial portion of the downward historical trend in US research productivity is a composition effect resulting from self-selection in researcher ability and the dramatic expansion of the research sector. Estimating a Roy-like model of researcher supply using 1960 – 2021 US microdata, we find that this composition effect has lowered average researcher ability by between 37 and 53 percent, depending on specification. Adjusting for efficiency units attenuates the decline in researcher productivity by the same proportion, implying significant upward revisions in long-run growth predicted by a broad class of growth models. (JEL I23, J22, J24, O31, O47)]]></content:encoded>
+</item>
+<item>
+<title>The Contribution of High-Skilled Immigrants to Innovation in the United States</title>
+<link>https://doi.org/10.1257/aer.20230421</link>
+<guid isPermaLink="false">10.1257/aer.20230421</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Shai Bernstein; Rebecca Diamond; Abhisit Jiranaphawiboon; Timothy McQuade; Beatriz Pousada]]></dc:creator>
+<dc:identifier>doi:10.1257/aer.20230421</dc:identifier>
+<description><![CDATA[We characterize the contribution of immigrants to US innovation. Leveraging new data, we use age of SSN assignment to identify immigrant status. Immigrants represent 16 percent of inventors, but authored 23 percent of patents. Immigrant inventors contribute to knowledge diffusion across borders. They disproportionately rely on foreign technologies and inventor collaborations. Using variation from premature inventor deaths, we find immigrant inventors create stronger innovation productivity spillovers on their collaborators, as compared to US-born inventors. A simple model implies immigrants are responsible for 32 percent of aggregate innovation, over half of which is due to human capital externalities on US-born collaborators. (JEL J15, J24, J82, O31, O33, O34)]]></description>
+<content:encoded><![CDATA[We characterize the contribution of immigrants to US innovation. Leveraging new data, we use age of SSN assignment to identify immigrant status. Immigrants represent 16 percent of inventors, but authored 23 percent of patents. Immigrant inventors contribute to knowledge diffusion across borders. They disproportionately rely on foreign technologies and inventor collaborations. Using variation from premature inventor deaths, we find immigrant inventors create stronger innovation productivity spillovers on their collaborators, as compared to US-born inventors. A simple model implies immigrants are responsible for 32 percent of aggregate innovation, over half of which is due to human capital externalities on US-born collaborators. (JEL J15, J24, J82, O31, O33, O34)]]></content:encoded>
+</item>
+<item>
+<title>Eclipse of Rent Sharing: The Effects of Managers’ Business Education on Wages and the Labor Share in the United States and Denmark</title>
+<link>https://doi.org/10.1257/aer.20231640</link>
+<guid isPermaLink="false">10.1257/aer.20231640</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Daron Acemoglu; Alex Xi He; Daniel le Maire]]></dc:creator>
+<dc:identifier>doi:10.1257/aer.20231640</dc:identifier>
+<description><![CDATA[We provide evidence that CEOs with a business degree reduce wages and the labor share in the United States and Denmark. Firms appointing business managers are not on differential trends and do not enjoy higher output, investment, or employment growth thereafter. An IV strategy based on the composition of the board of directors at the time of new appointments indicates that these are causal effects. Exploiting exogenous export shocks, we establish that a key mechanism for these wage effects is changes in rent-sharing practices and provide evidence suggesting that these effects are driven by business managers prioritizing shareholder value. (JEL D22, D33, E25, G31, G32, G34, J31)]]></description>
+<content:encoded><![CDATA[We provide evidence that CEOs with a business degree reduce wages and the labor share in the United States and Denmark. Firms appointing business managers are not on differential trends and do not enjoy higher output, investment, or employment growth thereafter. An IV strategy based on the composition of the board of directors at the time of new appointments indicates that these are causal effects. Exploiting exogenous export shocks, we establish that a key mechanism for these wage effects is changes in rent-sharing practices and provide evidence suggesting that these effects are driven by business managers prioritizing shareholder value. (JEL D22, D33, E25, G31, G32, G34, J31)]]></content:encoded>
+</item>
+<item>
+<title>Refugee Return and Conflict: Evidence from a Natural Experiment</title>
+<link>https://doi.org/10.1257/aer.20221434</link>
+<guid isPermaLink="false">10.1257/aer.20221434</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Christopher W. Blair; David Van Dijcke; Austin L. Wright]]></dc:creator>
+<dc:identifier>doi:10.1257/aer.20221434</dc:identifier>
+<description><![CDATA[We estimate the causal effect of a large-scale cash assistance program for refugee returnees on conflict in Afghanistan. Leveraging historical returnee settlement patterns and novel combat records, we find that policy-induced return had cross-cutting effects, reducing insurgent violence but increasing social conflict. Cash assistance may have raised reservation wages in returnee-receiving communities, reducing labor-intensive combat, increasing lethality of capital-intensive attacks, and reducing counterinsurgent effectiveness. Social capital and local institutions significantly offset risks of communal violence after repatriation. Together, these results highlight unintended consequences of repatriation assistance programs and clarify conditions under which refugee return affects conflict. (JEL D74, I38, O15, O17, R23, Z13)]]></description>
+<content:encoded><![CDATA[We estimate the causal effect of a large-scale cash assistance program for refugee returnees on conflict in Afghanistan. Leveraging historical returnee settlement patterns and novel combat records, we find that policy-induced return had cross-cutting effects, reducing insurgent violence but increasing social conflict. Cash assistance may have raised reservation wages in returnee-receiving communities, reducing labor-intensive combat, increasing lethality of capital-intensive attacks, and reducing counterinsurgent effectiveness. Social capital and local institutions significantly offset risks of communal violence after repatriation. Together, these results highlight unintended consequences of repatriation assistance programs and clarify conditions under which refugee return affects conflict. (JEL D74, I38, O15, O17, R23, Z13)]]></content:encoded>
+</item>
+<item>
+<title>Sophisticated Consumers with Inertia: Long-Term Implications from a Large-Scale Field Experiment</title>
+<link>https://doi.org/10.1257/aer.20230557</link>
+<guid isPermaLink="false">10.1257/aer.20230557</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Klaus M. Miller; Navdeep S. Sahni; Avner Strulov-Shlain]]></dc:creator>
+<dc:identifier>doi:10.1257/aer.20230557</dc:identifier>
+<description><![CDATA[Are consumers aware of their future inertia? We run a field experiment that offers over a million readers of a European newspaper autorenewing or autocanceling contracts. Many consumers are inert, yet most anticipate and account for their inertia: Though offering autorenewing contracts benefits the firm in the short term, it lowers subscriptions take-up by 35 percent and total subscribers by 23 percent over 20 months. Inertia’s impact on market outcomes depends on consumers’ overall awareness of it, which is often ignored by the literature, firms, and policymakers. In our context, consumer sophistication limits the firm from exploiting their behavioral limitations. (JEL C93, D12, D91, L82)]]></description>
+<content:encoded><![CDATA[Are consumers aware of their future inertia? We run a field experiment that offers over a million readers of a European newspaper autorenewing or autocanceling contracts. Many consumers are inert, yet most anticipate and account for their inertia: Though offering autorenewing contracts benefits the firm in the short term, it lowers subscriptions take-up by 35 percent and total subscribers by 23 percent over 20 months. Inertia’s impact on market outcomes depends on consumers’ overall awareness of it, which is often ignored by the literature, firms, and policymakers. In our context, consumer sophistication limits the firm from exploiting their behavioral limitations. (JEL C93, D12, D91, L82)]]></content:encoded>
+</item>
+<item>
+<title>Myths, Morals, and Movies</title>
+<link>https://doi.org/10.1257/aer.20240410</link>
+<guid isPermaLink="false">10.1257/aer.20240410</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Stelios Michalopoulos; Christopher Rauh]]></dc:creator>
+<dc:identifier>doi:10.1257/aer.20240410</dc:identifier>
+<description><![CDATA[Why are certain movies more successful in some markets than others? Are the entertainment products we consume reflective of our core beliefs? To answer these questions, we analyze international movie data and local tales using machine learning to measure a plot’s similarity to traditional motifs. Globally, films mirroring local folklore get wider screenings and earn more. Across US markets, movies matching ancestral stories attract more interest. Films endorsing risk taking, vengeance seeking, and traditional gender roles outperform across markets holding similar norms. Choosing to watch modern adaptations of stories passed down from our ancestors on the big screen reinforces cultural identity. (JEL C45, D91, L82, Z11, Z13)]]></description>
+<content:encoded><![CDATA[Why are certain movies more successful in some markets than others? Are the entertainment products we consume reflective of our core beliefs? To answer these questions, we analyze international movie data and local tales using machine learning to measure a plot’s similarity to traditional motifs. Globally, films mirroring local folklore get wider screenings and earn more. Across US markets, movies matching ancestral stories attract more interest. Films endorsing risk taking, vengeance seeking, and traditional gender roles outperform across markets holding similar norms. Choosing to watch modern adaptations of stories passed down from our ancestors on the big screen reinforces cultural identity. (JEL C45, D91, L82, Z11, Z13)]]></content:encoded>
+</item>
+<item>
+<title>Buy Big or Buy Small? Procurement Policies, Firms’ Financing, and the Macroeconomy</title>
+<link>https://doi.org/10.1257/aer.20240108</link>
+<guid isPermaLink="false">10.1257/aer.20240108</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Julian di Giovanni; Manuel García-Santana; Priit Jeenas; Enrique Moral-Benito; Josep Pijoan-Mas]]></dc:creator>
+<dc:identifier>doi:10.1257/aer.20240108</dc:identifier>
+<description><![CDATA[This paper examines the macroeconomic effects of public procurement. We exploit novel data to show that procurement eases firms’ borrowing constraints and has persistent effects on firm growth. Using a macroeconomic model with heterogeneous firms, asset- and earnings-based borrowing frictions, and government purchasing, we simulate expenditure-neutral reforms that increase the share of small firms in procurement. We find that, despite helping financially constrained firms grow, these policies lead to non-trivial unintended negative effects. On net, the policies lead to a modest decline in GDP. The findings highlight how procurement design influences aggregate outcomes through firm-level financial frictions and reallocation dynamics. (JEL D22, E22, E23, G32, H57, L25)]]></description>
+<content:encoded><![CDATA[This paper examines the macroeconomic effects of public procurement. We exploit novel data to show that procurement eases firms’ borrowing constraints and has persistent effects on firm growth. Using a macroeconomic model with heterogeneous firms, asset- and earnings-based borrowing frictions, and government purchasing, we simulate expenditure-neutral reforms that increase the share of small firms in procurement. We find that, despite helping financially constrained firms grow, these policies lead to non-trivial unintended negative effects. On net, the policies lead to a modest decline in GDP. The findings highlight how procurement design influences aggregate outcomes through firm-level financial frictions and reallocation dynamics. (JEL D22, E22, E23, G32, H57, L25)]]></content:encoded>
+</item>
+<item>
+<title>Front Matter</title>
+<link>https://doi.org/10.1257/aer.117.1.i</link>
+<guid isPermaLink="false">10.1257/aer.117.1.i</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<dc:identifier>doi:10.1257/aer.117.1.i</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Quota Adjustment Process</title>
+<link>https://doi.org/10.1257/aer.20221562</link>
+<guid isPermaLink="false">10.1257/aer.20221562</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Taro Kumano; Morimitsu Kurino]]></dc:creator>
+<dc:identifier>doi:10.1257/aer.20221562</dc:identifier>
+<description><![CDATA[In designing priority-based matching problems such as school choice, the quota of each school is, to some extent, a design variable. We define an ex post student-optimal stable matching (ESOSM) as a matching that is stable at some implementable quota distribution and not Pareto dominated by any other stable matching among all implementable quota distributions. We propose a novel mechanism called a quota adjustment process (QAP) that improves existing stable mechanisms by endogenously finding an ESOSM and the corresponding optimal quota distribution for any preference relation. This method has been successfully implemented at the University of Tsukuba in Japan since 2021. (JEL C78, D47, I23, I28)]]></description>
+<content:encoded><![CDATA[In designing priority-based matching problems such as school choice, the quota of each school is, to some extent, a design variable. We define an ex post student-optimal stable matching (ESOSM) as a matching that is stable at some implementable quota distribution and not Pareto dominated by any other stable matching among all implementable quota distributions. We propose a novel mechanism called a quota adjustment process (QAP) that improves existing stable mechanisms by endogenously finding an ESOSM and the corresponding optimal quota distribution for any preference relation. This method has been successfully implemented at the University of Tsukuba in Japan since 2021. (JEL C78, D47, I23, I28)]]></content:encoded>
+</item>
+<item>
+<title>The Long-Run Effect of Air Pollution on Survival</title>
+<link>https://doi.org/10.1257/aer.20240584</link>
+<guid isPermaLink="false">10.1257/aer.20240584</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Tatyana Deryugina; Julian Reif]]></dc:creator>
+<dc:identifier>doi:10.1257/aer.20240584</dc:identifier>
+<description><![CDATA[Many environmental hazards have long-run health effects, but quasi-experimental studies typically measure outcomes and treatment over short time periods. We develop a new framework for quantifying the effect of air pollution exposure on life expectancy. Using daily changes in wind direction as an instrument for air pollution, we first characterize the dynamic mortality effects of short-run exposure. We then incorporate these estimates into a demographic model to quantify the lifelong effects of a permanent reduction in air pollution exposure. Ninety percent of the survival benefits accrue after the first 50 years of life. (JEL I12, Q51, Q53, Q54)]]></description>
+<content:encoded><![CDATA[Many environmental hazards have long-run health effects, but quasi-experimental studies typically measure outcomes and treatment over short time periods. We develop a new framework for quantifying the effect of air pollution exposure on life expectancy. Using daily changes in wind direction as an instrument for air pollution, we first characterize the dynamic mortality effects of short-run exposure. We then incorporate these estimates into a demographic model to quantify the lifelong effects of a permanent reduction in air pollution exposure. Ninety percent of the survival benefits accrue after the first 50 years of life. (JEL I12, Q51, Q53, Q54)]]></content:encoded>
 </item>
 </channel>
 </rss>
