@@ -9,7 +9,7 @@
 <description>EdResearcher — SAGE · Latest in: OnlineFirst · Subfield: education</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/edresearcher.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 31 Dec 2026 06:00:37 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 14:17:52 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -173,16 +173,6 @@
 <content:encoded><![CDATA[Classroom management critically affects students’ academic and behavioral outcomes, yet we lack quantitative methods for observing these practices at scale. This study develops and validates language-based measures of classroom management—such as responding to student behavior and issuing verbal or material sanctions—using natural language processing on 1,652 elementary mathematics classroom transcripts. On average, classroom management language comprises 24% of teacher talk, and behavior management comprises 7%, with wide variation across teachers. Novice teachers use more reprimands, and command frequency increases with experience. Classrooms with more Black students experience more language reflecting exclusionary discipline. These measures offer a new lens for studying and supporting classroom management as it unfolds in real time.]]></content:encoded>
 </item>
 <item>
-<title>Distributional Trends and the Induction Supports and Preparedness of Early Career Teachers: Evidence From Longitudinal Nationally Representative Data</title>
-<link>https://doi.org/10.3102/0013189x251410916</link>
-<guid isPermaLink="false">10.3102/0013189x251410916</guid>
-<pubDate>Tue, 20 Jan 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Tuan D. Nguyen; Chris Torres; Anna Moyer; Luis A. Rodriguez]]></dc:creator>
-<dc:identifier>doi:10.3102/0013189x251410916</dc:identifier>
-<description><![CDATA[Using nationally representative data from 2000 to 2021, we examine the distribution of teacher characteristics and qualifications over time, with an emphasis on early career teacher (ECT) qualifications, access to induction supports, and perceptions of preparedness and their distribution across majority-minority, high-poverty, and rural schools. We find the proportion of ECTs and first-year teachers has remained mostly stable and even declined slightly between 2000 and 2021. Despite efforts to diversify the profession in recent years, there is little change in the proportion of teachers of color. ECTs have greater access to induction supports and feelings of preparedness on most measures over time, particularly in nonrural schools. However, we find growing disparities between teacher qualifications and preparedness in rural and nonrural school contexts.]]></description>
-<content:encoded><![CDATA[Using nationally representative data from 2000 to 2021, we examine the distribution of teacher characteristics and qualifications over time, with an emphasis on early career teacher (ECT) qualifications, access to induction supports, and perceptions of preparedness and their distribution across majority-minority, high-poverty, and rural schools. We find the proportion of ECTs and first-year teachers has remained mostly stable and even declined slightly between 2000 and 2021. Despite efforts to diversify the profession in recent years, there is little change in the proportion of teachers of color. ECTs have greater access to induction supports and feelings of preparedness on most measures over time, particularly in nonrural schools. However, we find growing disparities between teacher qualifications and preparedness in rural and nonrural school contexts.]]></content:encoded>
-</item>
-<item>
 <title>2021 AERA Presidential Address Citizen-Scholars Accepting Educational Responsibility for Eradicating Evil From Democracy and Schools</title>
 <link>https://doi.org/10.3102/0013189x261426344</link>
 <guid isPermaLink="false">10.3102/0013189x261426344</guid>
@@ -251,6 +241,16 @@
 <dc:identifier>doi:10.3102/0013189x261437761</dc:identifier>
 <description><![CDATA[Although substantial evidence supports tutoring’s efficacy, student participation rates in tutoring programs rarely reach desired levels. Our mixed-methods study examines implementation challenges across three in-school tutoring delivery models: live in person, live virtual, and artificial intelligence (AI) virtual. Drawing on student-level dosage data and qualitative evidence, we find that dosage rates across implementations were quite low. All programs faced challenges with scheduling and tutor quality. The in-person model suffered inadequate tutor/teacher communications and the difficulty of limiting tutoring to targeted students, and both virtual models faced persistent challenges with technology. Additionally, the AI-based model was hindered by the absence of meaningful adult/student relationships. We conclude that the implementation barriers we identify are addressable, putting high-dosage tutoring within reach.]]></description>
 <content:encoded><![CDATA[Although substantial evidence supports tutoring’s efficacy, student participation rates in tutoring programs rarely reach desired levels. Our mixed-methods study examines implementation challenges across three in-school tutoring delivery models: live in person, live virtual, and artificial intelligence (AI) virtual. Drawing on student-level dosage data and qualitative evidence, we find that dosage rates across implementations were quite low. All programs faced challenges with scheduling and tutor quality. The in-person model suffered inadequate tutor/teacher communications and the difficulty of limiting tutoring to targeted students, and both virtual models faced persistent challenges with technology. Additionally, the AI-based model was hindered by the absence of meaningful adult/student relationships. We conclude that the implementation barriers we identify are addressable, putting high-dosage tutoring within reach.]]></content:encoded>
+</item>
+<item>
+<title>Not Too Young to Notice: The Early Emergence of Racial Disparities in Elementary Students’ School Climate Perceptions</title>
+<link>https://doi.org/10.3102/0013189x261516437</link>
+<guid isPermaLink="false">10.3102/0013189x261516437</guid>
+<pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Jerome Graham; Aanchal Gidra]]></dc:creator>
+<dc:identifier>doi:10.3102/0013189x261516437</dc:identifier>
+<description><![CDATA[School climate scholarship often fails to explore elementary school students’ perspectives. To address this gap, we use survey data from Georgia to examine racial disparities in elementary school students’ school climate perceptions, how they vary over time, and the factors associate with them. We find that Black and “Other” race students report worse school climate perceptions than their White peers, that these disparities have worsened over time, and that they remain present among students attending the same school. Furthermore, bullying and disciplinary incidents predict worse climate perceptions, while increases in teaching experience improve them. These results suggest that efforts to improve school climate should center elementary school students and that racial disparities, bullying, teaching experience, and discipline should be considered in these efforts.]]></description>
+<content:encoded><![CDATA[School climate scholarship often fails to explore elementary school students’ perspectives. To address this gap, we use survey data from Georgia to examine racial disparities in elementary school students’ school climate perceptions, how they vary over time, and the factors associate with them. We find that Black and “Other” race students report worse school climate perceptions than their White peers, that these disparities have worsened over time, and that they remain present among students attending the same school. Furthermore, bullying and disciplinary incidents predict worse climate perceptions, while increases in teaching experience improve them. These results suggest that efforts to improve school climate should center elementary school students and that racial disparities, bullying, teaching experience, and discipline should be considered in these efforts.]]></content:encoded>
 </item>
 <item>
 <title>Professional Staff Diversity and Student Outcomes: Extending Our Understanding of Race/Ethnicity-Matching Effects in Education</title>

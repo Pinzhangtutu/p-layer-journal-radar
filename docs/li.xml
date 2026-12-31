@@ -9,7 +9,7 @@
 <description>LI — Elsevier · Latest in: Articles in Press · Subfield: education</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/li.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 31 Dec 2026 06:00:37 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 14:17:52 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -229,21 +229,21 @@
 <description></description>
 </item>
 <item>
-<title>Learners’ Emotion Regulation Strategies and Perceptions of Their Effectiveness to Influence Emotions and Perceived Performance During Team-Based Medical Simulations</title>
-<link>https://doi.org/10.1016/j.learninstruc.2026.102516</link>
-<guid isPermaLink="false">10.1016/j.learninstruc.2026.102516</guid>
-<pubDate>Thu, 01 Apr 2027 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Keerat Grewal; Sayed Azher; Matthew Moreno; Reinhard Pekrun; Jeffrey Wiseman; Susanne Lajoie; Ning-Zi Sun; Ryan Brydges; Allyson Hadwin; Gerald M. Fried; Elene Khalil; Tianying Sun; Jason M. Harley]]></dc:creator>
-<dc:identifier>doi:10.1016/j.learninstruc.2026.102516</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Cognitive Task Performance Benefits of the Pomodoro Technique: Stronger Effects for Lower Early Performers</title>
 <link>https://doi.org/10.1016/j.learninstruc.2026.102518</link>
 <guid isPermaLink="false">10.1016/j.learninstruc.2026.102518</guid>
 <pubDate>Thu, 01 Apr 2027 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Jung Ae Park; Min Hae Song; Jooyong Park]]></dc:creator>
 <dc:identifier>doi:10.1016/j.learninstruc.2026.102518</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Learners’ Emotion Regulation Strategies and Perceptions of Their Effectiveness to Influence Emotions and Perceived Performance During Team-Based Medical Simulations</title>
+<link>https://doi.org/10.1016/j.learninstruc.2026.102516</link>
+<guid isPermaLink="false">10.1016/j.learninstruc.2026.102516</guid>
+<pubDate>Thu, 01 Apr 2027 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Keerat Grewal; Sayed Azher; Matthew Moreno; Reinhard Pekrun; Jeffrey Wiseman; Susanne Lajoie; Ning-Zi Sun; Ryan Brydges; Allyson Hadwin; Gerald M. Fried; Elene Khalil; Tianying Sun; Jason M. Harley]]></dc:creator>
+<dc:identifier>doi:10.1016/j.learninstruc.2026.102516</dc:identifier>
 <description></description>
 </item>
 <item>

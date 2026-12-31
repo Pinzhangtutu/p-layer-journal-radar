@@ -9,7 +9,7 @@
 <description>JRAI — Wiley · Latest in: Early View · Subfield: anthropology</description>
 <language>en</language>
 <atom:link href="https://pinzhangtutu.github.io/p-layer-journal-radar/jrai.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 31 Dec 2026 06:00:37 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 14:17:52 +0000</lastBuildDate>
 <generator>p-layer-journal-radar</generator>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <item>
@@ -276,6 +276,15 @@
 <description></description>
 </item>
 <item>
+<title>Auyero, Javier &amp; SofíaServián. Squatter life: persistence at the urban margins of Buenos Aires. 118 pp., bibliogr. Durham, N.C.: Duke University Press, 2025. £25.95 (paper)</title>
+<link>https://doi.org/10.1111/1467-9655.70242</link>
+<guid isPermaLink="false">10.1111/1467-9655.70242</guid>
+<pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Ramiro Segura]]></dc:creator>
+<dc:identifier>doi:10.1111/1467-9655.70242</dc:identifier>
+<description></description>
+</item>
+<item>
 <title>El‐Shaarawi, Nadia. Collateral damages: tracing the debts and displacements of the Iraq War. 239 pp., bibliogr. Oakland: University of California Press, 2025. £25.00 (paper)</title>
 <link>https://doi.org/10.1111/1467-9655.70253</link>
 <guid isPermaLink="false">10.1111/1467-9655.70253</guid>
@@ -291,15 +300,6 @@
 <pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[M. Nazif Sahrani]]></dc:creator>
 <dc:identifier>doi:10.1111/1467-9655.70255</dc:identifier>
-<description></description>
-</item>
-<item>
-<title>Auyero, Javier &amp; SofíaServián. Squatter life: persistence at the urban margins of Buenos Aires. 118 pp., bibliogr. Durham, N.C.: Duke University Press, 2025. £25.95 (paper)</title>
-<link>https://doi.org/10.1111/1467-9655.70242</link>
-<guid isPermaLink="false">10.1111/1467-9655.70242</guid>
-<pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Ramiro Segura]]></dc:creator>
-<dc:identifier>doi:10.1111/1467-9655.70242</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -348,21 +348,21 @@
 <description></description>
 </item>
 <item>
-<title>Anderson, Paul. Exchange ideology: commerce, language, and patriarchy in preconflict Aleppo. 216 pp., bibliogr. Ithaca, N.Y.: Cornell University Press, 2023. $32.95 (paper)</title>
-<link>https://doi.org/10.1111/1467-9655.70252</link>
-<guid isPermaLink="false">10.1111/1467-9655.70252</guid>
-<pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Mandana Limbert]]></dc:creator>
-<dc:identifier>doi:10.1111/1467-9655.70252</dc:identifier>
-<description></description>
-</item>
-<item>
 <title>Kray, Christine A.Maya‐British conflict at the edge of the Yucatecan Caste War. 239 pp., bibliogr. Denver: University Press of Colorado, 2023. $30.95 (paper)</title>
 <link>https://doi.org/10.1111/1467-9655.70254</link>
 <guid isPermaLink="false">10.1111/1467-9655.70254</guid>
 <pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate>
 <dc:creator><![CDATA[Sarah Foss]]></dc:creator>
 <dc:identifier>doi:10.1111/1467-9655.70254</dc:identifier>
+<description></description>
+</item>
+<item>
+<title>Anderson, Paul. Exchange ideology: commerce, language, and patriarchy in preconflict Aleppo. 216 pp., bibliogr. Ithaca, N.Y.: Cornell University Press, 2023. $32.95 (paper)</title>
+<link>https://doi.org/10.1111/1467-9655.70252</link>
+<guid isPermaLink="false">10.1111/1467-9655.70252</guid>
+<pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Mandana Limbert]]></dc:creator>
+<dc:identifier>doi:10.1111/1467-9655.70252</dc:identifier>
 <description></description>
 </item>
 <item>
@@ -425,6 +425,26 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <dc:identifier>doi:10.1111/1467-9655.70260</dc:identifier>
 <description></description>
+</item>
+<item>
+<title>The corpse sits up: recursive ethnography and the history of the hack‐and‐leak</title>
+<link>https://doi.org/10.1111/1467-9655.70289</link>
+<guid isPermaLink="false">10.1111/1467-9655.70289</guid>
+<pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Gabriella Coleman]]></dc:creator>
+<dc:identifier>doi:10.1111/1467-9655.70289</dc:identifier>
+<description><![CDATA[Drawing on research on hacker communities, this article contributes to a growing body of work theorizing recursive ethnography: a methodological approach that treats fieldwork materials as archives to be revisited with temporal distance, and can entail layering new research on top of old data to ask questions or revise older arguments. Building on anthropology's core virtues – its propensity to think historically, its long‐term fieldwork commitments, and its embrace of ethnographic excess – I contribute to this work by identifying four conditions that can limit our capacity to theorize the present: the opacity of social life, data excess, paradigm effects, and historical revisionism. Recursive ethnography, I argue, offers a partial but powerful response to each. While valuable for all social scientific inquiry, it holds particular urgency for digital media studies, where it can counter trends in a field incentivized to pursue the future of technology. I also recursively revisit my study of Anonymous, tracing the emergence of the hack‐and‐leak tactic, which had few precedents before 2007 and stabilized between 2010 and 2012 through accident, improvisation, and the political imagination of a handful of hackers.]]></description>
+<content:encoded><![CDATA[Drawing on research on hacker communities, this article contributes to a growing body of work theorizing recursive ethnography: a methodological approach that treats fieldwork materials as archives to be revisited with temporal distance, and can entail layering new research on top of old data to ask questions or revise older arguments. Building on anthropology's core virtues – its propensity to think historically, its long‐term fieldwork commitments, and its embrace of ethnographic excess – I contribute to this work by identifying four conditions that can limit our capacity to theorize the present: the opacity of social life, data excess, paradigm effects, and historical revisionism. Recursive ethnography, I argue, offers a partial but powerful response to each. While valuable for all social scientific inquiry, it holds particular urgency for digital media studies, where it can counter trends in a field incentivized to pursue the future of technology. I also recursively revisit my study of Anonymous, tracing the emergence of the hack‐and‐leak tactic, which had few precedents before 2007 and stabilized between 2010 and 2012 through accident, improvisation, and the political imagination of a handful of hackers.]]></content:encoded>
+</item>
+<item>
+<title>Ethnography and why it is vital: seen through the lens of new frontiers of fieldwork in anthropology</title>
+<link>https://doi.org/10.1111/1467-9655.70288</link>
+<guid isPermaLink="false">10.1111/1467-9655.70288</guid>
+<pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+<dc:creator><![CDATA[Mathijs Pelkmans; Alpa Shah]]></dc:creator>
+<dc:identifier>doi:10.1111/1467-9655.70288</dc:identifier>
+<description><![CDATA[In a context in which ethnography is simultaneously under threat and also thriving, we explore ethnography's potential by considering some unorthodox field sites: among digital hacker communities, in and around prisons, among the far right, with animals, and among financial elites. These new frontiers of fieldwork pose considerable challenges to anthropological field research, but they also elucidate the significance of three time‐honoured principles of ethnography and how they can be adapted and reimagined. First, we celebrate ethnography as the ‘slow craft’ of the social sciences, capable of tracing how concrete issues and local worlds are constituted through social relations and embedded in broader processes and contexts. We then consider the position of the anthropologist as ‘standing with’ and ‘sitting aside’, advocating for a relational and processual approach that offers possibilities for engagement as well as critique. Finally, we push back against data‐centric approaches by showing how materials that resist quantification and atomization enable anthropologists to generate insights that cannot be reduced to data points. Without aiming to be exhaustive, this introduction shows that ethnography is vital in an increasingly data‐driven, efficiency‐obsessed, and dehumanized world.]]></description>
+<content:encoded><![CDATA[In a context in which ethnography is simultaneously under threat and also thriving, we explore ethnography's potential by considering some unorthodox field sites: among digital hacker communities, in and around prisons, among the far right, with animals, and among financial elites. These new frontiers of fieldwork pose considerable challenges to anthropological field research, but they also elucidate the significance of three time‐honoured principles of ethnography and how they can be adapted and reimagined. First, we celebrate ethnography as the ‘slow craft’ of the social sciences, capable of tracing how concrete issues and local worlds are constituted through social relations and embedded in broader processes and contexts. We then consider the position of the anthropologist as ‘standing with’ and ‘sitting aside’, advocating for a relational and processual approach that offers possibilities for engagement as well as critique. Finally, we push back against data‐centric approaches by showing how materials that resist quantification and atomization enable anthropologists to generate insights that cannot be reduced to data points. Without aiming to be exhaustive, this introduction shows that ethnography is vital in an increasingly data‐driven, efficiency‐obsessed, and dehumanized world.]]></content:encoded>
 </item>
 <item>
 <title>Populist sense‐making: Peronism and agroecology in Argentina</title>
@@ -491,16 +511,6 @@
 <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
 <dc:identifier>doi:10.1111/1467-9655.70212</dc:identifier>
 <description></description>
-</item>
-<item>
-<title>The reckoning: ethnographic explorations of the ending of a friendship</title>
-<link>https://doi.org/10.1111/1467-9655.70207</link>
-<guid isPermaLink="false">10.1111/1467-9655.70207</guid>
-<pubDate>Sun, 20 Sep 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Katherine Smith]]></dc:creator>
-<dc:identifier>doi:10.1111/1467-9655.70207</dc:identifier>
-<description><![CDATA[This article examines the ending of a friendship in ethnographic fieldwork. I argue that friendship is a necessarily ambiguous concept and relation, made most distinctive as a ‘friendship’ at its end. Reflecting on a friendship that was ended between this author and an old friend in fieldwork in Halleigh, North Manchester, England, I discuss the friendship's end as a reckoning, a performative act that exposes the structural underbelly of the friendship, as a relation of reciprocity, of obligation, of interdependence, as the history of unspoken material and immaterial exchanges of things, of favours, of time and trust are made explicit and listed, reckoned up, in anger, and, in the present case, when the friendship is being ended. Ethnographically, I address what is exposed about friendship at its ending, the methodological‐cum‐ethical predicaments that the ending of friendships in and after fieldwork may introduce for the ethnographer, and the importance of engaging with and interpreting the breaks and disconnects of the friendship as an ethnographic experience. Examining the reckoning and my own positioning as an anthropologist‐in‐the‐field and friend, I consider more than one form of reckoning at play when re‐engaging with, and writing about, the ending of a friendship.]]></description>
-<content:encoded><![CDATA[This article examines the ending of a friendship in ethnographic fieldwork. I argue that friendship is a necessarily ambiguous concept and relation, made most distinctive as a ‘friendship’ at its end. Reflecting on a friendship that was ended between this author and an old friend in fieldwork in Halleigh, North Manchester, England, I discuss the friendship's end as a reckoning, a performative act that exposes the structural underbelly of the friendship, as a relation of reciprocity, of obligation, of interdependence, as the history of unspoken material and immaterial exchanges of things, of favours, of time and trust are made explicit and listed, reckoned up, in anger, and, in the present case, when the friendship is being ended. Ethnographically, I address what is exposed about friendship at its ending, the methodological‐cum‐ethical predicaments that the ending of friendships in and after fieldwork may introduce for the ethnographer, and the importance of engaging with and interpreting the breaks and disconnects of the friendship as an ethnographic experience. Examining the reckoning and my own positioning as an anthropologist‐in‐the‐field and friend, I consider more than one form of reckoning at play when re‐engaging with, and writing about, the ending of a friendship.]]></content:encoded>
 </item>
 <item>
 <title>Editor's note</title>
@@ -588,16 +598,6 @@
 <dc:identifier>doi:10.1111/1467-9655.70285</dc:identifier>
 <description><![CDATA[This essay examines reflexivity as a source of disturbance in the production of archaeological knowledge. It focuses on Çatalhöyük in central Türkiye, excavated by teams led by Ian Hodder for around twenty‐five years from the early 1990s, and situates the project's reflexive practices within the wider institutional and political conditions of archaeology in Türkiye. Çatalhöyük became one of the most ambitious attempts to put post‐processual archaeology into practice, combining microscale excavation with video diaries, open documentation, and engagement with local communities. I use disturbance in a double sense: reflexivity unsettled the distribution of interpretive authority within the excavation, while its own reach was conditioned by a field it was not free to examine. Drawing on Bourdieu's field theory and on my long involvement with the project, I argue that Çatalhöyük made interpretation unusually visible while leaving the political and administrative conditions of archaeological knowledge less fully examined – conditions that have since intensified. The essay therefore treats knowledge and power as inseparable dimensions of reflexive practice, asking how heritage administration, academic hierarchy, and state regulation shape what reflexivity can achieve.]]></description>
 <content:encoded><![CDATA[This essay examines reflexivity as a source of disturbance in the production of archaeological knowledge. It focuses on Çatalhöyük in central Türkiye, excavated by teams led by Ian Hodder for around twenty‐five years from the early 1990s, and situates the project's reflexive practices within the wider institutional and political conditions of archaeology in Türkiye. Çatalhöyük became one of the most ambitious attempts to put post‐processual archaeology into practice, combining microscale excavation with video diaries, open documentation, and engagement with local communities. I use disturbance in a double sense: reflexivity unsettled the distribution of interpretive authority within the excavation, while its own reach was conditioned by a field it was not free to examine. Drawing on Bourdieu's field theory and on my long involvement with the project, I argue that Çatalhöyük made interpretation unusually visible while leaving the political and administrative conditions of archaeological knowledge less fully examined – conditions that have since intensified. The essay therefore treats knowledge and power as inseparable dimensions of reflexive practice, asking how heritage administration, academic hierarchy, and state regulation shape what reflexivity can achieve.]]></content:encoded>
-</item>
-<item>
-<title>False kings and imagined protestants: why schismogenesis does not explain variation in inequality among Indigenous societies of the Pacific Coast</title>
-<link>https://doi.org/10.1111/1467-9655.70202</link>
-<guid isPermaLink="false">10.1111/1467-9655.70202</guid>
-<pubDate>Mon, 21 Sep 2026 00:00:00 +0000</pubDate>
-<dc:creator><![CDATA[Eric Alden Smith; Brian F. Codding]]></dc:creator>
-<dc:identifier>doi:10.1111/1467-9655.70202</dc:identifier>
-<description><![CDATA[Indigenous societies along the temperate Pacific coast of North America embody diverse cultural institutions. This variation is conventionally classified into two distinct cultural areas: the Northwest Coast (NWC) and California (CAL). Discussion of the environmental, material, social, and ideological variation in these societies has a long and continuing history in anthropology. In the last few years, two divergent accounts of this variation have appeared. One, proposed by Wengrow and Graeber, drawing on the concept of schismogenesis – ‘progressive differentiation’ at points of culture contact – posits a sharp contrast between Northwest Coast ‘Fisher‐kings’ and Californian ‘Protestant foragers’. The second views variation across the region as more continuous, focusing on how differential resource control and patron‐client dynamics can generate asymmetries in wealth and power. Our review of Wengrow and Graeber's proposal identifies several flaws: it portrays NWC culture in an over‐simplified and reductive manner, exaggerates the differences between CAL and NWC societies (particularly in the boundary region), and fails to provide convincing evidence that those differences result from oppositional differentiation (schismogenesis). We then explain why we believe opportunities for resource control offer a more empirically valid and theoretically coherent explanation for variation in political economy across these two culture areas.]]></description>
-<content:encoded><![CDATA[Indigenous societies along the temperate Pacific coast of North America embody diverse cultural institutions. This variation is conventionally classified into two distinct cultural areas: the Northwest Coast (NWC) and California (CAL). Discussion of the environmental, material, social, and ideological variation in these societies has a long and continuing history in anthropology. In the last few years, two divergent accounts of this variation have appeared. One, proposed by Wengrow and Graeber, drawing on the concept of schismogenesis – ‘progressive differentiation’ at points of culture contact – posits a sharp contrast between Northwest Coast ‘Fisher‐kings’ and Californian ‘Protestant foragers’. The second views variation across the region as more continuous, focusing on how differential resource control and patron‐client dynamics can generate asymmetries in wealth and power. Our review of Wengrow and Graeber's proposal identifies several flaws: it portrays NWC culture in an over‐simplified and reductive manner, exaggerates the differences between CAL and NWC societies (particularly in the boundary region), and fails to provide convincing evidence that those differences result from oppositional differentiation (schismogenesis). We then explain why we believe opportunities for resource control offer a more empirically valid and theoretically coherent explanation for variation in political economy across these two culture areas.]]></content:encoded>
 </item>
 <item>
 <title>Rule density and the generation of (un)inhabitable conditions in local politics: comparing moral atmospheres of polling centres in Australia</title>
